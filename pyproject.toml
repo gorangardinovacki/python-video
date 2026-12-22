@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kolaz"
+version = "0.1.0"
+description = "2.5D collage explainer video engine with an agent-friendly interface (Python API, CLI, MCP)"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.6",
+    "numpy",
+    "pillow",
+    "opencv-python-headless",
+]
+
+[project.optional-dependencies]
+gl = ["moderngl"]
+mcp = ["mcp"]
+yaml = ["pyyaml"]
+dev = ["pytest"]
+all = ["moderngl", "mcp", "pyyaml", "pytest"]
+
+[project.scripts]
+kolaz = "kolaz.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kolaz*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

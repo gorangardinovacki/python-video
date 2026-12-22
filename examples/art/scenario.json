@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "output": {"width": 1080, "height": 1920, "fps": 30, "path": "out/art.mp4"},
+  "style": {"grain": 0.07, "stop_motion_fps": 12, "palette": "sunset"},
+  "scenes": [
+    {
+      "id": "city",
+      "duration": 5,
+      "camera": {
+        "dof": {"aperture": 0.03},
+        "keyframes": [
+          {"t": 0, "pos": [-0.15, 0, -10], "focus_on": "balloon"},
+          {"t": "scene.end", "pos": [0.2, 0.06, -7.2], "focus_on": "balloon"}
+        ]
+      },
+      "layers": [
+        {"id": "sky", "art": {"kind": "sky", "sun": [0.3, 0.4]}, "z": 30, "fit": "cover"},
+        {"id": "birds", "art": {"kind": "birds", "count": 4, "seed": 2}, "z": 22, "anchor": "top", "pos": [0.45, -0.5], "screen_width": 0.5},
+        {"id": "cloud_far", "art": {"kind": "cloud", "seed": 4, "puffs": 4}, "z": 18, "anchor": "top", "pos": [0.5, -1.0], "screen_width": 0.7,
+         "wiggle": {"pos": [0.05, 0], "hz": 0.06}},
+        {"id": "cloud_near", "art": {"kind": "cloud", "seed": 1}, "z": 10, "anchor": "top", "pos": [-0.45, -0.55], "screen_width": 1.0,
+         "wiggle": {"pos": [0.06, 0], "hz": 0.07, "phase": 0.4}},
+        {"id": "mountains", "art": {"kind": "mountains", "peaks": 5}, "z": 14, "anchor": "bottom", "pos": [0, 0.95], "screen_width": 3.8},
+        {"id": "hills", "art": {"kind": "hills", "seed": 3}, "z": 8, "anchor": "bottom", "pos": [0, 0.62], "screen_width": 3.6},
+        {"id": "city", "art": {"kind": "skyline", "seed": 7}, "z": 3, "anchor": "bottom", "pos": [0, 0.44], "screen_width": 3.2},
+        {"id": "balloon", "art": {"kind": "balloon", "stripes": 9}, "z": 0, "pos": [0.2, 0.55], "screen_height": 0.8,
+         "enter": {"preset": "slide_from", "dir": "down", "at": 0.2, "duration": 1.6, "ease": "outCubic"},
+         "wiggle": {"pos": [0, 0.035], "rot_deg": 1.5, "hz": 0.22}},
+        {"id": "plane", "art": "plane", "z": -1, "pos": [-0.4, 1.0], "screen_width": 0.45, "rot_deg": 8,
+         "keyframes": [{"t": 0.6, "offset": [-1.4, -0.25]}, {"t": 4.2, "offset": [1.9, 0.25], "ease": "inOutSine"}]},
+        {"id": "tree_l", "art": {"kind": "tree", "style": "pine"}, "z": -2, "anchor": "bottom_left", "pos": [0.25, 0.42], "screen_height": 0.9},
+        {"id": "tree_r", "art": "tree", "z": -2.5, "anchor": "bottom_right", "pos": [-0.2, 0.45], "screen_height": 1.0},
+        {"id": "leaves", "art": {"kind": "leaves", "corner": "bottom_right"}, "z": -6, "anchor": "bottom_right", "pos": [-0.35, 0.35], "screen_height": 1.0}
+      ]
+    },
+    {
+      "id": "night",
+      "duration": 4.5,
+      "transition_in": {"type": "paper_wipe", "duration": 0.8, "dir": "up"},
+      "camera": {"dof": {"aperture": 0.025}, "focus_on": "house", "move": {"preset": "push_in", "amount": 0.2}},
+      "layers": [
+        {"id": "sky", "art": {"kind": "sky", "stars": 90, "palette": "night"}, "z": 30, "fit": "cover"},
+        {"id": "moon", "art": {"kind": "moon", "phase": 0.32, "palette": "night"}, "z": 24, "anchor": "top", "pos": [0.45, -0.65], "screen_height": 0.5, "rot_deg": -20},
+        {"id": "stars", "art": {"kind": "stars", "count": 18, "palette": "night"}, "z": 20, "anchor": "top", "pos": [-0.2, -0.8], "screen_width": 1.6,
+         "wiggle": {"scale": 0.03, "hz": 0.8}},
+        {"id": "city", "art": {"kind": "skyline", "seed": 11, "palette": "night", "max_height": 0.8}, "z": 9, "anchor": "bottom", "pos": [0, 0.75], "screen_width": 3.4},
+        {"id": "hills", "art": {"kind": "hills", "palette": "night", "layers": 3}, "z": 5, "anchor": "bottom", "pos": [0, 0.5], "screen_width": 3.6},
+        {"id": "house", "art": {"kind": "house", "palette": "night", "windows": 3}, "z": 0, "anchor": "bottom", "pos": [-0.2, 0.72], "screen_height": 0.75,
+         "enter": {"preset": "pop", "at": 0.5}},
+        {"id": "tree", "art": {"kind": "tree", "palette": "night"}, "z": -1, "anchor": "bottom", "pos": [0.55, 0.78], "screen_height": 1.0,
+         "enter": {"preset": "pop", "at": 0.8}},
+        {"id": "car", "art": {"kind": "car", "color": "#E4572E", "palette": "night"}, "z": -2, "anchor": "bottom", "pos": [0, 0.42], "screen_width": 0.75,
+         "keyframes": [{"t": 0.8, "offset": [-1.9, 0]}, {"t": 3.6, "offset": [0.15, 0], "ease": "outCubic"}]}
+      ]
+    },
+    {
+      "id": "explain",
+      "duration": 5,
+      "background": "#EFE9DD",
+      "transition_in": {"type": "push", "duration": 0.7, "dir": "left"},
+      "camera": {"dof": {"aperture": 0.0}, "move": {"preset": "push_in", "amount": 0.1}, "drift": {"amp": 0.01}},
+      "layers": [
+        {"id": "scrap", "art": {"kind": "scrap", "pattern": "lines", "aspect": 0.72}, "z": 4, "pos": [0, 0], "screen_height": 3.0, "rot_deg": -2},
+        {"id": "tape", "art": {"kind": "tape", "stripes": true}, "z": 3.5, "anchor": "top", "pos": [0, -0.28], "screen_width": 0.7, "rot_deg": 4},
+        {"id": "bulb", "art": {"kind": "icon", "name": "lightbulb", "badge": "ink"}, "z": 0, "pos": [-0.45, 1.0], "screen_height": 0.6,
+         "enter": {"preset": "pop", "at": 0.3}, "wiggle": {"rot_deg": 3, "hz": 0.5}},
+        {"id": "bubble", "art": {"kind": "speech_bubble", "tail": "bottom_left", "aspect": 1.7}, "z": 0, "pos": [0.3, 1.05], "screen_width": 0.95,
+         "enter": {"preset": "pop", "at": 0.7}},
+        {"id": "bubble_text", "text": {"content": "IDEJA!"}, "z": 0, "pos": [0.3, 1.11], "screen_height": 0.16, "shadow": false,
+         "enter": {"preset": "pop", "at": 0.7}},
+        {"id": "bars", "art": {"kind": "bars", "values": [2, 3, 5, 8], "highlight": 3}, "z": 0, "pos": [0, 0.05], "screen_width": 1.3,
+         "enter": {"preset": "slide_from", "dir": "down", "at": 1.2, "duration": 0.7}},
+        {"id": "arrow", "art": {"kind": "arrow", "curve": 0.6, "color": "ink"}, "z": -0.5, "pos": [0.05, 0.62], "screen_width": 0.9, "rot_deg": 24,
+         "enter": {"preset": "fade", "at": 2.0}},
+        {"id": "pie", "art": {"kind": "pie", "donut": 0.5, "values": [5, 3, 2]}, "z": 0, "pos": [-0.42, -1.0], "screen_height": 0.6,
+         "enter": {"preset": "pop", "at": 2.4}, "wiggle": {"rot_deg": 2, "hz": 0.3}},
+        {"id": "rocket", "art": "rocket", "z": -1, "pos": [0.45, -0.95], "screen_height": 0.75, "rot_deg": -18,
+         "enter": {"preset": "slide_from", "dir": "down", "at": 2.8, "duration": 0.9, "ease": "outBack"}},
+        {"id": "check", "art": {"kind": "icon", "name": "check", "badge": "c3", "color": "paper"}, "z": -1.5, "pos": [0.62, 0.5], "screen_height": 0.32,
+         "enter": {"preset": "pop", "at": 3.4}},
+        {"id": "star", "art": {"kind": "burst", "points": 14}, "z": -1.5, "pos": [-0.6, 0.35], "screen_height": 0.3,
+         "enter": {"preset": "pop", "at": 3.7}, "wiggle": {"rot_deg": 6, "hz": 0.4}}
+      ]
+    }
+  ]
+}
