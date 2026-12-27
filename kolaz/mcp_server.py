@@ -108,6 +108,15 @@ def build_server():
 
     @server.tool(structured_output=False)
     @_guard
+    def list_rules() -> list[dict[str, Any]]:
+        """Production rules for finished videos (from docs/PRODUKCIJA.md): id, priority (MUST or SHOULD), text,
+        and what checks it (validate_scenario with production=true or font, or a manual review)."""
+        from .production import catalogue
+
+        return catalogue()
+
+    @server.tool(structured_output=False)
+    @_guard
     def list_art(kind: Optional[str] = None) -> dict[str, Any]:
         """Built-in illustrations that need no image file. Without `kind`: every kind with a one-line summary,
         the shared parameters, colour tokens and palettes. With `kind`: its parameters, defaults and a
@@ -166,18 +175,20 @@ def build_server():
     @server.tool(structured_output=False)
     @_guard
     def validate_scenario(scenario_path: Optional[str] = None, scenario: Optional[dict[str, Any]] = None,
-                          base_dir: Optional[str] = None) -> dict[str, Any]:
+                          base_dir: Optional[str] = None, production: bool = False,
+                          font: Optional[str] = None) -> dict[str, Any]:
         """Check a scenario without rendering. Pass the path of a JSON/YAML file, or the scenario object inline
         together with base_dir (the folder its relative asset paths start from). Returns every error and warning
-        with a JSON pointer path, a hint and, where possible, a suggested_patch."""
+        with a JSON pointer path, a hint and, where possible, a suggested_patch. production=True also checks the
+        production rules (see list_rules); font, e.g. 'Roboto', requires every text layer to use that family."""
         from .core.schema import parse_scenario
         from .pipeline import validate
 
         if scenario_path:
-            return validate(scenario_path)
+            return validate(scenario_path, production=production, font=font)
         if scenario is None:
             raise ScenarioError(Issue("BAD_ARGUMENT", "Give scenario_path, or scenario with base_dir."))
-        return validate(parse_scenario(scenario, base_dir=base_dir or "."))
+        return validate(parse_scenario(scenario, base_dir=base_dir or "."), production=production, font=font)
 
     @server.tool(structured_output=False)
     @_guard

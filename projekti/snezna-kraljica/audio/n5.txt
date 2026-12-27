@@ -1,0 +1,3 @@
+== v5.wav delova 4 reci 97 / 97
+  deo 0-19s  tekst: ''  cuje: 'i'
+  deo 0-19s  tekst: 'i'  cuje: ''

@@ -1,0 +1,386 @@
+{
+  "project": "Lažni glas",
+  "version": "cinematic-v1",
+  "asset_count": 11,
+  "style": "Photorealistic cinematic; supersedes the pasted legacy cut-paper style according to the user preference.",
+  "resolution_note": "Delivery dimensions are exact. Images were resampled from generator output; see each asset source dimensions. These are not claimed as native 4K generations.",
+  "assets": [
+    {
+      "id": "L01",
+      "path": "img/L01-zena-slusa.png",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nThe supplied board is ONLY a facial/wardrobe reference: use exactly Ana, the 40-year-old brunette woman in the LEFT panel, dark navy knit sweater. Generate ONE new isolated photorealistic head-and-shoulders portrait, portrait 4:5 canvas, ideally 1600x2000 pixels. She holds one unbranded dark smartphone naturally to her ear, eyes slightly lowered, restrained fear and intense listening, tense brow and gently parted lips. Face oriented almost toward camera in subtle three-quarter view. Entire head, all hair, shoulders and phone hand fit with at least 10% clear space above head and margins at the sides. Natural anatomy, exactly five fingers on the visible hand, anatomically credible grip. Soft cool blue key from upper camera-left and very subtle warm edge from camera-right, readable eyes and face, deep navy/plum shadows, match a night kitchen. TRANSPARENT background: genuine alpha, no room, wall, ground, opaque backdrop, painted checkerboard, halo, frame, shadow rectangle or fake transparency. Isolate the woman and phone only, crisp natural hair detail; torso cropped cleanly at the bottom.",
+      "reference_image": "likovi-filmski-pravac-v1.png",
+      "sha256": "09060aa4639c0aad6a719a4a8b0c742155bbe881e42acbe6b414fb954999abe9",
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos resize and transparent canvas padding; minimum 12% headroom; no background removal or generative edits in postproduction."
+      ],
+      "transparency_verified": true,
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "zero_alpha_pixels": 1480854,
+        "opaque_pixels": 1,
+        "nearly_opaque_pixels_alpha_gte_250": 1518514,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "partial_alpha_pixels": 1719145,
+        "visible_subject_bbox_alpha_gt_8": [
+          95,
+          327,
+          1504,
+          2000
+        ],
+        "headroom_fraction": 0.1635,
+        "light_and_dark_background_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    },
+    {
+      "id": "L02",
+      "path": "img/L02-mama.png",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nThe supplied board is ONLY a facial/wardrobe reference: use exactly Mira, the 65-year-old mother in the MIDDLE panel, short wavy salt-and-pepper hair, mustard cardigan and cream blouse. Generate ONE new isolated photorealistic head-and-shoulders portrait, portrait 4:5 canvas, ideally 1600x2000 pixels. She looks gently toward camera with a warm calm smile, relaxed face, natural age texture and expressive brown eyes, no fear, no phone and no raised hand. Warm soft amber key from upper camera-left, gentle cream fill with controlled shadow modeling, subtle hair edge; realistic skin without an orange cast. Entire head, all hair and shoulders fit, at least 10% clear space above head and side margins. Genuine TRANSPARENT alpha background; woman only, no room, ground, solid backdrop, fake checkerboard, halo or rectangular shadow. Natural fine hair edges and clean lower torso crop. She is clearly older and a different person from the daughter.",
+      "reference_image": "likovi-filmski-pravac-v1.png",
+      "sha256": "27123d2a68ac6a0eed36230cd3b97bd652644cb97782681bc2ebf7ec44ba372a",
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos resize and transparent canvas padding; minimum 12% headroom; no background removal or generative edits in postproduction."
+      ],
+      "transparency_verified": true,
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "zero_alpha_pixels": 1593893,
+        "opaque_pixels": 39,
+        "nearly_opaque_pixels_alpha_gte_250": 1483357,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "partial_alpha_pixels": 1606068,
+        "visible_subject_bbox_alpha_gt_8": [
+          75,
+          320,
+          1524,
+          2000
+        ],
+        "headroom_fraction": 0.16,
+        "light_and_dark_background_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    },
+    {
+      "id": "L03",
+      "path": "img/L03-muskarac-saputa.png",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nONE isolated cinematic photorealistic young adult man, about 32, fictional and clearly different from the older mother and 40-year-old brunette daughter. Short dark curly hair, short natural stubble, warm brown eyes, muted slate blue linen shirt. Waist-up seated-conversation pose, three-quarter profile facing FRAME RIGHT, subtly leaning forward as though quietly saying something private to someone beside him. Calm thoughtful expression, mouth naturally slightly open, no hand cupped over mouth, hands not visible. Soft broad daylight from upper camera-left, warm cream bounce, gentle realistic shadow depth, suitable for a sunlit living room. Portrait 7:9 canvas, ideally 1400x1800 pixels. Complete head, hair and shoulders, at least 10% empty space above, side margins. Genuine TRANSPARENT alpha background, man only, no chair/table/room/background/ground/checkerboard/halo/rectangular shadow. Natural hair edges, realistic skin and linen, clean waist crop at bottom.",
+      "reference_image": null,
+      "sha256": "e376c9596b0eff0e16b07e8eef4cdba0ba445133592ce635a0ac08a42bb9bfda",
+      "source_dimensions_px": [
+        1106,
+        1422
+      ],
+      "delivered_dimensions_px": [
+        1400,
+        1800
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos resize and transparent canvas padding; minimum 12% headroom; no background removal or generative edits in postproduction."
+      ],
+      "transparency_verified": true,
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "zero_alpha_pixels": 1213506,
+        "opaque_pixels": 521,
+        "nearly_opaque_pixels_alpha_gte_250": 1257786,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "partial_alpha_pixels": 1305973,
+        "visible_subject_bbox_alpha_gt_8": [
+          86,
+          324,
+          1318,
+          1800
+        ],
+        "headroom_fraction": 0.18,
+        "light_and_dark_background_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    },
+    {
+      "id": "L04",
+      "path": "img/L04-zena-slusa.png",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nONE isolated cinematic photorealistic young adult woman, about 30, fictional and clearly DIFFERENT from the 40-year-old dark-haired Ana and older short-gray-haired Mira. Auburn hair loosely tied in a low bun, soft oval face, subtle freckles, hazel eyes, muted cream blouse with a dusty sage cardigan. Waist-up seated-conversation pose in three-quarter view facing FRAME LEFT, leaning slightly toward a speaker on her left, listening attentively with quiet trust, relaxed eyebrows, closed lips. Hands not visible. Soft broad daylight from upper camera-left, warm cream bounce, controlled shadows; matching the young man's lighting in a sunlit living room. Portrait 7:9 canvas, ideally 1400x1800 pixels. Full head and hair and both shoulders, at least 10% clear space above head and side margins. Genuine TRANSPARENT alpha background, woman only, no chair, table, room, solid backdrop, checkerboard, halo or rectangular shadow. Realistic skin and fabric, natural fine hair edges, clean lower torso crop.",
+      "reference_image": null,
+      "sha256": "e8dd99add8200c3dbce63b8d9a1d4459cff0e4a195d6addda7786183fb2bd096",
+      "source_dimensions_px": [
+        1106,
+        1422
+      ],
+      "delivered_dimensions_px": [
+        1400,
+        1800
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos resize and transparent canvas padding; minimum 12% headroom; no background removal or generative edits in postproduction."
+      ],
+      "transparency_verified": true,
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "zero_alpha_pixels": 1242592,
+        "opaque_pixels": 186,
+        "nearly_opaque_pixels_alpha_gte_250": 1186660,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "partial_alpha_pixels": 1277222,
+        "visible_subject_bbox_alpha_gt_8": [
+          116,
+          338,
+          1319,
+          1800
+        ],
+        "headroom_fraction": 0.1878,
+        "light_and_dark_background_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    },
+    {
+      "id": "M01",
+      "path": "img/M01-porodicni-snimak.jpg",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nThe supplied board is ONLY an identity reference for Ana (dark shoulder-length hair, 40, navy sweater) and Mira (short gray wavy hair, 65, mustard cardigan). ONE opaque rectangular family snapshot containing exactly these TWO ADULT WOMEN and ONE 10-year-old child in a muted red shirt, no other people. They are naturally close together smiling in a lived-in Serbian living room during a family gathering. Mira is visibly the grandmother, Ana her adult daughter. Warm nostalgic candid family-video feel, soft afternoon window light, wood cabinet, simple ceramics, naturally joyful rather than fashion posing. All three entire heads visible with breathing room, credible hands, no fingers emphasized. Vertical 16:19 photograph, ideally 1600x1900 pixels. Full-bleed image, no instant-photo frame, tape, border, typography, date stamp or text. Cinematic realism with slightly faded warm color, believable domestic detail. OPAQUE background.",
+      "reference_image": "likovi-filmski-pravac-v1.png",
+      "sha256": "a534134a87b84f1788e4eb1c65edd0987370a3ef267c43024624a2f80d53319d",
+      "source_dimensions_px": [
+        1151,
+        1367
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        1900
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos resize to required dimensions with minimal centered aspect-ratio crop."
+      ],
+      "transparency_verified": false,
+      "transparency": {
+        "required": false,
+        "verified": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    },
+    {
+      "id": "B01",
+      "path": "img/B01-spavaca-soba.png",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nONE EMPTY cinematic bedroom interior at night, contemporary modest Serbian apartment, no people. Portrait 9:16 full-frame background, ideally 2160x3840 pixels. Moonlight through a window near the upper left side, navy and violet shadow palette, distant unobtrusive apartment lights outside, a small dim warm bedside practical in deep background. A believable bed edge low at one side, dark wood and textured plaster, no expensive hotel styling. Quiet suspense. Center of frame remains uncluttered with space to composite a large phone; top third is calm dark wall/soft window shadow for captions, bottom has calm low-detail shadows. Motivated soft moonlight and restrained warm practical contrast, readable spatial depth without crushed blacks, natural lens perspective around 35mm, realistic fine material textures. NO people, phones, silhouettes, faces, readable books, clocks, text, signage, giant graphic moon or decorative stars. OPAQUE full-bleed.",
+      "reference_image": null,
+      "sha256": "698a6bf207dcb3084a41fffc2a1f53fc2062003993df8d0808eba8ed2b4ee73c",
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos resize to required dimensions with minimal centered aspect-ratio crop."
+      ],
+      "transparency_verified": false,
+      "transparency": {
+        "required": false,
+        "verified": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    },
+    {
+      "id": "B02",
+      "path": "img/B02-kuhinja-noc.png",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nONE EMPTY modest lived-in Serbian apartment kitchen at night, coherent with Ana's nocturnal call. Portrait 9:16 full-frame background, ideally 2160x3840 pixels. A rain-speckled window toward camera-left shows small distant city apartment buildings with scattered warm window lights. Cool blue soft window light from upper camera-left is the dominant key for a person to be composited in front; dim warm counter practical farther right for layered depth. Restrained navy and plum shadows, wood kitchen cabinet, a few plain ceramics, textured surfaces, no clutter in central lower-middle portrait area. Place the environment farther back so an isolated bust sits naturally in front. Upper third calm dark wall/window darkness and lower caption zone low detail. Premium European thriller film realism, shallow but readable background focus and natural 50mm perspective. NO people, silhouettes, reflections of people, phones, writing, logos, bright competing focal point. OPAQUE.",
+      "reference_image": null,
+      "sha256": "3f0e0f1e66fe40abfcd04fc3be8b8c9e27d5806f0fd475056da271025216138c",
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos resize to required dimensions with minimal centered aspect-ratio crop."
+      ],
+      "transparency_verified": false,
+      "transparency": {
+        "required": false,
+        "verified": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    },
+    {
+      "id": "B03",
+      "path": "img/B03-nebo-noc.png",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nONE photorealistic cinematic nighttime view over a quiet small Serbian town, vertical 9:16, ideally 2160x3840 pixels. Low rooflines and a few warm lit apartment windows occupy only the lowest quarter. Large amount of deep indigo navy sky, soft faint sweeping wisps of cloud that suggest a natural gentle wave rhythm without drawing an actual sound waveform. A modest naturally proportioned softly luminous moon high off-center, believable photographic scale, subtle atmospheric haze. Dim cool nocturnal tones, restrained violet depth, no fantasy giant celestial object. Broad uncluttered midframe for overlaying a family snapshot and a separate audio-wave graphic, quiet top and bottom caption areas. Real night cinematography with realistic architecture and controlled highlights. NO people, text, artificial waveform, icons, logos or signs. OPAQUE.",
+      "reference_image": null,
+      "sha256": "38d106d195454aba30512479d8e5d5033538fc02879660f3198a354d496a61f7",
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos resize to required dimensions with minimal centered aspect-ratio crop."
+      ],
+      "transparency_verified": false,
+      "transparency": {
+        "required": false,
+        "verified": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    },
+    {
+      "id": "B04",
+      "path": "img/B04-zalazak.png",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nONE photorealistic cinematic atmospheric sunset sky plate, vertical 9:16 full bleed, ideally 2160x3840 pixels. Warm soft peach and ochre clouds with beautifully graduated cream and amber backlight, calm reassuring mood, natural volumetric cloud texture and restrained optical glow. Soft warm light comes from upper camera-left, suitable behind a warmly lit mother portrait. No visible glaring solar disc at subject height, broad calm central area and low detail top third and bottom for captions. A very low barely visible distant landscape can anchor the bottom edge, most of image is sky. Rich subtle tonal depth, premium real cinematography, no oversaturated orange or pink, no illustration/pastel drawing. NO people, faces, silhouettes, birds, balloons, buildings, lettering or graphic elements. OPAQUE. This is a symbolic reassuring background, not a literal change to the time of the phone call.",
+      "reference_image": null,
+      "sha256": "846569ec1184bfb2eeaf6aaf1635c502737cd7aff8f245fc140c8be24be30425",
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos resize to required dimensions with minimal centered aspect-ratio crop."
+      ],
+      "transparency_verified": false,
+      "transparency": {
+        "required": false,
+        "verified": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    },
+    {
+      "id": "B05",
+      "path": "img/B05-dnevna-soba.png",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nONE EMPTY bright but softly modeled contemporary Serbian living room with a wooden dining table in the foreground, portrait 9:16 full-frame background, ideally 2160x3840 pixels. Gentle broad daylight enters from upper camera-left through a real window with cream curtains, soft blue and warm cream palette, wood cabinet deeper behind, a restrained house plant, warm believable domestic furnishings. Table surface spans the lower quarter, viewed at a natural seated-conversation height with space immediately behind its edge for TWO separate waist-up characters to be composited facing one another; do not put chairs or tall objects across that character area. Keep center spatially open, quiet upper wall for captions and low-detail lower table edge. Matching soft upper-left light for both seated characters, light cream bounce, subtle grounded shadows, recognizable room depth with gentle selective focus. NO people, silhouettes or reflections of people, phones, readable books, text, logos, extra cup clutter. OPAQUE.",
+      "reference_image": null,
+      "sha256": "774fd28d75a3b16d6b8d18f71677a9fb10b600f983930dca0dffab0d957c6b28",
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos resize to required dimensions with minimal centered aspect-ratio crop."
+      ],
+      "transparency_verified": false,
+      "transparency": {
+        "required": false,
+        "verified": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    },
+    {
+      "id": "B06",
+      "path": "img/B06-pastelno-nebo.png",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Produce a single standalone production asset for a 1080x1920 Serbian family-safety film, Lažni glas. Premium realistic European feature-film cinematography: natural human proportions and skin texture, believable motivated directional light, controlled soft shadows, organic material detail, rich but restrained color, smooth highlight rolloff, subtle fine grain, no glossy stock photography. No text, lettering, numerals, logos, watermarks, collage, illustration, CGI look, plastic faces, visible phone UI, decorative border or contact sheet. Fictional people only.\n\nONE photorealistic cinematic hopeful landscape of rolling low hills under a softly luminous pastel sky at warm late afternoon, portrait 9:16 full frame, ideally 2160x3840 pixels. Natural pale peach and warm cream sky with subtle soft blue cloud shadows, gentle atmospheric distance, restrained green-gold hills occupying the lowest quarter, small soft sun well off-center with subtle realistic diffusion, no blown-out glare. Open uncluttered center and quiet top third for a final message, lower caption-safe zone simple and low contrast. Authentic rolling countryside, realistic grass and distant vegetation, calm sophisticated feature-film color, no fantasy, no graphic hills, no paper textures or illustration. NO people, houses, cars, text, signs, logos, hard starburst, birds or graphic overlays. OPAQUE.",
+      "reference_image": null,
+      "sha256": "5670d368b68959f5f1aa64646636c5d0e249b8e5abb6abc7f5b8c81b62a6497e",
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "native_at_delivered_resolution": false,
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos resize to required dimensions with minimal centered aspect-ratio crop."
+      ],
+      "transparency_verified": false,
+      "transparency": {
+        "required": false,
+        "verified": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, full head, style, framing and no readable text visually reviewed"
+    }
+  ],
+  "validation": {
+    "all_11_assets_present": true,
+    "exact_delivery_dimensions_checked": true,
+    "transparent_pixels_verified_for_all_4_characters": true,
+    "all_4_characters_reviewed_on_light_and_dark_backgrounds": true,
+    "complete_heads_and_minimum_10_percent_headroom_checked": true,
+    "all_6_backgrounds_opaque_and_without_people_reviewed": true,
+    "visual_review_limit": "Visual review checks the delivered composition and visible anatomy; it is not a claim of a native camera photograph or native 4K detail."
+  }
+}

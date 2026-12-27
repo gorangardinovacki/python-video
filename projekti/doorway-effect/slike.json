@@ -1,0 +1,169 @@
+{
+ "stil": {
+  "predmet": "Isolated photographic cut-out for an editorial paper collage. Strictly black and white, pure neutral grey tones without any colour, very high contrast, crisp deep blacks and bright whites, fine photographic detail, magazine press-photo look. Transparent background, clean exact cut-out edge along the contour, no white outline, no border, no cast shadow, no ground. No text, no letters, no digits, no logos, no watermark. Whole subject visible unless said that an edge cuts it."
+ },
+ "slike": [
+  {
+   "id": "vrata-otvorena",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One old wooden interior door standing wide open in its complete wooden door frame, front view, the opening in the frame is empty and transparent. Complete, nothing else."
+  },
+  {
+   "id": "vrata",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One closed old panelled wooden interior door in its complete wooden door frame, brass handle, front view, complete."
+  },
+  {
+   "id": "zena-stoji",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "The same woman in every picture: about thirty-five, dark chin-length bob haircut, striped long-sleeve shirt, plain dark trousers, natural kind face. Exactly one person, two arms, two hands. Standing still full length, facing the viewer, one finger on her lips, eyes looking up to the side, she has just forgotten something."
+  },
+  {
+   "id": "zena-misli",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "The same woman in every picture: about thirty-five, dark chin-length bob haircut, striped long-sleeve shirt, plain dark trousers, natural kind face. Exactly one person, two arms, two hands. Close portrait from the chest up, one hand scratching her head, puzzled raised eyebrows, looking up. Cut by the bottom edge."
+  },
+  {
+   "id": "zena-sleze",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "The same woman in every picture: about thirty-five, dark chin-length bob haircut, striped long-sleeve shirt, plain dark trousers, natural kind face. Exactly one person, two arms, two hands. From the waist up, shrugging with both open palms raised at her sides, funny helpless look straight at the viewer. Cut by the bottom edge."
+  },
+  {
+   "id": "sto",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "One plain wooden dining table with an empty top, only one coffee cup on it, front view, complete with four legs."
+  },
+  {
+   "id": "polica",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One tall wooden shelf unit with books, a vase and a small plant, spines without any text, front view, complete."
+  },
+  {
+   "id": "lampa",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One old hanging ceiling lamp with an enamel shade and a long cable that goes up to the top edge, seen slightly from below."
+  },
+  {
+   "id": "univerzitet",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "One grand old brick university building with a tall central dome and stairs, generic invented architecture, front view, complete."
+  },
+  {
+   "id": "covek-kutija",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One young man, a volunteer in an experiment, plain sweater and trousers, walking in side view to the right, carrying one small closed cardboard box with both hands, full length. Exactly one person, two arms, two legs."
+  },
+  {
+   "id": "mozak",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "One realistic human brain, anatomical museum model, side view, complete."
+  },
+  {
+   "id": "film",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One old metal film reel with a long strip of blank film unrolling from it to the side, complete."
+  },
+  {
+   "id": "knjiga-vrata",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "One large thick open book lying flat with blank pages, and a small closed wooden door in a door frame standing upright in the middle fold of the book, surreal collage, front view slightly from above."
+  },
+  {
+   "id": "noga",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "A woman's two legs in plain dark trousers and simple flat shoes from the knees down, in side view, one foot is stepping over a raised wooden door threshold. Exactly two legs. Cut by the top edge."
+  },
+  {
+   "id": "laptop",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "One open laptop computer, front view, with a completely blank plain white screen, complete."
+  },
+  {
+   "id": "sporet",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One old enamel kitchen stove with a cooking pot and a kettle on it, front view, complete."
+  },
+  {
+   "id": "fotelja",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One comfortable old armchair with a small floor lamp next to it, front view, complete."
+  },
+  {
+   "id": "makaze",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One pair of large old metal household scissors, slightly open, standing vertically with the blades up, complete."
+  },
+  {
+   "id": "zena-vraca",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "The same woman in every picture: about thirty-five, dark chin-length bob haircut, striped long-sleeve shirt, plain dark trousers, natural kind face. Exactly one person, two arms, two hands. Full length, seen from behind, walking away from the viewer."
+  },
+  {
+   "id": "pescanik",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One old wooden hourglass with sand running, front view, complete."
+  },
+  {
+   "id": "naucnici",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "Three scientists standing side by side, two women and one man of different ages, white lab coats, one of them holds a clipboard, serious curious faces, waist up. Exactly three people. Cut by the bottom edge."
+  },
+  {
+   "id": "zena-glava",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "The same woman in every picture: about thirty-five, dark chin-length bob haircut, striped long-sleeve shirt, plain dark trousers, natural kind face. Exactly one person, two arms, two hands. Portrait from the chest up, looking up worried at a huge wobbly pile of everyday things balanced on top of her head: books, an alarm clock, a kettle, a shopping bag, a toy car, a laundry basket. Her arms are not visible. Cut by the bottom edge."
+  },
+  {
+   "id": "kljucevi",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One ring with three old house keys, complete."
+  },
+  {
+   "id": "sat",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One old round alarm clock with two bells, the dial has only plain lines and hands without digits, front view, complete."
+  },
+  {
+   "id": "kesa",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One paper grocery bag full of bread, vegetables and milk, no text, front view, complete."
+  },
+  {
+   "id": "racuni",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One messy pile of opened envelopes and folded paper bills without any readable text, complete."
+  },
+  {
+   "id": "zena-nosi",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "The same woman in every picture: about thirty-five, dark chin-length bob haircut, striped long-sleeve shirt, plain dark trousers, natural kind face. Exactly one person, two arms, two hands. Full length, tired but gentle face, standing and carrying in her arms a pile of things that is far too big: folded laundry, a child's teddy bear, a grocery bag, books, a small school backpack hangs on her shoulder. Emotional documentary photograph."
+  }
+ ]
+}

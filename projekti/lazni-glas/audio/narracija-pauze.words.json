@@ -1,0 +1,667 @@
+[
+ {
+  "word": "Zovete",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "word": "mama.",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "word": "Samo",
+  "start": 1.46,
+  "end": 1.8
+ },
+ {
+  "word": "što",
+  "start": 1.8,
+  "end": 1.94
+ },
+ {
+  "word": "to",
+  "start": 1.94,
+  "end": 2.06
+ },
+ {
+  "word": "nije",
+  "start": 2.06,
+  "end": 2.36
+ },
+ {
+  "word": "mama.",
+  "start": 2.36,
+  "end": 2.56
+ },
+ {
+  "word": "Plače,",
+  "start": 3.54,
+  "end": 4.22
+ },
+ {
+  "word": "kaže",
+  "start": 4.68,
+  "end": 5.0
+ },
+ {
+  "word": "da",
+  "start": 5.0,
+  "end": 5.12
+ },
+ {
+  "word": "imala",
+  "start": 5.12,
+  "end": 5.42
+ },
+ {
+  "word": "udesi",
+  "start": 5.42,
+  "end": 5.82
+ },
+ {
+  "word": "da",
+  "start": 5.82,
+  "end": 6.0
+ },
+ {
+  "word": "joj",
+  "start": 6.0,
+  "end": 6.2
+ },
+ {
+  "word": "hitno",
+  "start": 6.2,
+  "end": 6.56
+ },
+ {
+  "word": "treba",
+  "start": 6.56,
+  "end": 6.8
+ },
+ {
+  "word": "novac.",
+  "start": 6.8,
+  "end": 7.2
+ },
+ {
+  "word": "Glas",
+  "start": 8.02,
+  "end": 8.38
+ },
+ {
+  "word": "je",
+  "start": 8.38,
+  "end": 8.52
+ },
+ {
+  "word": "njen,",
+  "start": 8.52,
+  "end": 8.72
+ },
+ {
+  "word": "panika",
+  "start": 9.36,
+  "end": 9.76
+ },
+ {
+  "word": "je",
+  "start": 9.76,
+  "end": 9.88
+ },
+ {
+  "word": "tvoja.",
+  "start": 9.88,
+  "end": 10.16
+ },
+ {
+  "word": "Veštačka",
+  "start": 11.3,
+  "end": 11.76
+ },
+ {
+  "word": "inteligencija",
+  "start": 11.76,
+  "end": 12.42
+ },
+ {
+  "word": "može",
+  "start": 12.42,
+  "end": 12.64
+ },
+ {
+  "word": "da",
+  "start": 12.64,
+  "end": 12.74
+ },
+ {
+  "word": "kopira",
+  "start": 12.74,
+  "end": 13.2
+ },
+ {
+  "word": "glas",
+  "start": 13.2,
+  "end": 13.56
+ },
+ {
+  "word": "iz",
+  "start": 13.56,
+  "end": 13.7
+ },
+ {
+  "word": "kratkog",
+  "start": 13.7,
+  "end": 14.16
+ },
+ {
+  "word": "snimka.",
+  "start": 14.16,
+  "end": 14.64
+ },
+ {
+  "word": "Jedan",
+  "start": 15.42,
+  "end": 15.7
+ },
+ {
+  "word": "video",
+  "start": 15.7,
+  "end": 15.86
+ },
+ {
+  "word": "sa",
+  "start": 15.86,
+  "end": 16.1
+ },
+ {
+  "word": "slave",
+  "start": 16.1,
+  "end": 16.44
+ },
+ {
+  "word": "ili",
+  "start": 16.44,
+  "end": 16.68
+ },
+ {
+  "word": "glasovna",
+  "start": 16.68,
+  "end": 17.12
+ },
+ {
+  "word": "poruka",
+  "start": 17.12,
+  "end": 17.46
+ },
+ {
+  "word": "mogu",
+  "start": 17.46,
+  "end": 17.82
+ },
+ {
+  "word": "da",
+  "start": 17.82,
+  "end": 17.9
+ },
+ {
+  "word": "budu",
+  "start": 17.9,
+  "end": 18.12
+ },
+ {
+  "word": "dovoljni.",
+  "start": 18.12,
+  "end": 18.6
+ },
+ {
+  "word": "A",
+  "start": 19.24,
+  "end": 19.62
+ },
+ {
+  "word": "i",
+  "start": 19.62,
+  "end": 19.72
+ },
+ {
+  "word": "broj",
+  "start": 19.72,
+  "end": 19.92
+ },
+ {
+  "word": "na",
+  "start": 19.92,
+  "end": 19.98
+ },
+ {
+  "word": "ekranu",
+  "start": 19.98,
+  "end": 20.42
+ },
+ {
+  "word": "može",
+  "start": 20.42,
+  "end": 20.62
+ },
+ {
+  "word": "da",
+  "start": 20.62,
+  "end": 20.72
+ },
+ {
+  "word": "se",
+  "start": 20.72,
+  "end": 20.84
+ },
+ {
+  "word": "lažira.",
+  "start": 20.84,
+  "end": 21.26
+ },
+ {
+  "word": "Za",
+  "start": 22.2,
+  "end": 22.4
+ },
+ {
+  "word": "to,",
+  "start": 22.4,
+  "end": 22.58
+ },
+ {
+  "word": "ne",
+  "start": 23.04,
+  "end": 23.14
+ },
+ {
+  "word": "traži",
+  "start": 23.14,
+  "end": 23.48
+ },
+ {
+  "word": "grešku",
+  "start": 23.48,
+  "end": 23.82
+ },
+ {
+  "word": "u",
+  "start": 23.82,
+  "end": 23.9
+ },
+ {
+  "word": "glasu.",
+  "start": 23.9,
+  "end": 24.24
+ },
+ {
+  "word": "Traži",
+  "start": 24.8,
+  "end": 25.18
+ },
+ {
+  "word": "pritisak,",
+  "start": 25.18,
+  "end": 25.84
+ },
+ {
+  "word": "hitno",
+  "start": 26.18,
+  "end": 26.8
+ },
+ {
+  "word": "je,",
+  "start": 26.8,
+  "end": 26.94
+ },
+ {
+  "word": "treba",
+  "start": 27.3,
+  "end": 27.52
+ },
+ {
+  "word": "novac.",
+  "start": 27.52,
+  "end": 28.0
+ },
+ {
+  "word": "i",
+  "start": 28.0,
+  "end": 28.56
+ },
+ {
+  "word": "nemoj",
+  "start": 28.56,
+  "end": 28.9
+ },
+ {
+  "word": "nikome",
+  "start": 28.9,
+  "end": 29.38
+ },
+ {
+  "word": "da",
+  "start": 29.38,
+  "end": 29.56
+ },
+ {
+  "word": "kažeš,",
+  "start": 29.56,
+  "end": 30.06
+ },
+ {
+  "word": "hitno",
+  "start": 30.62,
+  "end": 31.26
+ },
+ {
+  "word": "novac",
+  "start": 31.26,
+  "end": 32.22
+ },
+ {
+  "word": "tajna.",
+  "start": 32.22,
+  "end": 33.22
+ },
+ {
+  "word": "Uradi",
+  "start": 33.9,
+  "end": 34.66
+ },
+ {
+  "word": "dve",
+  "start": 34.66,
+  "end": 34.8
+ },
+ {
+  "word": "stvari,",
+  "start": 34.8,
+  "end": 35.1
+ },
+ {
+  "word": "prekini",
+  "start": 36.02,
+  "end": 36.52
+ },
+ {
+  "word": "i",
+  "start": 36.52,
+  "end": 37.42
+ },
+ {
+  "word": "sam",
+  "start": 39.6,
+  "end": 39.86
+ },
+ {
+  "word": "pozovi",
+  "start": 39.86,
+  "end": 40.3
+ },
+ {
+  "word": "njen",
+  "start": 40.3,
+  "end": 40.48
+ },
+ {
+  "word": "broj",
+  "start": 40.48,
+  "end": 40.82
+ },
+ {
+  "word": "i",
+  "start": 40.82,
+  "end": 41.66
+ },
+ {
+  "word": "dogovorite",
+  "start": 41.66,
+  "end": 42.18
+ },
+ {
+  "word": "porodičnu",
+  "start": 42.18,
+  "end": 42.86
+ },
+ {
+  "word": "šifru.",
+  "start": 42.86,
+  "end": 43.24
+ },
+ {
+  "word": "Rečku",
+  "start": 43.76,
+  "end": 44.24
+ },
+ {
+  "word": "ju",
+  "start": 44.24,
+  "end": 44.32
+ },
+ {
+  "word": "znate",
+  "start": 44.32,
+  "end": 44.58
+ },
+ {
+  "word": "samo",
+  "start": 44.58,
+  "end": 44.8
+ },
+ {
+  "word": "vi.",
+  "start": 44.8,
+  "end": 45.0
+ },
+ {
+  "word": "Šifra",
+  "start": 45.78,
+  "end": 46.28
+ },
+ {
+  "word": "nije",
+  "start": 46.28,
+  "end": 46.48
+ },
+ {
+  "word": "datum",
+  "start": 46.48,
+  "end": 46.82
+ },
+ {
+  "word": "rođenja,",
+  "start": 46.82,
+  "end": 47.32
+ },
+ {
+  "word": "nije",
+  "start": 47.76,
+  "end": 47.96
+ },
+ {
+  "word": "ime",
+  "start": 47.96,
+  "end": 48.16
+ },
+ {
+  "word": "ljubimca,",
+  "start": 48.16,
+  "end": 48.74
+ },
+ {
+  "word": "nije",
+  "start": 49.18,
+  "end": 49.3
+ },
+ {
+  "word": "adresa.",
+  "start": 49.3,
+  "end": 49.84
+ },
+ {
+  "word": "Rečku",
+  "start": 50.38,
+  "end": 51.08
+ },
+ {
+  "word": "ju",
+  "start": 51.08,
+  "end": 51.18
+ },
+ {
+  "word": "nikde",
+  "start": 51.18,
+  "end": 51.56
+ },
+ {
+  "word": "ne",
+  "start": 51.56,
+  "end": 51.7
+ },
+ {
+  "word": "pišete.",
+  "start": 51.7,
+  "end": 52.1
+ },
+ {
+  "word": "Ako",
+  "start": 53.04,
+  "end": 53.34
+ },
+ {
+  "word": "je",
+  "start": 53.34,
+  "end": 53.4
+ },
+ {
+  "word": "novac",
+  "start": 53.4,
+  "end": 53.64
+ },
+ {
+  "word": "već",
+  "start": 53.64,
+  "end": 53.82
+ },
+ {
+  "word": "poslat,",
+  "start": 53.82,
+  "end": 54.22
+ },
+ {
+  "word": "odmah",
+  "start": 54.8,
+  "end": 55.14
+ },
+ {
+  "word": "javi",
+  "start": 55.14,
+  "end": 55.38
+ },
+ {
+  "word": "banci,",
+  "start": 55.38,
+  "end": 55.8
+ },
+ {
+  "word": "zatim",
+  "start": 56.48,
+  "end": 56.88
+ },
+ {
+  "word": "prijavi",
+  "start": 56.88,
+  "end": 57.18
+ },
+ {
+  "word": "prevaru",
+  "start": 57.18,
+  "end": 57.6
+ },
+ {
+  "word": "policiji.",
+  "start": 57.6,
+  "end": 58.08
+ },
+ {
+  "word": "Sačuvaj",
+  "start": 58.08,
+  "end": 59.28
+ },
+ {
+  "word": "poruke",
+  "start": 59.28,
+  "end": 59.76
+ },
+ {
+  "word": "i",
+  "start": 59.76,
+  "end": 60.04
+ },
+ {
+  "word": "broj",
+  "start": 60.04,
+  "end": 60.38
+ },
+ {
+  "word": "sa",
+  "start": 60.38,
+  "end": 60.52
+ },
+ {
+  "word": "kog",
+  "start": 60.52,
+  "end": 60.7
+ },
+ {
+  "word": "je",
+  "start": 60.7,
+  "end": 60.78
+ },
+ {
+  "word": "stigao",
+  "start": 60.78,
+  "end": 61.12
+ },
+ {
+  "word": "posiv.",
+  "start": 61.12,
+  "end": 61.48
+ },
+ {
+  "word": "Posvali",
+  "start": 62.22,
+  "end": 62.74
+ },
+ {
+  "word": "ovo",
+  "start": 62.74,
+  "end": 62.94
+ },
+ {
+  "word": "mami",
+  "start": 62.94,
+  "end": 63.18
+ },
+ {
+  "word": "i",
+  "start": 63.18,
+  "end": 63.96
+ },
+ {
+  "word": "odmah",
+  "start": 63.96,
+  "end": 64.24
+ },
+ {
+  "word": "dogovorite",
+  "start": 64.24,
+  "end": 64.76
+ },
+ {
+  "word": "šifru.",
+  "start": 64.76,
+  "end": 65.12
+ }
+]

@@ -1,0 +1,4 @@
+== C.wav delova 8 reci 233 / 234
+  deo 35-51s  tekst: 'presavijen'  cuje: 'presavijan'
+  deo 51-68s  tekst: 'sina'  cuje: 'sin'
+  deo 118-130s  tekst: 'a'  cuje: ''

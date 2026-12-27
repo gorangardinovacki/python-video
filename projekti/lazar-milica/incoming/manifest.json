@@ -1,0 +1,936 @@
+{
+  "project": "Lazar i Milica",
+  "version": "full-assets-v1-approved-faces-v3",
+  "asset_count": 24,
+  "narration_children": "sedmoro",
+  "character_identity": "User-approved V3 faces used as the exact references; original casting references included under references/.",
+  "resolution_note": "Delivery dimensions are exact; generated originals were smaller and resampled. Not claimed as native 4K generations. B07 is a real 2250x4000 photograph downsampled to 2160x3840.",
+  "assets": [
+    {
+      "id": "L01",
+      "path": "img/L01-lazar-pehar.png",
+      "kind": "character",
+      "description": "Lazar sa srebrnim vrčem",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nUse the attached image as the EXACT FACE REFERENCE. Same person, same facial features as the user-approved V3. Preserve distinctive eyes, brows, nose, mouth, jaw and facial proportions. Preserve the V3 reference's short dark beard and medium-length wavy hair for young Lazar; do not revert to an earlier dense-bearded version. For Milica preserve the V3 face, low braided dark-chestnut hairstyle and pearl hairband, unless the scene explicitly alters the accessories. Keep facial identity stable despite pose, costume or age changes.\nYoung adult Lazar, about 26, waist up, wearing a SIMPLE dark wine-red medieval court tunic with restrained narrow antique-gold collar trim, no crown and no heavy royal mantle. Both hands naturally hold ONE elegant silver medieval WINE JUG at chest-to-waist height. One hand grips its handle, the other supports the base, five natural fingers per visible hand, believable weight. The jug is clearly a PITCHER with a handle and pouring lip, not a goblet. His wrist is slightly tilted as if distracted while serving, dreamy thoughtful gaze off-camera, warm honest expression, mouth closed. No wine spill in this character asset; the spill is a separate prop. Three-quarter torso facing slightly right, face almost frontal and fully visible. Soft candlelike golden key from upper camera-left. Portrait 4:5, ideally 1600x2000.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [
+        "L01-lazar-mladi-referenca-v3.png"
+      ],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "0f4a4b79623048fe534179cc8a964ad49fa7c44525de70637c70200f9a0270ae",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 1610026,
+        "near_opaque_pixels": 1525033,
+        "visible_bbox_alpha_gt_8": [
+          95,
+          251,
+          1501,
+          2000
+        ],
+        "top_clear_fraction": 0.1255,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "L02",
+      "path": "img/L02-car-dusan.png",
+      "kind": "character",
+      "description": "Car Dušan",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nONE powerful wise Serbian emperor Dušan in his mid-forties, distinct from Lazar: broad dignified face, deep-set dark eyes, strong nose, long dark brown beard with only a hint of gray. A plausible Byzantine-inspired GOLD DOMED ceremonial crown with modest hanging pearl pendants, not a Western fantasy tiara. Deep PURPLE silk court robe with refined antique-gold embroidered bands, structured but natural fabric. Waist-up, shoulders square, head slightly turned toward frame left, a kind knowing restrained smile, authority without menace. Hands relaxed below visible waist crop; no scepter needed. Entire crown, pendants and beard visible with generous headroom, no crown touching frame. Warm soft upper-left candle key, controlled glints on metal and pearls. Portrait 4:5, ideally 1600x2000.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "69cc85f48719bab803e13466f6303c66872d64c03ea47009fd129d16db229e19",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 1862175,
+        "near_opaque_pixels": 1279869,
+        "visible_bbox_alpha_gt_8": [
+          95,
+          343,
+          1504,
+          2000
+        ],
+        "top_clear_fraction": 0.1715,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "L03",
+      "path": "img/L03-milica-portret.png",
+      "kind": "character",
+      "description": "Prihvaćeni Milicin portret V3",
+      "generator": "OpenAI image_gen; reuse approved V3",
+      "prompt": "Reuse the exact user-approved L03 Milica V3 portrait without changing the face, emerald-green costume, burgundy mantle or light. Only proportional delivery sizing and transparent headroom padding.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": true,
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "b5daa21f194d29ac06f9b005741a539cdfc6539478711cfc82b1e7b10ce0210c",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 1611683,
+        "near_opaque_pixels": 1530287,
+        "visible_bbox_alpha_gt_8": [
+          81,
+          242,
+          1518,
+          2000
+        ],
+        "top_clear_fraction": 0.121,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "L04",
+      "path": "img/L04-braca.png",
+      "kind": "character",
+      "description": "Pet braće Jugovića",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nONE GROUP of EXACTLY FIVE distinct adult medieval Serbian noble brothers, about 24–38, waist up, standing closely side by side in a gently staggered single row. Five different fully visible faces and different natural dark beards/hairstyles: one clean-shaven, one light stubble, one short beard, one wavy longer hair, one slightly older with a fuller beard. Do not repeat the same face. Proud protective restrained expressions, looking just off-camera as if guarding their sister. Mail shirts, modest metal shoulder pieces and rich dark RED cloaks, realistic medieval attire, no helmets. Each has a sword in its sheath low at his waist; hands rest on the SWORD HILTS, no drawn blades, no attack. Keep all ten visible hands anatomically credible or let some rest behind the garment naturally; never extra hands or fingers. All FIVE complete heads clearly separated with breathing room, no overlapping face, no cropped edge person. Balanced horizontal group composition, landscape 8:5 canvas, ideally 3200x2000, ample top margin and wide enough for all five. This is one shared group cutout, not five panels.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1586,
+        992
+      ],
+      "delivered_dimensions_px": [
+        3200,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "da6aafcd16ebd1d4b6ca64e71007645808a174fd41139c8e539387e38951ad87",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 2767656,
+        "near_opaque_pixels": 3482742,
+        "visible_bbox_alpha_gt_8": [
+          193,
+          442,
+          3007,
+          2000
+        ],
+        "top_clear_fraction": 0.221,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "L05",
+      "path": "img/L05-jug-bogdan.png",
+      "kind": "character",
+      "description": "Jug Bogdan sa otvorenom knjigom",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nONE elderly Serbian noble patriarch Jug Bogdan, about 70, a long white beard, lined intelligent face and pale gray-brown eyes, solemn but kind. Dark forest-green robe with restrained brown fur-trimmed collar and narrow gold trim, no crown or hat. Waist-up, holding ONE large OPEN ancient leather-bound book naturally in both hands at waist/chest height. Both pages visible at a slight upward angle; thick yellowed parchment, ONLY faded abstract ornamental marks and non-readable decorative strokes, no letters, words or numbers. Natural book weight, realistic binding and hands, fingers not fused with pages. His face looks down toward the book but remains clearly readable, brows slightly raised as if discovering destiny. Warm soft key from upper camera-left, no magical rays or external glow. Portrait 4:5, ideally 1600x2000.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "182430f3c261be8ca41519cad9d4e2bf9740ed2f20d64a23939ac06041e9afe3",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 1544457,
+        "near_opaque_pixels": 1592938,
+        "visible_bbox_alpha_gt_8": [
+          96,
+          373,
+          1500,
+          2000
+        ],
+        "top_clear_fraction": 0.1865,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "L06",
+      "path": "img/L06-lazar-susret.png",
+      "kind": "character",
+      "description": "Lazar pri prvom susretu",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nUse the attached image as the EXACT FACE REFERENCE. Same person, same facial features as the user-approved V3. Preserve distinctive eyes, brows, nose, mouth, jaw and facial proportions. Preserve the V3 reference's short dark beard and medium-length wavy hair for young Lazar; do not revert to an earlier dense-bearded version. For Milica preserve the V3 face, low braided dark-chestnut hairstyle and pearl hairband, unless the scene explicitly alters the accessories. Keep facial identity stable despite pose, costume or age changes.\nYoung Lazar, same approved V3 man, waist up, three-quarter view FACING FRAME RIGHT toward Milica, head slightly turned so both eyes and the exact facial identity remain visible. Festive medieval WHITE/IVORY linen-and-silk tunic with restrained dark RED and antique-gold embroidered bands and a small red shoulder drape, no crown or armor. His face shows a quiet amazed loving first-glance expression: eyes attentive and softened, mouth very slightly parted or gently closed, no theatrical grin. Arms relaxed, hands low outside crop. Soft golden outdoor light from upper camera-left, controlled cool natural fill. Entire hair and shoulders visible with headroom. Portrait 4:5, ideally 1600x2000.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [
+        "L01-lazar-mladi-referenca-v3.png"
+      ],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "68d9db46d2700a52127045f78d76e5357aee76f63c4f18e4d9db7eb415c5bfa9",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 1599004,
+        "near_opaque_pixels": 1541994,
+        "visible_bbox_alpha_gt_8": [
+          91,
+          263,
+          1509,
+          2000
+        ],
+        "top_clear_fraction": 0.1315,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "L07",
+      "path": "img/L07-milica-susret.png",
+      "kind": "character",
+      "description": "Milica pri prvom susretu",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Edit the attached isolated Milica character. ONE precise composition correction: she must face toward FRAME LEFT, looking at a man positioned to the LEFT of the image, not toward frame right as she does now. Mirror the subject's pose orientation so that nose direction, eye gaze and three-quarter torso clearly turn LEFT. Keep both eyes and the same exact recognizable approved V3 face visible. Preserve her identity, age, dark braided hair with little flowers and pearl band, light ivory festive gown with blue-gold accents, earrings, expression and all fabric detail. Keep a gentle shy loving closed-mouth smile. Maintain softly cinematic warm golden lighting with readable face, genuine alpha transparency, no background. Complete head and hair, 12% headroom, clean waist-up bottom crop. No additional people, new objects, text, opaque backdrop or checkerboard. The crucial final check is: her gaze and nose point to the LEFT EDGE of the picture. One transparent PNG, not a contact sheet.",
+      "initial_prompt_before_edit": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nUse the attached image as the EXACT FACE REFERENCE. Same person, same facial features as the user-approved V3. Preserve distinctive eyes, brows, nose, mouth, jaw and facial proportions. Preserve the V3 reference's short dark beard and medium-length wavy hair for young Lazar; do not revert to an earlier dense-bearded version. For Milica preserve the V3 face, low braided dark-chestnut hairstyle and pearl hairband, unless the scene explicitly alters the accessories. Keep facial identity stable despite pose, costume or age changes.\nYoung adult Milica, same approved V3 woman, waist up, three-quarter view FACING FRAME LEFT toward Lazar, both eyes and her exact distinctive face still visible. Festive light IVORY/CREAM medieval silk dress, modest neckline and fine antique-gold embroidered edge, subtle pale-blue fabric accent, no crown. Dark chestnut hair remains arranged in her recognizable low braids with a few small delicate wildflowers tucked near the side, no modern bridal styling. Shy loving soft smile, warm direct glance toward her partner, quiet poise rather than exaggerated coy posing. Hands naturally low outside crop. Soft golden outdoor key from upper camera-left and gentle neutral fill, matching L06. Portrait 4:5, ideally 1600x2000.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "reference_images": [
+        "L03-milica-mlada-referenca-v3.png"
+      ],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "123397aa0f8eaf7cc3030bf3fbfcfc6d59080931285fb0bc1f44097d7a7c99e2",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 1735528,
+        "near_opaque_pixels": 1407705,
+        "visible_bbox_alpha_gt_8": [
+          95,
+          300,
+          1504,
+          2000
+        ],
+        "top_clear_fraction": 0.15,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "L08",
+      "path": "img/L08-par-vladari.png",
+      "kind": "character",
+      "description": "Lazar i Milica kao vladari",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nThe TWO attached references establish separate exact identities: IMAGE 1 is Lazar, IMAGE 2 is Milica. Preserve both approved V3 faces and their distinctive facial structure. Do not swap, merge or replace their faces. Age only where specified, retaining each person's recognizability.\nExactly TWO people, Lazar on frame LEFT and Milica on frame RIGHT, standing side by side, waist up, HOLDING EACH OTHER'S nearest HAND naturally at lower center. Both around 45: age the V3 faces modestly with fine eye/forehead lines, a little mature facial definition, only subtle gray in Lazar's dark short beard/hair, keeping clear recognizable identities. Lazar wears a plausible restrained medieval Serbian noble crown and deep RED and GOLD robe, Milica wears a refined medieval crown over braided hair and a DARK BLUE and GOLD robe. Natural heavy silk/brocade texture and delicate goldwork, not fantasy jewelry. They look forward with dignity and a gentle shared warmth, subtle hint of smile, not rigid mannequin poses. Four hands total, joined pair anatomically correct, remaining hands naturally low. Both complete crowns and heads and shoulders within frame, generous margin above. Horizontal 6:5 composition, ideally 2400x2000, enough space between heads. Soft warm upper-left key and matching neutral fill.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [
+        "L01-lazar-mladi-referenca-v3.png",
+        "L03-milica-mlada-referenca-v3.png"
+      ],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1374,
+        1145
+      ],
+      "delivered_dimensions_px": [
+        2400,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "6bc1d00f78ed708a97ec1e2f23220b7d8834c8259903fd88e370195c3667fd77",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 2346433,
+        "near_opaque_pixels": 2354706,
+        "visible_bbox_alpha_gt_8": [
+          144,
+          244,
+          2256,
+          2000
+        ],
+        "top_clear_fraction": 0.122,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "L09",
+      "path": "img/L09-lazar-oklop.png",
+      "kind": "character",
+      "description": "Stariji Lazar u oklopu",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nUse the attached image as the EXACT FACE REFERENCE. Same person, same facial features as the user-approved V3. Preserve distinctive eyes, brows, nose, mouth, jaw and facial proportions. Preserve the V3 reference's short dark beard and medium-length wavy hair for young Lazar; do not revert to an earlier dense-bearded version. For Milica preserve the V3 face, low braided dark-chestnut hairstyle and pearl hairband, unless the scene explicitly alters the accessories. Keep facial identity stable despite pose, costume or age changes.\nThe SAME Lazar aged to about 60, preserve his V3 nose, eye spacing, jaw and mouth; believable age lines, gray at temples and a GRAY short-to-medium beard. Waist up, determined noble expression, gaze slightly toward frame right, no aggression. Historically grounded late-fourteenth-century plate-and-CHAINMAIL armor with modest steel elements, dark red cloak fastened over one shoulder, simple period belt low in crop. NO helmet so entire hair and face are visible. No drawn weapon, blood, wounds or battle damage. Soft dramatic golden key from upper camera-left with restrained cool dawn fill, controlled authentic steel reflections, natural skin and age. Portrait 4:5, ideally 1600x2000.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [
+        "L01-lazar-mladi-referenca-v3.png"
+      ],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "92e4f826fee66fe28feb809f21f6bafcf254774980ddab0eb05fbf7835b4171c",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 1575966,
+        "near_opaque_pixels": 1572225,
+        "visible_bbox_alpha_gt_8": [
+          108,
+          296,
+          1504,
+          2000
+        ],
+        "top_clear_fraction": 0.148,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "L10",
+      "path": "img/L10-milica-stub.png",
+      "kind": "character",
+      "description": "Zrela Milica, dostojanstvo",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nUse the attached image as the EXACT FACE REFERENCE. Same person, same facial features as the user-approved V3. Preserve distinctive eyes, brows, nose, mouth, jaw and facial proportions. Preserve the V3 reference's short dark beard and medium-length wavy hair for young Lazar; do not revert to an earlier dense-bearded version. For Milica preserve the V3 face, low braided dark-chestnut hairstyle and pearl hairband, unless the scene explicitly alters the accessories. Keep facial identity stable despite pose, costume or age changes.\nThe SAME Milica aged to about 50, preserve the approved V3 almond eyes, refined nose, shaped lips and cheek structure. Gentle eye and forehead age lines, slight mature cheek volume, dignified natural beauty without a beauty filter. Waist up, calm quiet strength, face nearly frontal with a restrained thoughtful expression, no sadness caricature. Dark NAVY noble Byzantine-inspired dress with narrow gold embroidery, a LIGHT CREAM VEIL arranged over her braided hair beneath a thin refined golden crown/headband. Both hands FOLDED naturally at waist level, five realistic fingers per hand, no extra digits, relaxed overlap. Entire veil and head ornament fully in frame with headroom. Soft warm golden upper-left key and neutral cool fill. Portrait 4:5, ideally 1600x2000.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [
+        "L03-milica-mlada-referenca-v3.png"
+      ],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "851ade15b178b57238538197306061b07e34268d70f6a93b7f28187d075162fb",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 1471167,
+        "near_opaque_pixels": 1694392,
+        "visible_bbox_alpha_gt_8": [
+          85,
+          245,
+          1514,
+          2000
+        ],
+        "top_clear_fraction": 0.1225,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "L11",
+      "path": "img/L11-par-s-ledja.png",
+      "kind": "character",
+      "description": "Par s leđa",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nThe TWO attached references establish separate exact identities: IMAGE 1 is Lazar, IMAGE 2 is Milica. Preserve both approved V3 faces and their distinctive facial structure. Do not swap, merge or replace their faces. Age only where specified, retaining each person's recognizability.\nExactly TWO full-length figures seen from BEHIND only: Lazar on frame LEFT, Milica on frame RIGHT, walking away together and holding their nearest hands naturally between them. Same adult body types and hairstyles as approved references. Lazar wears a long dark wine-red royal cloak with restrained antique-gold edge, Milica wears a long dark blue cloak with subtle gold edging and a light cream veil over her braided hair. Calm graceful natural walking stance, feet and the entire hems visible, no windstorm. Show ONLY backs of heads, no turned faces or duplicated frontal portraits. Believable joined hands and exactly four arms total. Full figures including footwear have clear space around them and under feet; do not crop cloaks. Portrait 9:13, ideally 1800x2600. Warm late-afternoon edge from upper left, soft neutral fill. Figures only, no path, sun, terrain or ground shadow.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [
+        "L01-lazar-mladi-referenca-v3.png",
+        "L03-milica-mlada-referenca-v3.png"
+      ],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1043,
+        1508
+      ],
+      "delivered_dimensions_px": [
+        1800,
+        2600
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "db71085edd9a05b437b818fcaa5c3be87ea9f3e15c49437a1b03066bd7354c1c",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 2330445,
+        "near_opaque_pixels": 2223950,
+        "visible_bbox_alpha_gt_8": [
+          117,
+          423,
+          1695,
+          2531
+        ],
+        "top_clear_fraction": 0.1627,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "P01",
+      "path": "img/P01-zlatna-casa.png",
+      "kind": "prop",
+      "description": "Zlatni pehar i preliveno vino",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nONE ornate medieval GOLDEN GOBLET, slightly tilted about 15 degrees, dark RED WINE overflowing its rim in a graceful believable small splash frozen in motion. Rich hammered gold, subtle engraved geometric and vine ornament with NO letters/symbolic writing, slender stem and stable broad foot. The complete goblet and full splash arc and a few droplets all fit inside frame with generous margins. Realistic wine translucency, surface tension and controlled highlights, no giant liquid explosion or unnatural floating fragments. No hand, table or floor. Warm soft upper-left candlelike key with neutral fill. Portrait 4:5, ideally 1600x2000.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "343c2da2985c99560b9454f42c08fc6d5feb5eec9f15619152f5a44437080f8c",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 2616447,
+        "near_opaque_pixels": 527212,
+        "visible_bbox_alpha_gt_8": [
+          224,
+          263,
+          1370,
+          1789
+        ],
+        "top_clear_fraction": 0.1315,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "P02",
+      "path": "img/P02-knjiga.png",
+      "kind": "prop",
+      "description": "Otvorena starostavna knjiga",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Extract and finish ONLY THE OPEN BOOK from the supplied image as one isolated object. The final image must contain exactly ONE large ancient open leather-bound book and NOTHING ELSE. Remove BOTH PEOPLE completely, including their heads, hair, crowns, clothing, arms, ALL HANDS AND FINGERS. Reconstruct the book's cover edges naturally where their hands obscured it. Keep the same beautiful aged brown leather binding, thick yellowed pages, subtle warm golden light on the pages and faded decorative ornament, but NO readable letters, words, numbers or symbols resembling a real script. Show the entire open book from a slightly elevated front angle, all cover edges visible with clear margins. No table, floor, lectern or background. GENUINE transparent alpha background all around the book and where people used to be; no painted checkerboard, solid black backdrop, shadow rectangle or external glow. Photorealistic cinematic historical prop photography, detailed leather and parchment, soft warm upper-left key. Square PNG composition. No human, animal, face, portrait, bust, hand or body part of any kind. OBJECT ONLY.",
+      "initial_prompt_before_edit": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nONE large ancient OPEN leather-bound book seen from a slightly raised FRONT view, both broad yellowed parchment pages visible, aged brown leather cover, thick binding, modest worn metal corners. Pages have ONLY faint unreadable abstract ornamental curls and faded decorative strokes, absolutely no real letters, words, numbers or legible script. Gentle warm GOLDEN LIGHT seems to rise softly from the open pages but stays close to the page surface and inside the object silhouette; no large external halo, rays, sparkles or background glow. Natural page curvature, realistic paper edges, weight and binding. No hands, table, lectern or floor. The entire open book lies diagonally in one unified object, no extra books. Square composition, ideally 2000x2000, with clear margins around cover edges.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1254,
+        1254
+      ],
+      "delivered_dimensions_px": [
+        2000,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "9fee5bd5e05b0b2c996472ebc97f00c2be07cca826cb997417a4f23c73a5bdd2",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 2106307,
+        "near_opaque_pixels": 1830325,
+        "visible_bbox_alpha_gt_8": [
+          154,
+          456,
+          1847,
+          1687
+        ],
+        "top_clear_fraction": 0.228,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "P03",
+      "path": "img/P03-bozur.png",
+      "kind": "prop",
+      "description": "Crveni božur",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nONE botanically believable deep crimson-red wild PEONY flower, open single-to-semi-double blossom with a visible subtle golden stamen center, richly layered but natural petals, short green stem and two modest leaves. A few detached red petals float near the blossom to one side, no additional whole flowers. Poetic restrained composition, detailed soft petal veins, natural realistic texture and lighting, warm golden side key from upper camera-left, muted cool fill, not plastic, no artificial dew glitter. Complete bloom, stem and all detached petals visible within clear margins. Portrait 4:5, ideally 1600x2000.\nGenuine TRANSPARENT alpha background, subject only, no scenery, room, ground, external cast shadow, white outline, halo, glow around silhouette, opaque black backdrop or painted checkerboard. Complete head and hair, at least 12% clear space above head and 6% side margins. Waist-up figures end cleanly at bottom canvas edge. Realistic hands with anatomically correct fingers. ONE standalone asset, no contact sheet or border.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        1122,
+        1402
+      ],
+      "delivered_dimensions_px": [
+        1600,
+        2000
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Proportional Lanczos sizing and transparent canvas padding only; original generated alpha preserved; no programmatic background removal or creative retouching."
+      ],
+      "sha256": "8edf47998d5efc628d9959d658cef3c635c35c41f8841fb7ff225d03c1bd86f4",
+      "transparency": {
+        "required": true,
+        "verified": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 2298128,
+        "near_opaque_pixels": 815758,
+        "visible_bbox_alpha_gt_8": [
+          191,
+          410,
+          1418,
+          1824
+        ],
+        "top_clear_fraction": 0.205,
+        "light_dark_review": "passed: visually reviewed on light cream and dark navy backgrounds"
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "B01",
+      "path": "img/B01-gozba.png",
+      "kind": "background",
+      "description": "Sto za gozbu",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nA dark medieval banquet-table close view in a stone Serbian court room, golden beeswax candles at the side edges and farther back, rich dark RED cloth runner, worn dark wood, simple period metal plates and modest bread at the sides. The CENTER foreground/table area is EMPTY and calm for compositing the golden spilling goblet later: no goblet or wine jug already in the center. Deep navy-brown shadows, believable candle reflections and film depth, no excessive food clutter. Upper third a softly out-of-focus dark stone wall and gentle distant candle bokeh with minimal detail, room is empty.\nONE FULLY OPAQUE VERTICAL 9:16 background plate, ideally 2160x3840 pixels. NO PEOPLE, human silhouettes or reflected people. Upper third is calm, low-detail and uncluttered for text added later; main architecture/landscape is concentrated in middle and lower frame. Keep center usable for compositing separate characters. No written text anywhere, even on banners, books, icons or stonework.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos delivery sizing, minimal centered aspect-ratio fit; no generated material added in postproduction."
+      ],
+      "sha256": "1cef1b9c210ffdf23f8acd261cbaed258e543690314d5da4ffa0ae77d049b209",
+      "transparency": {
+        "required": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "B02",
+      "path": "img/B02-dvor.png",
+      "kind": "background",
+      "description": "Prestonа dvorana",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nA grand medieval SERBIAN THRONE HALL with Byzantine-influenced stone arches, modest period fresco fragments on distant walls, warm torches and candle stands at the outer sides, plain deep red hanging banners WITHOUT symbols or writing. A dignified EMPTY throne is modestly visible far in the background, not a giant fantasy iron throne. Broad open central stone floor and midframe space for compositing Lazar and emperor Dušan, no furniture crossing the foreground characters. Warm amber sidelight, cool shadow depth, dusty atmospheric perspective kept delicate, plausible human scale. Upper third calm shadowed stone vault, not densely patterned. No people or figures painted as realistic foreground persons; distant frescoes soft and indistinct.\nONE FULLY OPAQUE VERTICAL 9:16 background plate, ideally 2160x3840 pixels. NO PEOPLE, human silhouettes or reflected people. Upper third is calm, low-detail and uncluttered for text added later; main architecture/landscape is concentrated in middle and lower frame. Keep center usable for compositing separate characters. No written text anywhere, even on banners, books, icons or stonework.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos delivery sizing, minimal centered aspect-ratio fit; no generated material added in postproduction."
+      ],
+      "sha256": "5ce511d3034dc2e873fc93fdf2058007e3ac32782c96b6c06f6a02f9549edb0f",
+      "transparency": {
+        "required": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "B03",
+      "path": "img/B03-kula.png",
+      "kind": "background",
+      "description": "Kula sa vrtom",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nA refined medieval stone TOWER ROOM, an arched window at camera-left opening toward a blooming walled garden, soft golden MORNING LIGHT through the window, believable thick masonry and simple elegant period cloth curtain. Quiet feminine domestic nobility suggested by one small carved wooden chest to the far side, no dressing mirror, no modern furniture. Broad calm stone wall in upper third for text, open softly shadowed central area for Milica's portrait, uncluttered lower foreground. Realistic stone, wood and textile textures, warm ivory and muted greenery outside, delicate depth with no fantasy castle excess.\nONE FULLY OPAQUE VERTICAL 9:16 background plate, ideally 2160x3840 pixels. NO PEOPLE, human silhouettes or reflected people. Upper third is calm, low-detail and uncluttered for text added later; main architecture/landscape is concentrated in middle and lower frame. Keep center usable for compositing separate characters. No written text anywhere, even on banners, books, icons or stonework.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos delivery sizing, minimal centered aspect-ratio fit; no generated material added in postproduction."
+      ],
+      "sha256": "1a338b8e9037057c31fd598586430f152aa87f63c3611697649ebb4f37b990b6",
+      "transparency": {
+        "required": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "B04",
+      "path": "img/B04-dvorana.png",
+      "kind": "background",
+      "description": "Dvorana za braću",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nA dark stone hall within a medieval Serbian noble FORTRESS, heavy wooden ceiling beams high above, low fireplace glow from the SIDE, a few simple benches against far side walls. Restrained tense atmosphere created by warm firelit edges and deep cool stone shadows, not horror. Large empty central and lower-middle space for a group of five noble brothers, no large table or objects in front of their waists. Upper third calm shadowed wall/beam area, no crowd, armor displays or weapons floating on walls. Natural medieval architecture, believable hearth smoke and candle light, controlled exposure.\nONE FULLY OPAQUE VERTICAL 9:16 background plate, ideally 2160x3840 pixels. NO PEOPLE, human silhouettes or reflected people. Upper third is calm, low-detail and uncluttered for text added later; main architecture/landscape is concentrated in middle and lower frame. Keep center usable for compositing separate characters. No written text anywhere, even on banners, books, icons or stonework.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos delivery sizing, minimal centered aspect-ratio fit; no generated material added in postproduction."
+      ],
+      "sha256": "096c2ac119724e29c158dfd782844a7b885a8461f4c0fa4d09cd0c6bf7da4b41",
+      "transparency": {
+        "required": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "B05",
+      "path": "img/B05-odaja-knjiga.png",
+      "kind": "background",
+      "description": "Odaja sa rukopisima",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nAn ancient dim medieval Serbian manuscript CHAMBER, rough stone walls, a few old leather-bound manuscripts on shelves along the SIDES, small understated devotional panels far to one side without any readable inscriptions or letters. ONE soft shaft of golden light from a high narrow side window, delicate dust particles in the beam. Central middle and lower area open for compositing the old patriarch holding a book; no foreground book or lectern blocking the figure. Upper third mainly calm shadowed masonry for captions. Realistic vellum, aged wood and stone, reverent scholarly atmosphere, no magical library, fantasy runes or glowing books.\nONE FULLY OPAQUE VERTICAL 9:16 background plate, ideally 2160x3840 pixels. NO PEOPLE, human silhouettes or reflected people. Upper third is calm, low-detail and uncluttered for text added later; main architecture/landscape is concentrated in middle and lower frame. Keep center usable for compositing separate characters. No written text anywhere, even on banners, books, icons or stonework.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos delivery sizing, minimal centered aspect-ratio fit; no generated material added in postproduction."
+      ],
+      "sha256": "c699412832b6bf60311f09a54e0774145fa3297a48090d72b7f6376feeb65102",
+      "transparency": {
+        "required": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "B06",
+      "path": "img/B06-sabor.png",
+      "kind": "background",
+      "description": "Crkveni sabor bez ljudi",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nA summer CHURCH-GATHERING LOCATION in a meadow, prepared but EMPTY, with a small plausible fourteenth-century Serbian stone church at a moderate distance, a few plain WHITE medieval canvas tents to the sides, meadow flowers along the low foreground and green tree edges. Golden-hour sunlight from upper camera-left, warm inviting peaceful air, real rural landscape and natural perspective. Keep central middle/lower meadow open for compositing the two young lovers, with no tent ropes crossing their face/hand area. Upper third mostly calm softly graded sky. No festival flags, modern marquees, plastic chairs, electric poles, cars or contemporary objects.\nONE FULLY OPAQUE VERTICAL 9:16 background plate, ideally 2160x3840 pixels. NO PEOPLE, human silhouettes or reflected people. Upper third is calm, low-detail and uncluttered for text added later; main architecture/landscape is concentrated in middle and lower frame. Keep center usable for compositing separate characters. No written text anywhere, even on banners, books, icons or stonework.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos delivery sizing, minimal centered aspect-ratio fit; no generated material added in postproduction."
+      ],
+      "sha256": "24f0ff266a42b281925d378461589a9b67e5d469345667a5844a6696c006e143",
+      "transparency": {
+        "required": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "B07",
+      "path": "img/B07-ljubostinja.png",
+      "kind": "background",
+      "description": "Stvarna fotografija Ljubostinje",
+      "generator": "Licensed photograph",
+      "prompt": "No generation. Real licensed photograph of Ljubostinja, Katarina Pavličević, CC BY-SA 4.0, resized from 2250x4000 to 2160x3840. Architecture and sky preserved.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        2250,
+        4000
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "upscaled": false,
+      "postprocessing": [
+        "Lanczos delivery sizing, minimal centered aspect-ratio fit; no generated material added in postproduction."
+      ],
+      "sha256": "baaf2302d381edafc24b472b63190875328d49bcbd42b2fd95c3c331e2842592",
+      "transparency": {
+        "required": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed",
+      "author": "Katarina Pavličević",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Manastir_Ljubostinja_u_Trsteniku.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_file": "B07-licenca.txt"
+    },
+    {
+      "id": "B08",
+      "path": "img/B08-srbija.png",
+      "kind": "background",
+      "description": "Srbija, dolina i tvrđava",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nA sweeping real-looking medieval SERBIAN VALLEY with a winding calm river, wooded rolling hills and a modest plausible stone FORTRESS on a middle-distance hill, small sparse medieval rural rooftops far below. Bright warm late-afternoon sunlight, green-gold vegetation, gentle atmospheric perspective, a hopeful thriving realm. View from a slightly elevated grassy foreground, no modern infrastructure, no modern roads, railways or huge fantasy towers. Keep lower-center foreground simple for compositing the ruler couple; fortress is offset and not a competing central monument. Upper third open calm pale golden-blue sky suitable for captions.\nONE FULLY OPAQUE VERTICAL 9:16 background plate, ideally 2160x3840 pixels. NO PEOPLE, human silhouettes or reflected people. Upper third is calm, low-detail and uncluttered for text added later; main architecture/landscape is concentrated in middle and lower frame. Keep center usable for compositing separate characters. No written text anywhere, even on banners, books, icons or stonework.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos delivery sizing, minimal centered aspect-ratio fit; no generated material added in postproduction."
+      ],
+      "sha256": "05b482e31bc15425dd65ddc9fc46d55299946ff2c9bd773a30ea6b3c81ebf72f",
+      "transparency": {
+        "required": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "B09",
+      "path": "img/B09-polje.png",
+      "kind": "background",
+      "description": "Polje božura",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nA wide serene field of deep RED PEONIES at DAWN, not a battle. Natural flowers in the lower third with subtle green foliage, open middle-distance meadow, light low fog and distant muted hills. Dramatic but restrained red and GOLD dawn clouds low toward the horizon, soft quiet darker cloud/sky in the upper third for text. Emotional dignity, courage and memory, beautiful soft grazing golden light with cool morning shadows. No exaggerated fantasy blood-red sky, no poppies mistaken for peonies, no soldiers, bodies, weapons, flags, fires or debris. Leave a calm open midframe area for an armored older Lazar and a mature Milica to be composited.\nONE FULLY OPAQUE VERTICAL 9:16 background plate, ideally 2160x3840 pixels. NO PEOPLE, human silhouettes or reflected people. Upper third is calm, low-detail and uncluttered for text added later; main architecture/landscape is concentrated in middle and lower frame. Keep center usable for compositing separate characters. No written text anywhere, even on banners, books, icons or stonework.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos delivery sizing, minimal centered aspect-ratio fit; no generated material added in postproduction."
+      ],
+      "sha256": "88e58a0547d256a89c6f4221253d0d0bd043731617a73d4af258bdf6c47766ec",
+      "transparency": {
+        "required": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    },
+    {
+      "id": "B10",
+      "path": "img/B10-vecnost.png",
+      "kind": "background",
+      "description": "Put ka zlatnom zalasku",
+      "generator": "OpenAI built-in image_gen",
+      "prompt": "Use case: historical-scene. Production asset for the cinematic Serbian love story Lazar i Milica. Fourteenth-century medieval Serbia; grounded Serbian/Byzantine court dress and architecture. Photorealistic premium historical feature-film still, natural materials, realistic pores, rich woven textiles, refined antique-gold details, deep burgundy, navy, earthy green, warm candlelight or golden sunlight as appropriate. Soft motivated directional key, restrained neutral/cool fill, believable shadow modeling, subtle fine grain and smooth highlight rolloff. No illustration, paper collage, fantasy game CGI, plastic skin or glossy costume-party look. No modern objects, zippers, watches, Ottoman turbans or fezzes, kilts, Viking gear, fantasy armor, readable writing, numbers, logos, captions or watermarks.\nA peaceful GOLDEN SUNSET over gentle calm Serbian countryside hills, with a simple narrow earth PATH beginning in the lower-center foreground and leading gently toward the warm horizon. Soft amber and peach atmosphere, restrained sun glow near the low horizon, natural grasses and quiet distant wooded edges. Place the path and open central area so a separate full-length couple seen from behind can be composited walking away. Upper third calm softly graded golden-blue sky with minimal cloud detail for the final message. Hopeful timeless love, luminous but realistic cinematography, no heavy lens flare, no fantasy architecture, no modern road markings, poles or cars.\nONE FULLY OPAQUE VERTICAL 9:16 background plate, ideally 2160x3840 pixels. NO PEOPLE, human silhouettes or reflected people. Upper third is calm, low-detail and uncluttered for text added later; main architecture/landscape is concentrated in middle and lower frame. Keep center usable for compositing separate characters. No written text anywhere, even on banners, books, icons or stonework.",
+      "initial_prompt_before_edit": null,
+      "reference_images": [],
+      "reused_approved_v3": false,
+      "source_dimensions_px": [
+        941,
+        1672
+      ],
+      "delivered_dimensions_px": [
+        2160,
+        3840
+      ],
+      "upscaled": true,
+      "postprocessing": [
+        "Lanczos delivery sizing, minimal centered aspect-ratio fit; no generated material added in postproduction."
+      ],
+      "sha256": "20d84ec349f8e48a4da8d42f351061a19dca015b5d075095087d90f8dc4b36c1",
+      "transparency": {
+        "required": false,
+        "opaque_verified": true
+      },
+      "visual_review": "passed: subject, requested scene/prop, identity where applicable, framing, absence of readable text and cinematic presentation reviewed"
+    }
+  ],
+  "validation": {
+    "24_production_images_present": true,
+    "11_character_3_prop_10_background_counts_checked": true,
+    "exact_delivery_dimensions_checked": true,
+    "14_genuine_alpha_assets_checked": true,
+    "all_alpha_assets_reviewed_on_light_and_dark": true,
+    "minimum_10_percent_headroom_on_character_canvases_checked": true,
+    "backgrounds_without_people_reviewed": true,
+    "approved_v3_face_references_used": true,
+    "L07_gaze_corrected_to_frame_left": true,
+    "P02_unintended_people_removed": true,
+    "B07_real_photo_license_and_attribution_included": true
+  }
+}

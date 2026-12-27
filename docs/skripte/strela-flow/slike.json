@@ -1,0 +1,37 @@
+{
+ "stil": {
+  "lik": "",
+  "pozadina": "Hand-drawn editorial illustration in exactly the same drawing style as the attached character sheet: confident dark ink outlines, fine cross-hatching, warm muted flat colours with soft shading, slight paper grain. Not a photograph, not 3D. One single full-bleed vertical picture, not a character sheet, no border, no text.\n\nThe attached sheet is the identity reference. Keep exactly the same woman: same face, warm dark brown eyes, dark blonde hair pinned up in a loose messy bun with small loose strands, thick small gold hoop earrings, same sturdy build. Keep exactly her outfit: long tattered dark navy coat with wide lapels and brass buttons, cream mud-splattered blouse, brown leather belt with a square brass buckle, wide cream mud-splattered trousers, dark navy low block-heel shoes with small bows, long thick rust-red knitted scarf wrapped around her neck with one fringed end hanging down over her left shoulder (right side of the picture).",
+  "predmet": "",
+  "list": ""
+ },
+ "slike": [
+  {
+   "id": "start-a",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "ref": [
+    "lik"
+   ],
+   "prompt": "Full-body shot, straight on, camera at chest height. She sits in the centre on a massive weathered wooden armchair with a high back, like a rough throne. Her whole body is visible from the top of her hair to her shoes, with free space above her head, below her shoes and on both sides.\n\nShe leans back, relaxed and regal, legs crossed, left leg over right. Her right hand, on the left side of the picture, rests on the armrest and holds a dented metal mug of steaming tea by its handle, upright, the opening clearly visible. Her left hand, on the right side of the picture, hangs loosely over the end of the other armrest, empty. Her left upper arm and shoulder on the right side of the picture are clearly visible beside the scarf. Chin slightly raised, she looks up and past the viewer to the right, calm, bored and unimpressed, mouth closed.\n\nBehind her, drawn in the same ink style but softer and paler: a muddy medieval battlefield after the battle, puddles reflecting the sky, a torn dark red banner on a pole on the left, small fires, columns of dark smoke, ruined castle towers on the horizon. Dusk, purple and golden sky, warm orange rim light from the fires on her hair and coat, soft clear light on her face.\n\nExactly one person, two arms, two hands with five fingers each, two legs. No arrow, no weapons, no writing."
+  },
+  {
+   "id": "start-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "ref": [
+    "lik"
+   ],
+   "prompt": "Full-body shot, straight on, camera at chest height. She sits in the centre on a massive weathered wooden armchair with a high back, like a rough throne. Her whole body is visible from the top of her hair to her shoes, with free space above her head, below her shoes and on both sides.\n\nShe leans back, relaxed and regal, legs crossed, left leg over right. Her right hand, on the left side of the picture, rests on the armrest and holds a dented metal mug of steaming tea by its handle, upright, the opening clearly visible. Her left hand, on the right side of the picture, hangs loosely over the end of the other armrest, empty. Her left upper arm and shoulder on the right side of the picture are clearly visible beside the scarf. Chin slightly raised, she looks up and past the viewer to the right, calm, bored and unimpressed, mouth closed.\n\nBehind her, drawn in the same ink style but softer and paler: a muddy medieval battlefield after the battle, puddles reflecting the sky, a torn dark red banner on a pole on the left, small fires, columns of dark smoke, ruined castle towers on the horizon. Dusk, purple and golden sky, warm orange rim light from the fires on her hair and coat, soft clear light on her face.\n\nExactly one person, two arms, two hands with five fingers each, two legs. No arrow, no weapons, no writing."
+  },
+  {
+   "id": "start-c",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "ref": [
+    "lik"
+   ],
+   "prompt": "Full-body shot, straight on, camera at chest height. She sits in the centre on a massive weathered wooden armchair with a high back, like a rough throne. Her whole body is visible from the top of her hair to her shoes, with free space above her head, below her shoes and on both sides.\n\nShe leans back, relaxed and regal, legs crossed, left leg over right. Her right hand, on the left side of the picture, rests on the armrest and holds a dented metal mug of steaming tea by its handle, upright, the opening clearly visible. Her left hand, on the right side of the picture, hangs loosely over the end of the other armrest, empty. Her left upper arm and shoulder on the right side of the picture are clearly visible beside the scarf. Chin slightly raised, she looks up and past the viewer to the right, calm, bored and unimpressed, mouth closed.\n\nBehind her, drawn in the same ink style but softer and paler: a muddy medieval battlefield after the battle, puddles reflecting the sky, a torn dark red banner on a pole on the left, small fires, columns of dark smoke, ruined castle towers on the horizon. Dusk, purple and golden sky, warm orange rim light from the fires on her hair and coat, soft clear light on her face.\n\nExactly one person, two arms, two hands with five fingers each, two legs. No arrow, no weapons, no writing."
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+PROMPTOVI ZA SLIKE: „Pismo je kasnilo 5 godina“
+
+Kako se koriste:
+- Prvo napravi referentne slike (deo 1). One se posle prilažu uz druge promptove, da lik svuda izgleda isto.
+- Na početak svakog prompta iz delova 2, 3 i 4 ide STIL tog dela, pa onda sam prompt.
+- [priloži: ...] znači da se uz prompt šalje i ta referentna slika. Redosled je važan.
+- Likovi i predmeti imaju providnu pozadinu (PNG).
+
+=== 1. REFERENTNE SLIKE ===
+
+Vera (priloži fotografiju žene po kojoj se pravi lik):
+1. Create a detailed professional character reference sheet of the woman in the reference image, for use as a consistent character in a video.
+KEEP THE SAME IN EVERY PANEL: her face shape, blue-grey eyes, dark defined arched eyebrows, nose, full lips with orange-red lipstick, fair skin, and her dark brown 1940s hairstyle (volume rolled back from the forehead, shoulder-length soft curls).
+CHANGE: no glasses at all, eyes fully visible. No bow tie. She wears understated, modest women's business clothing: a plain charcoal-grey tailored single-breasted blazer, a simple ivory blouse with a small collar, a matching charcoal knee-length skirt, sheer neutral tights, plain black low-heeled pumps. No jewellery, no patterns, no bright colours in the clothes.
+LAYOUT, landscape sheet on a plain light grey background, evenly spaced, nothing overlapping or cropped:
+- Left half: full-body turnaround, four standing neutral poses at the same scale, aligned at the feet: front view, three-quarter view, side profile, back view.
+- Upper right: three large head-and-shoulders close-ups: front, three-quarter, profile.
+- Middle right: a row of five facial expressions: neutral, slight smile, serious, surprised, worried.
+- Lower right: small detail panels: hairstyle from the back, blazer collar and button, shoes; and a row of plain colour swatches for skin, hair, lips, blazer, blouse.
+Photorealistic, soft even studio lighting, natural skin texture, sharp detail, natural adult proportions. The same person and the same outfit in every panel. No text, no labels, no logos, no watermark.
+
+Pavle:
+2. Photorealistic character reference sheet on a plain light grey studio background, late-1940s Technicolor film still quality. Fictional person, not resembling any real actor.
+
+One young Serbian man, about 25, lean face, dark brown wavy hair combed back, warm brown eyes, straight nose, slight stubble, gentle and thoughtful. Left half, four full-body views: front and three-quarter in 1941 student clothes (long dark brown wool overcoat, cream knitted scarf, white shirt, dark trousers, leather shoes), then front and three-quarter of the same man in 1946, thinner and tired, short beard stubble, in a worn plain olive-grey military greatcoat without any insignia, buttons plain. Right half: large head portraits of the same man, front, three-quarter and profile, then small expression portraits: smiling, sad, worried, hopeful. No text, no labels.
+
+Koverat:
+3. Photorealistic character reference sheet on a plain light grey studio background, late-1940s Technicolor film still quality. Fictional person, not resembling any real actor.
+
+Ignore the character part: this is a prop reference of one single letter envelope on plain light grey, no person. Old cream-beige paper envelope, worn edges, a crease and a few faint water stains, 1941. Left: front side with a few lines of illegible smudged ink handwriting and one small plain violet-blue postage stamp in the upper right corner, no postmark. Right: back side with a simple glued triangular flap, no wax seal.
+
+Trg: kao referenca je korišćena slika trga iz dela 3 (Republic Square in Belgrade, označena sa ★).
+
+=== 2. LIKOVI ===
+
+STIL (ide na početak svakog prompta u ovom delu):
+Single isolated photorealistic cut-out with a fully transparent background, clean hair and cloth edges, no shadow, no ground, no frame, no text. 1940s film-still quality, soft overcast light, muted desaturated colours, natural skin. The whole head with hair is inside the picture with free space above. Attached character sheets are identity references: keep exactly the same face, hair and build.
+
+4. [priloži: Vera, koverat] The woman from the first attached sheet, in her grey suit and cream blouse, waist up, three-quarter view, holding the envelope in both hands and staring at it in shock, lips slightly parted. The envelope is exactly the one from the second attached image (cream-beige, worn, violet stamp, no wax seal).
+
+5. [priloži: Vera, koverat] The woman from the first attached sheet, in her grey suit and cream blouse, chest up, facing the camera, one hand over her mouth in disbelief, the other hand holding the envelope up near her shoulder, eyes wide and wet. The envelope is exactly the one from the second attached image (cream-beige, worn, violet stamp, no wax seal).
+
+6. [priloži: Vera, koverat] The woman from the first attached sheet, in her grey suit and cream blouse, waist up, side profile, reading the front of the envelope held close, eyebrows raised. The envelope is exactly the one from the second attached image (cream-beige, worn, violet stamp, no wax seal).
+
+7. [priloži: Vera, koverat] The woman from the first attached sheet, in her grey suit and cream blouse, waist up, leaning slightly forward, pulling the envelope out of an open worn canvas mail sack in front of her; the sack covers the bottom of the picture. The envelope is exactly the one from the second attached image (cream-beige, worn, violet stamp, no wax seal).
+
+8. [priloži: Vera, koverat] The woman from the first attached sheet, in her grey suit and cream blouse, waist up, holding a small bundle of old letters in one arm and lifting the envelope with the other hand, recognising the handwriting, frozen. The envelope is exactly the one from the second attached image (cream-beige, worn, violet stamp, no wax seal).
+
+9. [priloži: Vera] The woman from the sheet in her grey suit seen from behind, waist up, head slightly lowered, shoulders heavy, dark wavy hair.
+
+10. [priloži: Vera] The woman from the sheet in her grey suit, waist up, turned three-quarters away from the camera, face in lost profile looking to the side as if through a window, arms folded around herself, melancholic.
+
+11. [priloži: Vera] Large portrait, head and shoulders, of the woman from the sheet in her grey suit, looking down thoughtfully, a single tear on her cheek.
+
+12. [priloži: Vera] Large portrait, head and shoulders, of the woman from the sheet in her grey suit, looking up into the distance, uncertain but hopeful, soft side light.
+
+13. [priloži: Vera] The woman from the sheet in her grey suit, full body from head to shoes, walking towards the camera with a determined, hopeful look, arms relaxed.
+
+14. [priloži: Vera] The woman from the sheet in her grey suit and black shoes, full body from head to shoes, walking briskly to the right, side three-quarter view, skirt and hair moving, looking ahead.
+
+15. [priloži: Vera] The woman from the sheet in her grey suit, waist up, body turned away, looking back over her shoulder towards the camera, startled, holding her breath.
+
+16. [priloži: Vera] The woman from the sheet in her grey suit, chest up, facing the camera, eyes looking sideways because she heard a voice behind her, lips parted.
+
+17. [priloži: Vera, koverat] The woman from the first attached sheet, in her grey suit and cream blouse, waist up, raising the envelope in one hand towards the camera at shoulder height, eyes full of tears, beginning to smile. The envelope is exactly the one from the second attached image (cream-beige, worn, violet stamp, no wax seal).
+
+18. [priloži: Vera, koverat] The woman from the first attached sheet, in her grey suit and cream blouse, waist up, side three-quarter view facing right, holding the envelope out with both hands to somebody outside the picture, tender smile. The envelope is exactly the one from the second attached image (cream-beige, worn, violet stamp, no wax seal).
+
+19. [priloži: koverat] Only two female hands and forearms in grey wool jacket sleeves with cream cuffs, entering from the bottom of the picture, holding the closed envelope from the attached image, front side up. No face.
+
+20. [priloži: koverat] Only two female hands in grey wool jacket sleeves with cream cuffs, entering from the bottom of the picture, opening the flap of the envelope from the attached image, back side up, a folded letter just visible inside. No face.
+
+21. [priloži: Vera] The woman from the sheet, waist up, laughing happily, holding a small bouquet of violets close to her face. She is a few years younger, in 1941 clothes: a light blue floral day dress with a cream cardigan, the same hairstyle, no suit.
+
+22. [priloži: Vera] The woman from the sheet, full body, standing alone with empty hands, looking to the side, waiting, sad. She is a few years younger, in 1941 clothes: a light blue floral day dress with a cream cardigan, the same hairstyle, no suit.
+
+23. [priloži: Vera] The woman from the sheet, waist up, holding a small bouquet of wilted violets, looking down, abandoned. She is a few years younger, in 1941 clothes: a light blue floral day dress with a cream cardigan, the same hairstyle, no suit.
+
+24. [priloži: Pavle] The young man from the sheet in his 1941 student clothes (dark brown overcoat, cream scarf, white shirt), clean-shaven, waist up, facing the camera, warmly smiling, offering a small bouquet of fresh violets towards the camera.
+
+25. [priloži: Pavle] The young man from the sheet in his 1941 student clothes (dark brown overcoat, cream scarf, white shirt), clean-shaven, full body, walking towards the camera, one hand hiding a small bouquet of violets behind his back, playful smile.
+
+26. [priloži: Pavle] The young man from the sheet in his 1941 student clothes (dark brown overcoat, cream scarf, white shirt), clean-shaven, waist up, three-quarter view to the right, looking lovingly at somebody outside the picture, violets in hand.
+
+27. [priloži: Pavle] The young man from the sheet in his 1941 student clothes (dark brown overcoat, cream scarf, white shirt), clean-shaven, full body, standing and waiting, coat dusty with ash, looking into the distance, worried, a small bouquet of violets lowered in one hand.
+
+28. [priloži: Pavle] The young man from the sheet in his 1941 student clothes (dark brown overcoat, cream scarf, white shirt), clean-shaven, waist up, coat dusty with ash, face smudged with soot, looking down at the violets in his hands, dim evening light.
+
+29. [priloži: Pavle] The man from the sheet as a prisoner of war around 1943: thin, tired, short stubble, worn plain grey-green army tunic without any insignia or symbols, waist up, facing the camera, sad steady eyes.
+
+30. [priloži: Pavle] The man from the sheet as a prisoner of war around 1943: thin, tired, short stubble, worn plain grey-green army tunic without any insignia or symbols, full body, side three-quarter view, sitting on a low wooden crate, a pencil stub and a blank piece of paper in his hands, looking up.
+
+31. [priloži: Pavle] The man from the sheet in 1946 in his worn plain olive-grey military greatcoat without insignia, thin, tired, light stubble, full body from head to shoes, standing still, facing the camera, arms down, a small bouquet of violets in one hand.
+
+32. [priloži: Pavle] The man from the sheet in 1946 in his worn plain olive-grey military greatcoat without insignia, thin, tired, light stubble, full body, walking slowly towards the camera, hopeful and afraid.
+
+33. [priloži: Pavle] The man from the sheet in 1946 in his worn plain olive-grey military greatcoat without insignia, thin, tired, light stubble, large portrait, head and shoulders, looking straight at the camera with wet eyes.
+
+34. [priloži: Pavle] The man from the sheet in 1946 in his worn plain olive-grey military greatcoat without insignia, thin, tired, light stubble, chest up, three-quarter view facing left, eyes lowered, a sad half smile.
+
+35. [priloži: Vera, Pavle, koverat] The woman from the first sheet in her grey suit and the man from the second sheet in his olive-grey greatcoat, 1946. Both heads fully visible and not covering each other. Waist up, standing face to face in profile, the envelope from the third image held between them by both, looking into each other's eyes, smiling through tears.
+
+36. [priloži: Vera, Pavle] The woman from the first sheet in her grey suit and the man from the second sheet in his olive-grey greatcoat, 1946. Both heads fully visible and not covering each other. Waist up, a tight embrace, her cheek on his shoulder, both faces visible, eyes closed, relief.
+
+37. [priloži: Vera, Pavle] The woman from the first sheet in her grey suit and the man from the second sheet in his olive-grey greatcoat, 1946. Both heads fully visible and not covering each other. Full body from head to shoes, holding hands, standing face to face, a small bouquet of violets in her hand.
+
+38. [priloži: Vera, Pavle] The woman from the first sheet and the man from the second sheet as a young couple in spring 1941, full body, walking arm in arm and laughing. She wears a light blue floral dress and a cream cardigan and holds violets, he wears a dark brown overcoat and a cream scarf. Both faces fully visible.
+
+=== 3. POZADINE ===
+
+STIL (ide na početak svakog prompta u ovom delu):
+Photorealistic vertical background plate for a period film set in Belgrade, no people, no readable text or signs, no modern objects. Full bleed, no frame. Cinematic depth, fine film grain, calm upper third for titles.
+
+39. Large post office sorting hall, long wooden tables covered with letters, tall pigeonhole shelves full of envelopes, high windows with dusty light. Cold desaturated blue-grey palette, 1946.
+
+40. Narrow aisle between tall wooden pigeonhole mail shelves in an old post office, hanging enamel lamps, letters everywhere. Cold desaturated blue-grey palette, 1946.
+
+41. Panorama of war-damaged Belgrade seen across the Sava river, Kalemegdan fortress and the cathedral tower, some ruined buildings, mist. Cold desaturated blue-grey palette, 1946.
+
+42. Belgrade roofs and chimneys from above, bombed gaps between the houses, cathedral tower in the distance, smoke from chimneys, low clouds. Cold desaturated blue-grey palette, 1946.
+
+43. Post office storeroom, piles of dirty old canvas mail sacks, wooden shelves, one hanging lamp, dust in the light beam. Cold desaturated blue-grey palette, 1946.
+
+44. Basement archive with brick vaults, sacks of undelivered mail, a wooden table with stacks of envelopes, small high window. Cold desaturated blue-grey palette, 1946.
+
+45. Belgrade street with chestnut trees in blossom, cobblestones, pre-war facades, soft low sun. Warm sepia and golden palette, spring 1941.
+
+46. Kalemegdan park promenade in blossom with a view over the river, iron lamp posts, benches, low golden sun. Warm sepia and golden palette, spring 1941.
+
+47. An empty wooden park bench under a bare tree, fallen petals on the wet path, faded colours turning to grey, spring 1941.
+
+48. Empty Belgrade street corner at dusk with one lit street lamp, long shadows, faded sepia turning to grey, 1941.
+
+49. Small modest Belgrade room at night, tall window covered with raindrops, lace curtain, a table with a lamp. Cold desaturated blue-grey palette, 1946.
+
+50. View out of a rain-streaked window over blurred wet roofs, wooden window sill with an empty glass vase. Cold desaturated blue-grey palette, 1946.
+
+51. Top view of a worn wooden office desk, warm lamp light from one side, scattered blurred envelopes at the edges, empty centre, 1946.
+
+52. Wooden desk seen from the front, a green-shaded brass desk lamp glowing at the side, dark blurred shelves behind, empty centre, 1946.
+
+53. Macro texture of old cream letter paper with fold lines and faint stains, warm light, completely blank, filling the whole picture.
+
+54. Very dark wooden table top seen from above, low side light, almost black edges, empty.
+
+55. Belgrade skyline at dawn, 6 April 1941, huge columns of black smoke and an orange glow of fires behind the roofs, dramatic sky with empty space, no aircraft.
+
+56. Looking up between dark facades of a Belgrade street at a smoky orange-grey dawn sky, 1941, no aircraft.
+
+57. Bombed street with a collapsed building, bricks, beams and drifting smoke, ash in the air, grey daylight, April 1941. No victims.
+
+58. Inside of a bombed post office, collapsed roof, rubble and burnt beams, scattered letters, a shaft of light through the dust, April 1941. No victims.
+
+59. Long empty corridor of an old post office with tall windows and a checkered floor, light at the end. Cold desaturated blue-grey palette, 1946.
+
+60. Post office staircase with a wrought iron railing, a tall window, soft side light. Cold desaturated blue-grey palette, 1946.
+
+61. Belgrade street in 1946 leading to a square, some damaged facades under scaffolding, tram rails, wet cobblestones. Cold desaturated blue-grey palette, 1946.
+
+62. Wide Belgrade street in 1946, an old tram in the far distance, bare trees with the first leaves, puddles. Cold desaturated blue-grey palette, 1946.
+
+63. ★ Republic Square in Belgrade in spring 1946, empty at noon, with the equestrian monument of Prince Mihailo and the National Theatre. Cold desaturated blue-grey palette, 1946.
+
+64. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: wide view from a high window, the empty square with the small monument in the middle, nobody there, mist. Cold desaturated blue-grey palette, 1946.
+
+65. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: close view of the lower stone steps of the pedestal, empty stone ledge in the foreground at the lower middle, bronze relief blurred behind. Cold desaturated blue-grey palette, 1946.
+
+66. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: low angle right at the corner of the pedestal, empty stone step in front, the horse and the sky far above. Cold desaturated blue-grey palette, 1946.
+
+67. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: eye level, the monument at the right edge, the long empty square opening to the left into mist. Cold desaturated blue-grey palette, 1946.
+
+68. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: seen from behind the monument towards the streets on the other side, no theatre, softly blurred distance. Cold desaturated blue-grey palette, 1946.
+
+69. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: night after the bombing in April 1941, the monument as a dark silhouette, fires glowing behind damaged buildings, smoke.
+
+70. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: deep blue dusk in April 1941, the monument from the side, smoke and falling ash, one distant fire.
+
+71. Prisoner of war camp yard in winter around 1943, wooden barracks, barbed wire fence, snow, fog, no flags, no symbols.
+
+72. Dim interior of a wooden barrack with bunk beds, a small frosted window with cold light, around 1943, no symbols.
+
+73. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: the National Theatre facade fills the background, softly blurred, the monument not visible. Cold desaturated blue-grey palette, 1946.
+
+74. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: side street next to the theatre, softly blurred, the first pale sunlight on the facades, 1946.
+
+75. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: low angle, the monument at the left edge and a big sky. The clouds are opening, warm golden sunlight, colour returning, spring 1946.
+
+76. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: the square with wet cobblestones reflecting the first sunrays. The clouds are opening, warm golden sunlight, colour returning, spring 1946.
+
+77. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: frontal, glowing backlight behind the monument, trees in blossom at the sides. The clouds are opening, warm golden sunlight, colour returning, spring 1946.
+
+78. [priloži: trg] Same square, same bronze equestrian monument and same theatre as in the attached picture, but a clearly different view: trees in full blossom frame the picture, the monument small in the warm distance, floating petals. The clouds are opening, warm golden sunlight, colour returning, spring 1946.
+
+79. Wooden table next to a window in soft morning sunlight, lace curtain, warm and calm, empty table top in the lower half, 1946.
+
+80. Open window with a stone sill in morning sun, blurred Belgrade roofs and blossom outside, empty sill in the lower half, 1946.
+
+=== 4. PREDMETI ===
+
+STIL (ide na početak svakog prompta u ovom delu):
+Single isolated photorealistic object cut-out with a fully transparent background, clean edges, no shadow, no surface, no other objects.
+
+81. [priloži: koverat] The envelope alone, front side, seen straight from the front, filling the picture width. The envelope is exactly the one from the attached image.
+
+82. [priloži: koverat] The envelope alone, closed back side, seen straight from the front, filling the picture width. The envelope is exactly the one from the attached image.
+
+83. [priloži: koverat] The envelope alone, front side, tilted in perspective as if flying towards the camera. The envelope is exactly the one from the attached image.
+
+84. [priloži: koverat] The envelope alone, back side with the flap open and a folded letter sticking out of it. The envelope is exactly the one from the attached image.
+
+85. [priloži: koverat] The envelope alone, front side, singed corner, covered with dust and ash. The envelope is exactly the one from the attached image.
+
+86. One unfolded sheet of old cream letter paper, two fold lines, completely blank, seen straight from the front.
+
+87. One sheet of old cream letter paper, half unfolded, blank, slightly curled, in perspective.
+
+88. One old dirty canvas mail sack, standing, open at the top, letters sticking out.
+
+89. One torn canvas mail sack lying between bricks and rubble, a few letters spilled out.
+
+90. A long low pile of many old envelopes, seen from the front, to be used as a foreground strip.
+
+91. Eight old envelopes flying in the air in different directions, clearly separated from each other.
+
+92. Small bouquet of fresh violets tied with a simple string, lying on its side.
+
+93. Small bouquet of fresh violets tied with a simple string, upright, seen from the front.
+
+94. Close view of a small bouquet of violets with water drops, seen from slightly above.
+
+95. Twenty small violet flower petals floating in the air, clearly separated from each other.
+
+96. One grey pigeon in flight, wings up, side view.
+
+97. One grey pigeon in flight, wings down, three-quarter view.
+
+98. Six grey pigeons taking off, clearly separated from each other.
+
+99. Old 1940s tear-off wall calendar block with a completely blank front page, red metal header without text, seen straight from the front.
+
+100. One blank torn-off calendar page, slightly curled, in the air.
+
+101. Old wooden-handled round postal hand stamp, tilted, seen from the side.
+
+102. Formation of five distant generic 1940s twin-engine bomber aircraft as plain dark silhouettes seen from below, no markings.
+
+103. Horizontal strands of barbed wire between two wooden posts, seen straight from the front, slightly out of focus.
+
+104. Low heap of broken bricks, beams and plaster, wide foreground strip, seen from the front.
+
+105. Branch of a chestnut tree in blossom entering from the upper left corner, slightly out of focus foreground.
+
+106. 1940s brass desk lamp with a green glass shade, switched on.
+
+107. One old dirty plain canvas mail sack, standing, open at the top, plain cream envelopes sticking out. The canvas is completely plain: no printed text, no letters, no symbols, no stripes.
+
+108. One torn plain canvas mail sack lying between grey bricks and rubble, a few plain cream envelopes spilled out, dust. The canvas is completely plain: no printed text, no letters, no symbols.

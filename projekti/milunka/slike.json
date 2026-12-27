@@ -1,0 +1,88 @@
+{
+"stil": {
+"lik": "",
+"list": "",
+"pozadina": "Photorealistic vertical black and white archival photograph look, soft film grain, high contrast, no people, no readable text, no modern objects, no frame around the picture.",
+"predmet": "Single isolated photorealistic object, cut-out with a fully transparent background, clean edges, no shadow, no surface, no text, no letters, whole object visible and centred."
+},
+"slike": [
+{
+"id": "zid",
+"vrsta": "pozadina",
+"size": "1440x2560",
+"prompt": "A poor old cracked plaster wall of a small Belgrade room around 1970, seen straight on. Several clean paler rectangles where picture frames used to hang, with bare nails above them. Lower third: a plain wooden chair and a cold cast-iron wood stove. Window light from the left. Upper third darker and empty."
+},
+{
+"id": "banka",
+"vrsta": "pozadina",
+"size": "1440x2560",
+"prompt": "Empty grand marble corridor of a 1930 European bank at night, tall columns, freshly washed wet stone floor shining, in the foreground a metal bucket with a floor cloth and a wooden scrubbing brush. Upper third dark and empty."
+},
+{
+"id": "stanica",
+"vrsta": "pozadina",
+"size": "1440x2560",
+"prompt": "Small empty Serbian railway station platform in the 1920s at dusk, steam mist, one wooden bench under a gas lamp with a tiny child's knitted cap and a small cloth bundle lying on it, rails going into the distance. Upper third dark and empty."
+},
+{
+"id": "dvoriste",
+"vrsta": "pozadina",
+"size": "1440x2560",
+"prompt": "Tiny poor backyard of an old Belgrade house around 1971, one empty wooden chair with a thick folded wool blanket over it standing in a patch of low spring sunlight, flowers by the wall, long shadows, cracked wall. Upper third darker and empty."
+},
+{
+"id": "front",
+"vrsta": "pozadina",
+"size": "1440x2560",
+"prompt": "Empty First World War mountain trench on the Macedonian front, stones, barbed wire, drifting smoke, stormy sky. Upper third dark and empty."
+},
+{
+"id": "m1",
+"vrsta": "predmet",
+"size": "1024x1024",
+"prompt": "An old gold cross-shaped military medal with rays and small crossed swords, hanging from a triangular folded plain dark red ribbon. Rich warm gold colour, worn, generic design, no portraits."
+},
+{
+"id": "m2",
+"vrsta": "predmet",
+"size": "1024x1024",
+"prompt": "An old gold and white enamel five-armed star military order with a small green wreath, hanging from a plain red ribbon. Rich warm gold, worn, generic design."
+},
+{
+"id": "m3",
+"vrsta": "predmet",
+"size": "1024x1024",
+"prompt": "An old round gold bravery medal with a simple laurel wreath, hanging from a triangular folded plain ribbon in blue and white. Rich warm gold, worn, generic design."
+},
+{
+"id": "m4",
+"vrsta": "predmet",
+"size": "1024x1024",
+"prompt": "An old bronze-gold war cross medal with crossed swords and a small palm leaf on a green and red striped ribbon. Warm gold, worn, generic design."
+},
+{
+"id": "bomba",
+"vrsta": "predmet",
+"size": "1024x1024",
+"prompt": "An old rectangular cast-iron First World War Serbian hand grenade, black and white photo look."
+},
+{
+"id": "kapa",
+"vrsta": "predmet",
+"size": "1024x1024",
+"prompt": "A First World War Serbian soldier's šajkača cap, grey wool, front three-quarter view, black and white photo look."
+},
+{
+"id": "lutka",
+"vrsta": "predmet",
+"size": "1024x1024",
+"prompt": "A small poor handmade rag doll from the 1920s, black and white photo look."
+},
+{
+"id": "makaze",
+"vrsta": "predmet",
+"size": "1024x1024",
+"prompt": "Large old iron tailor scissors, open, with one long cut dark braid of hair lying across them, black and white photo look."
+}
+]
+}

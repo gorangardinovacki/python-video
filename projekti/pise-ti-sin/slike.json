@@ -1,0 +1,627 @@
+{
+ "stil": {
+  "svet": "Photorealistic but dreamlike cinematic film still, vertical, full bleed, no frame, no text. Imagined happy picture: radiant golden sunlight, saturated joyful colours, soft glow, summer. The upper third is only bright clear sky or soft light, calm and empty. No snow, no winter, no darkness, no candle, no modern objects.\n\n",
+  "list": "",
+  "pozadina": "Photorealistic cinematic film still, vertical, full bleed, no frame, no text. A poor but clean mountain village in Serbia, winter 1917. Painterly natural light, rich warm colours of candle, wool and wood, honest human faces with real skin and wrinkles, deeply emotional but restrained acting, 50 mm lens, fine film grain. Historically plausible peasant clothing, no modern objects, no readable text, no letters. The upper third of the picture is dark, calm and empty for titles; heads are below it.\n\n"
+ },
+ "slike": [
+  {
+   "id": "stanoje",
+   "vrsta": "list",
+   "prompt": "Character reference sheet on plain dark grey, photorealistic, no text: one Serbian village blacksmith aged 56, broad shoulders, big worn hands, thick grey moustache, short grey hair, deep kind tired eyes, wrinkles, off-white homespun linen shirt, dark brown wool vest, leather apron. Left: full body front. Right: large face front, below it face in profile. The same man in all views."
+  },
+  {
+   "id": "ruza",
+   "vrsta": "list",
+   "prompt": "Character reference sheet on plain dark grey, photorealistic, no text: one Serbian village woman aged 52, thin, gentle face, pale, large grey-green eyes, a few grey-brown hairs showing under a plain dark red headscarf tied under the chin, off-white linen blouse, dark wool vest, long dark skirt, grey knitted shawl. Left: full body front. Right: large face front, below it face in profile. The same woman in all views."
+  },
+  {
+   "id": "milan",
+   "vrsta": "list",
+   "prompt": "Character reference sheet on plain dark grey, photorealistic, no text: one Serbian soldier aged 21 in 1917, bright open smile, dark hair, thin young moustache, his mother's grey-green eyes, worn olive-grey wool uniform, soft olive-grey Serbian folded side cap (šajkača) with a small V-shaped dip on top. Left: full body front. Right: large face front, below it the cap alone. The same man in all views."
+  },
+  {
+   "id": "soba",
+   "vrsta": "list",
+   "prompt": "Location reference, photorealistic, no people, no text: one room of a poor Serbian village house in 1917: whitewashed uneven walls, low wooden beams, small window with snow outside, heavy wooden table with exactly three simple wooden chairs, iron stove, narrow bed with a striped woven wool blanket along the back wall, one candle on the table."
+  },
+  {
+   "id": "citanje",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Night. In the room from the attached reference (same table, three chairs, window, stove) Stanoje exactly as in the attached reference sits on the left side of the table and reads aloud from one folded sheet of paper held up in front of him; we see only the blank back of the paper. Ruža exactly as in the attached reference sits on the right, hands together, listens with shining eyes and the beginning of a smile. One candle between them. The third chair is empty.",
+   "ref": [
+    "stanoje",
+    "ruza",
+    "soba"
+   ]
+  },
+  {
+   "id": "selo",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Wide winter dusk: a small snow-covered mountain village of low wooden houses, thin smoke from one chimney, one lit window in the nearest house, a narrow road leading away between bare plum trees, falling snow. No people."
+  },
+  {
+   "id": "porodica",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "A happy evening before the war in the room from the attached reference (same table, three chairs, window, stove): Stanoje exactly as in the attached reference, Ruža exactly as in the attached reference and Milan exactly as in the attached reference (here in a white peasant shirt, without cap) sit at the table around a round loaf of bread and laugh together.",
+   "ref": [
+    "stanoje",
+    "ruza",
+    "milan",
+    "soba"
+   ]
+  },
+  {
+   "id": "odlazak",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Winter morning. Milan exactly as in the attached reference walks away on a snowy village road with a small bundle on his shoulder and turns back to wave, small in the distance. In the foreground, from behind, out of focus, a woman in a dark red headscarf and grey shawl at a wooden gate.",
+   "ref": [
+    "milan",
+    "ruza"
+   ]
+  },
+  {
+   "id": "stolica",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "In the room from the attached reference (same table, three chairs, window, stove), early grey morning, no people: one of the three chairs stands a little pulled out, empty, in front of it a clean plate and a wooden spoon. Snow light from the window falls on the empty chair.",
+   "ref": [
+    "soba"
+   ]
+  },
+  {
+   "id": "krevet",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "In the room from the attached reference (same table, three chairs, window, stove) Ruža exactly as in the attached reference lies on the narrow bed under the striped blanket, awake, turned towards us, empty gaze. On a stool beside her an untouched bowl of soup. Cold window light.",
+   "ref": [
+    "ruza",
+    "soba"
+   ]
+  },
+  {
+   "id": "pita",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Ruža exactly as in the attached reference has raised her head from the pillow and looks straight past the camera with fragile hope, lips slightly open, asking a question. Dim room, light from the left.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "neznanac",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Empty snowy road between bare trees, foggy morning. Stanoje exactly as in the attached reference, in a heavy sheepskin coat and fur hat, stands facing a thin exhausted stranger in a torn peasant coat who silently holds out a soldier's cap to him. Medium wide shot, snow falling.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "kapa-ruke",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Extreme close-up: two big worn blacksmith's hands hold the olive-grey Serbian soldier's cap from the attached reference (šajkača). Snowflakes on the wool. Fingers grip the cloth tightly. No faces.",
+   "ref": [
+    "milan"
+   ]
+  },
+  {
+   "id": "nakovanj",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Inside a dark village smithy: a big iron anvil on a tree stump in front of a dying red forge fire; behind the anvil, half hidden in shadow on a small shelf, lies the olive-grey soldier's cap from the attached reference. No people.",
+   "ref": [
+    "milan"
+   ]
+  },
+  {
+   "id": "vrata",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "From inside a dark village house: the low wooden door is open, Stanoje exactly as in the attached reference in a snowy sheepskin coat stands on the threshold, bare-headed, holding on to the door frame, gathering strength; bright snow light behind him.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "cuti",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Stanoje exactly as in the attached reference, snow melting in his grey hair, eyes wet, jaw tight, he cannot speak. Dark background, light from a window on the left.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "dzep",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close-up: a big worn blacksmith's hand pulls a folded, slightly crumpled sheet of old paper out of the inner pocket of a dark brown wool vest. No face.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "cita-lice",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Stanoje exactly as in the attached reference holds a sheet of paper in front of him, its blank back towards us, and pretends to read; he forces a warm smile while a single tear stands in his eye. Candle light from below right.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "osmeh",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Ruža exactly as in the attached reference listens, both hands pressed to her chest, tears and the first real smile after months. Warm candle light.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "jede",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Night in the room from the attached reference (same table, three chairs, window, stove): Ruža exactly as in the attached reference, shawl over her shoulders, sits at the table and eats soup with a wooden spoon with quiet appetite; across the table Stanoje exactly as in the attached reference watches her, his hand hiding his mouth, relieved and broken at once. Candle.",
+   "ref": [
+    "ruza",
+    "stanoje",
+    "soba"
+   ]
+  },
+  {
+   "id": "kuje",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Inside the smithy: Stanoje exactly as in the attached reference swings a hammer over a glowing red horseshoe on the anvil, a shower of golden sparks, sweat, strong orange forge light, dark background.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "noc",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Deep night in the room from the attached reference (same table, three chairs, window, stove): Stanoje exactly as in the attached reference sits alone at the table with a stub of candle and a sheet of paper, his head leaning on his hand, looking up as if imagining something far away. In the background, out of focus, a woman sleeps in the bed.",
+   "ref": [
+    "stanoje",
+    "soba"
+   ]
+  },
+  {
+   "id": "more",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Bright imagined picture, glowing saturated colours, golden sunlight: Milan exactly as in the attached reference stands on a white Mediterranean beach, trousers rolled up, bare feet in turquoise waves, arms wide open, laughing with joy. The sky is clear and calm.",
+   "ref": [
+    "milan"
+   ]
+  },
+  {
+   "id": "pomorandza",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Bright imagined picture, glowing saturated colours, golden sunlight: Milan exactly as in the attached reference under an orange tree full of fruit bites into a peeled orange, juice running over his fingers, laughing in surprise.",
+   "ref": [
+    "milan"
+   ]
+  },
+  {
+   "id": "pogaca",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Bright imagined picture, glowing saturated colours, golden light: Ruža exactly as in the attached reference, healthy and laughing, breaks a big round golden steaming loaf of bread and gives a piece to Milan exactly as in the attached reference; both sit at a table in a blooming plum orchard.",
+   "ref": [
+    "milan",
+    "ruza"
+   ]
+  },
+  {
+   "id": "tajna",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Night: Stanoje exactly as in the attached reference leans close to Ruža exactly as in the attached reference and whispers, with a finger on his lips and a gentle conspiratorial smile; she holds a folded paper to her heart. Close two-shot by candle light.",
+   "ref": [
+    "stanoje",
+    "ruza"
+   ]
+  },
+  {
+   "id": "slusa",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close-up from the side: Ruža exactly as in the attached reference listens with closed eyes, chin resting on her folded hands, candle light on her face, dreaming smile, completely lost in the story.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "kutija",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close-up from above: a woman's thin worn hands lay a folded sheet of old paper into a small carved wooden box that already holds many folded sheets tied with a red wool thread. Candle light. No face."
+  },
+  {
+   "id": "vojnici",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Late autumn 1918, golden low sun: a column of tired smiling Serbian soldiers in worn uniforms and folded side caps comes along a muddy village road towards us, one lifts his cap in greeting. Hope and dust in the light."
+  },
+  {
+   "id": "trci",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Seen from behind: women in headscarves, old men and children of a Serbian village run with open arms down a muddy road towards returning soldiers far away, late autumn sun, scarves flying, great joy."
+  },
+  {
+   "id": "prozor",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Seen from outside through a small old window with reflections of bare trees: Ruža exactly as in the attached reference stands motionless inside the dark house and looks out, calm, knowing, infinitely sad.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "kapa-sto",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Night, close-up at table height: a big worn blacksmith's hand has just laid the olive-grey soldier's cap from the reference on the wooden table beside a candle; the hand still rests on it.",
+   "ref": [
+    "milan",
+    "soba"
+   ]
+  },
+  {
+   "id": "priznaje",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Stanoje exactly as in the attached reference looks down, broken, tears running into his moustache, trying to say a sentence he has hidden for years. One candle, deep darkness.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "zna",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Ruža exactly as in the attached reference looks at someone across the table with endless tenderness and calm, a tear on her cheek, no surprise at all. She already knows. One candle, deep darkness.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "uci",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Night, hidden corner of a village house: Ruža exactly as in the attached reference bends over an open old school primer and slowly follows a line with her finger, beside her a village girl about ten years old with two braids and a small slate helps her. One candle. Quiet determination.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "otvara",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close-up: thin worn hands of an older village woman slowly unfold an old sheet of paper above an open small carved wooden box full of folded sheets tied with red wool thread. Candle light, only the blank back of the paper is visible. No face.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "papir",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Straight-on view from above of one completely blank sheet of old yellowed paper with fold lines and slightly burnt sooty edges, lying on a dark wooden table, filling most of the picture. On the right edge a small rusty horseshoe nail. Candle light from the upper left. The paper is empty."
+  },
+  {
+   "id": "gomila",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "View from above: many old yellowed folded and unfolded blank sheets of paper scattered over a dark wooden table around a small carved wooden box, a red wool thread and a few horseshoe nails. Candle light."
+  },
+  {
+   "id": "place",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Stanoje exactly as in the attached reference looks up in disbelief, eyes full of tears, mouth slightly open, asking a question like a child. One candle, darkness.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "odgovor",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close two-shot: Ruža exactly as in the attached reference gently touches the wet cheek of Stanoje exactly as in the attached reference with her hand and looks into his eyes with love and a sad smile. One candle, deep darkness.",
+   "ref": [
+    "ruza",
+    "stanoje"
+   ]
+  },
+  {
+   "id": "ruke",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close-up on a dark wooden table by candle light: the thin worn hand of an old woman lies on top of the big scarred hand of a blacksmith, between them an olive-grey Serbian soldier's side cap. No faces."
+  },
+  {
+   "id": "pruza",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Night in the room from the attached reference (same table, three chairs, window, stove): Ruža exactly as in the attached reference holds out a folded old sheet of paper to Stanoje exactly as in the attached reference across the table and encourages him with a tender smile; the soldier's cap lies on the table between them. Candle.",
+   "ref": [
+    "ruza",
+    "stanoje",
+    "soba"
+   ]
+  },
+  {
+   "id": "kraj",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Night in the room from the attached reference (same table, three chairs, window, stove): Stanoje exactly as in the attached reference reads aloud from a sheet of paper, its blank back towards us, smiling through tears; Ruža exactly as in the attached reference leans her head on his shoulder with closed eyes and smiles. On the third chair, in the warmest light, lies the olive-grey soldier's cap. The whole room glows golden. Snow falls outside the window.",
+   "ref": [
+    "stanoje",
+    "ruza",
+    "milan",
+    "soba"
+   ]
+  },
+  {
+   "id": "citanje-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Night. In the room from the attached reference (same table, three chairs, window, stove) Stanoje exactly as in the attached reference sits on the left side of the table and reads aloud from one folded sheet of paper held up in front of him; we see only the blank back of the paper. Ruža exactly as in the attached reference sits on the right, hands together, listens with shining eyes and the beginning of a smile. One candle between them. The third chair is empty.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "stanoje",
+    "ruza",
+    "soba"
+   ]
+  },
+  {
+   "id": "selo-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Wide winter dusk: a small snow-covered mountain village of low wooden houses, thin smoke from one chimney, one lit window in the nearest house, a narrow road leading away between bare plum trees, falling snow. No people.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion."
+  },
+  {
+   "id": "krevet-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "In the room from the attached reference (same table, three chairs, window, stove) Ruža exactly as in the attached reference lies on the narrow bed under the striped blanket, awake, turned towards us, empty gaze. On a stool beside her an untouched bowl of soup. Cold window light.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "ruza",
+    "soba"
+   ]
+  },
+  {
+   "id": "pita-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Ruža exactly as in the attached reference has raised her head from the pillow and looks straight past the camera with fragile hope, lips slightly open, asking a question. Dim room, light from the left.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "cuti-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Stanoje exactly as in the attached reference, snow melting in his grey hair, eyes wet, jaw tight, he cannot speak. Dark background, light from a window on the left.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "cita-lice-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Stanoje exactly as in the attached reference holds a sheet of paper in front of him, its blank back towards us, and pretends to read; he forces a warm smile while a single tear stands in his eye. Candle light from below right.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "osmeh-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Ruža exactly as in the attached reference listens, both hands pressed to her chest, tears and the first real smile after months. Warm candle light.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "kuje-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Inside the smithy: Stanoje exactly as in the attached reference swings a hammer over a glowing red horseshoe on the anvil, a shower of golden sparks, sweat, strong orange forge light, dark background.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "noc-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Deep night in the room from the attached reference (same table, three chairs, window, stove): Stanoje exactly as in the attached reference sits alone at the table with a stub of candle and a sheet of paper, his head leaning on his hand, looking up as if imagining something far away. In the background, out of focus, a woman sleeps in the bed.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "stanoje",
+    "soba"
+   ]
+  },
+  {
+   "id": "more-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Bright imagined picture, glowing saturated colours, golden sunlight: Milan exactly as in the attached reference stands on a white Mediterranean beach, trousers rolled up, bare feet in turquoise waves, arms wide open, laughing with joy. The sky is clear and calm.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "milan"
+   ]
+  },
+  {
+   "id": "pomorandza-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Bright imagined picture, glowing saturated colours, golden sunlight: Milan exactly as in the attached reference under an orange tree full of fruit bites into a peeled orange, juice running over his fingers, laughing in surprise.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "milan"
+   ]
+  },
+  {
+   "id": "pogaca-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Bright imagined picture, glowing saturated colours, golden light: Ruža exactly as in the attached reference, healthy and laughing, breaks a big round golden steaming loaf of bread and gives a piece to Milan exactly as in the attached reference; both sit at a table in a blooming plum orchard.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "milan",
+    "ruza"
+   ]
+  },
+  {
+   "id": "slusa-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close-up from the side: Ruža exactly as in the attached reference listens with closed eyes, chin resting on her folded hands, candle light on her face, dreaming smile, completely lost in the story.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "trci-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Seen from behind: women in headscarves, old men and children of a Serbian village run with open arms down a muddy road towards returning soldiers far away, late autumn sun, scarves flying, great joy.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion."
+  },
+  {
+   "id": "prozor-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Seen from outside through a small old window with reflections of bare trees: Ruža exactly as in the attached reference stands motionless inside the dark house and looks out, calm, knowing, infinitely sad.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "priznaje-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Stanoje exactly as in the attached reference looks down, broken, tears running into his moustache, trying to say a sentence he has hidden for years. One candle, deep darkness.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "stanoje"
+   ]
+  },
+  {
+   "id": "zna-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close portrait: Ruža exactly as in the attached reference looks at someone across the table with endless tenderness and calm, a tear on her cheek, no surprise at all. She already knows. One candle, deep darkness.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "ruza"
+   ]
+  },
+  {
+   "id": "odgovor-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close two-shot: Ruža exactly as in the attached reference gently touches the wet cheek of Stanoje exactly as in the attached reference with her hand and looks into his eyes with love and a sad smile. One candle, deep darkness.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "ruza",
+    "stanoje"
+   ]
+  },
+  {
+   "id": "ruke-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Close-up on a dark wooden table by candle light: the thin worn hand of an old woman lies on top of the big scarred hand of a blacksmith, between them an olive-grey Serbian soldier's side cap. No faces.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion."
+  },
+  {
+   "id": "kraj-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Night in the room from the attached reference (same table, three chairs, window, stove): Stanoje exactly as in the attached reference reads aloud from a sheet of paper, its blank back towards us, smiling through tears; Ruža exactly as in the attached reference leans her head on his shoulder with closed eyes and smiles. On the third chair, in the warmest light, lies the olive-grey soldier's cap. The whole room glows golden. Snow falls outside the window.\n\nAlternative version of the same moment: clearly different camera angle and distance, even stronger emotion.",
+   "ref": [
+    "stanoje",
+    "ruza",
+    "milan",
+    "soba"
+   ]
+  },
+  {
+   "id": "s-more",
+   "vrsta": "svet",
+   "size": "1152x2048",
+   "ref": [
+    "milan"
+   ],
+   "prompt": "Milan exactly as in the attached reference runs barefoot into turquoise shallow sea waves with trousers rolled up, splashing water, arms wide, laughing with childlike wonder, his cap in his hand. Greek island bay with white rocks and cypress trees. Late afternoon sun."
+  },
+  {
+   "id": "s-more2",
+   "vrsta": "svet",
+   "size": "1152x2048",
+   "ref": [
+    "milan"
+   ],
+   "prompt": "Seen from behind: Milan exactly as in the attached reference sits barefoot on a rock above an endless glittering turquoise sea at golden hour, one small white sailing boat far away."
+  },
+  {
+   "id": "s-pomorandza",
+   "vrsta": "svet",
+   "size": "1152x2048",
+   "ref": [
+    "milan"
+   ],
+   "prompt": "Milan exactly as in the attached reference stands in a sunny Mediterranean orange orchard full of ripe fruit and bites into a big juicy orange, juice on his chin, eyes wide with surprise and joy. Only orange trees and sea behind him, no other people."
+  },
+  {
+   "id": "s-pogaca",
+   "vrsta": "svet",
+   "size": "1152x2048",
+   "ref": [
+    "ruza",
+    "milan"
+   ],
+   "prompt": "In a blooming plum orchard in May Ruža exactly as in the attached reference, healthy and laughing, breaks a big round golden steaming loaf of bread and hands a piece to Milan exactly as in the attached reference, who looks at her with love. White linen on the table, petals in the air, bright blue sky."
+  },
+  {
+   "id": "s-dom",
+   "vrsta": "svet",
+   "size": "1152x2048",
+   "ref": [
+    "milan",
+    "ruza",
+    "stanoje"
+   ],
+   "prompt": "Milan exactly as in the attached reference comes home along a summer meadow path full of wild flowers, Ruža exactly as in the attached reference and Stanoje exactly as in the attached reference run to hug him, seen from the side, bright sky, pure happiness."
+  },
+  {
+   "id": "pruza2",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Night in the room from the attached reference (same table, three chairs, window, stove): Ruža exactly as in the attached reference holds out a folded old sheet of paper to Stanoje exactly as in the attached reference across the table and encourages him with a tender smile. On the table only one candle, no hat or cap.",
+   "ref": [
+    "ruza",
+    "stanoje",
+    "soba"
+   ]
+  },
+  {
+   "id": "neznanac2",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "prompt": "Empty snowy road between bare trees, foggy morning. Stanoje exactly as in the attached reference, in a heavy sheepskin coat, stands facing a thin exhausted bearded stranger in a torn peasant coat who silently holds out to him with both hands the soft, flat, brimless olive-grey wool side cap from the attached reference (šajkača, V-shaped dip on top, no badge, no visor). The cap is clearly visible in the centre of the picture. Medium shot, snow falling. The young soldier himself is not in the picture.",
+   "ref": [
+    "stanoje",
+    "milan"
+   ]
+  }
+ ]
+}

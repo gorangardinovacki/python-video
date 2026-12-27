@@ -1,0 +1,25 @@
+LAZAR I MILICA — KOMPLET SREDSTAVA
+
+24 proizvodne slike: 11 likova, 3 predmeta, 10 pozadina. Imena odgovaraju sredstva.md. U naraciji ostaje sedmoro dece. Nije pravljen niti menjan video.
+
+LIKOVI I DOSLEDNOST
+- V3 portreti koje je korisnik prihvatio su polazne reference za svaku novu sliku Lazara i Milice. Ukljuceni su u references/.
+- L01 je nova poza Lazara sa srebrnim vrcem, kako trazi plan. L03 je prihvaceni V3 portret, sa samo tehnickim izvozom i providnim marginama.
+- L03 zadrzava prihvacenu zelenu haljinu i bordo plast iz V3, umesto plave iz starog pisanog nacrta. Ostali kostimi menjaju se prema nameni scene.
+- L04 prikazuje pet brace, prema odluci iz plana za citljivost u vertikalnom kadru; naracija i dalje pominje devet Jugovica.
+- Starije verzije su filmsko starenje istih likova. Nisu tvrdnja o dokumentovanom istorijskom izgledu stvarnih osoba.
+
+FORMAT I OBRADA
+- Likovi i predmeti su stvarni RGBA PNG-ovi sa providnim pikselima, bez naslikane sahovnice. Glave imaju najmanje 10% prostora iznad; svi elementi su proporcionalno smesteni u trazene isporucene dimenzije.
+- Grupni likovi imaju sire platno radi svih lica; L11 je puna figura sa prostorom i ispod stopala. Donja ivica bustova ide do kraja platna i moze se sakriti van kadra ili iza prednjeg sloja.
+- Pozadine su RGB PNG, 2160x3840, bez ljudi. B07 je stvarna fotografija stvarnog manastira sa autorom i licencom u B07-licenca.txt.
+- Generator je vecinu slika vratio u manjim izvornim dimenzijama. Za trazeni izvoz primenjeno je proporcionalno Lanczos uvecanje i providne margine; izvorne i isporucene dimenzije su u manifestu. Uvecanje ne dodaje stvarni detalj nativnog 4K snimka.
+- Programska obrada obuhvata samo format, dimenzije, providne margine, kontrolne preglede, hesiranje i pakovanje. Likovi, predmeti i sve pozadine osim B07 generisani su image_gen alatom.
+- Kod izvornih alfa kanala puno telo nekad ima vrednosti oko 254 umesto 255; te vrednosti su ocuvane i vizuelno pregledane na svetloj i tamnoj podlozi.
+
+POSEBNE NAPOMENE
+- B07 koristi dnevnu fotografiju radi tacne arhitekture; ne izmisljenu zlatnu sumu i maglu. Gornji deo je mirno nebo za tekst.
+- Knjige imaju samo necitke dekorativne tragove. P02 ima veoma blago toplo osvetljenje stranica; dodatne sjajeve i pulsiranje moze dodati montaza.
+- Tekst, prstenovi, grafika i varnice nisu dodati na proizvodne slike.
+
+ZAVRSNA VIZUELNA PROVERA: zavrsena. Svih 24 slika je pregledano. Svih 14 providnih sredstava provereno je na svetloj i tamnoj podlozi, uz programsku proveru dimenzija, alfa kanala i prostora iznad glave. L07 je dodatno korigovan da gleda ulevo ka Lazaru; P02 je ponovljen jer je prvobitna generacija dodala ljude. U zavrsnom P02 nalazi se samo knjiga. Na konacnim slikama nisu uoceni veliki anatomski problemi, odsecena lica ili citljiv tekst. Sitne AI nesavrsenosti ornamenata ili prstiju mogu ostati pri velikom uvecanju; pregledati i u zavrsnom kadru videa.

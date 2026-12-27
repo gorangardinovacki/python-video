@@ -1,0 +1,4 @@
+== A.wav delova 7 reci 233 / 234
+  deo 67-84s  tekst: ''  cuje: 'znam'
+  deo 67-84s  tekst: 'znam'  cuje: ''
+  deo 100-110s  tekst: 'a'  cuje: ''

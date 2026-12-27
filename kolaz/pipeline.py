@@ -18,6 +18,7 @@ from typing import Any, Callable, Optional
 import numpy as np
 
 from . import audio as audio_mod
+from . import production as production_rules
 from .assets.probe import measure_layers
 from .core.errors import Issue, ScenarioError, split
 from .core.evaluate import evaluate, prepare
@@ -95,14 +96,28 @@ def resolve(scenario: ScenarioLike, scale: float = 1.0, size: tuple[int, int] | 
     return tl
 
 
-def validate(scenario: ScenarioLike) -> dict[str, Any]:
-    """Never raises for scenario problems: returns {ok, errors, warnings, summary}."""
+def validate(scenario: ScenarioLike, production: bool = False, font: str | None = None) -> dict[str, Any]:
+    """Never raises for scenario problems: returns {ok, errors, warnings, summary}.
+
+    `production=True` also checks the production rules (kolaz/production.py); `font` names the one
+    font family every text layer must use and implies the production check.
+    """
+    extra: list[Issue] = []
+    if production or font:
+        try:
+            extra = production_rules.check(_load(scenario), font=font)
+        except ScenarioError:
+            extra = []  # the same problem is reported by resolve() below
     try:
         tl = resolve(scenario)
     except ScenarioError as e:
-        errors, warnings = split(e.issues)
+        errors, warnings = split(e.issues + extra)
         return {"ok": False, "errors": [i.to_dict() for i in errors], "warnings": [i.to_dict() for i in warnings]}
-    return {"ok": True, "errors": [], "warnings": [i.to_dict() for i in tl.warnings], "summary": tl.summary()}
+    errors, warnings = split(extra)
+    all_warnings = [i.to_dict() for i in warnings + tl.warnings]
+    if errors:
+        return {"ok": False, "errors": [i.to_dict() for i in errors], "warnings": all_warnings}
+    return {"ok": True, "errors": [], "warnings": all_warnings, "summary": tl.summary()}
 
 
 def inspect(tl: Timeline, t: float | None = None, frame: int | None = None) -> dict[str, Any]:

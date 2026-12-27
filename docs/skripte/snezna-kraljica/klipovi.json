@@ -1,0 +1,50 @@
+{
+ "zajedno": "One continuous shot, no cuts. Faces, costumes, the pearl headdress and the background stay as in the first frame. Vintage 35mm fairy-tale film look. No subtitles, no music.",
+ "klipovi": {
+  "k01": {
+   "slika": "k01-b",
+   "prompt": "The Snow Queen walks steadily toward the camera with slow heavy regal steps through the whole shot, chin high, eyes fixed ahead. With every step, frost and ice crystals race outward over the ground toward the camera. Her long train slides behind her, pearls sway, snow blows past. Camera: slowly glides backward at her pace, keeping her full figure in frame."
+  },
+  "k02": {
+   "slika": "k02",
+   "prompt": "Ice spreads continuously from the Snow Queen's hand along the wooden fence to the house: the wood turns to clear ice piece by piece, frost climbs over the house walls, and the warm windows go dark one after another. She stands still with her hand on the post and slowly turns her eyes toward the house, cold and satisfied. Camera: static."
+  },
+  "k03": {
+   "slika": "k03-b",
+   "prompt": "The four villagers keep running toward the camera in panic through the whole shot, snow kicking up under their boots, breath steaming, shawls and coats flapping. The bearded man glances back over his shoulder. Far behind them the small figure of the Snow Queen stands motionless while blue frost mist rolls forward. Camera: moves backward in front of them, slight handheld shake."
+  },
+  "k04": {
+   "slika": "k04",
+   "prompt": "The horse, the stag and the fox gallop toward the camera through deep snow through the whole shot, natural running gaits, snow spraying, mane flying. The fox runs past the camera at the lower left. Behind them the wall of ice and frost mist rolls forward and covers the trees. Camera: moves backward in front of the animals."
+  },
+  "k05": {
+   "slika": "k05",
+   "prompt": "The small boy in the red coat takes several slow brave steps forward across the snow toward the Snow Queen, looking up at her, hands staying behind his back. In the foreground the queen, seen from behind, stays still, only her pearls and silver hair move in the wind. Snow drifts across the square. Camera: static."
+  },
+  "k07": {
+   "slika": "k07",
+   "prompt": "The furious Snow Queen rips the strip of red paper off the box with one sharp pull, throws it aside, then tears off another strip with the same hand, breathing hard, eyes burning with anger. Scraps of red paper fly away in the wind. The box stays in her other arm and stays closed. Camera: static with a slight handheld shake."
+  },
+  "k08": {
+   "slika": "k08-a",
+   "kraj": "k08-b",
+   "model": "kling4_0",
+   "prompt": "The Snow Queen glares at the teddy bear in her hands with cold anger. She freezes. Slowly the anger melts from her face: her brows relax and lift, her lips part in astonishment, her eyes fill with tears and one tear appears. Subtle, restrained, realistic acting. Her hands hold the bear still. Light snow falls. Camera: static."
+  },
+  "k09": {
+   "slika": "k09",
+   "model": "kling4_0",
+   "prompt": "The Snow Queen holds the teddy bear against her chest, eyes closed. She gently tightens the hug, presses her cheek to the bear's head and rocks very slightly, taking one deep trembling breath; her small smile grows softer. The frozen tear on her cheek glitters. The warm glow on her face slowly becomes stronger. The bear is a lifeless plush toy. Camera: extremely slow push-in."
+  },
+  "k10": {
+   "slika": "k10",
+   "prompt": "The Snow Queen gently rocks the ice cradle with the hand resting on its edge, a slow steady side-to-side motion through the whole shot, looking at the teddy bear with a tender smile. Candle flames flicker and warm light plays inside the ice. The bear is a lifeless plush toy lying still under the blanket. Camera: very slow push-in."
+  },
+  "k02-b": {
+   "slika": "k02-d",
+   "kraj": "k02-kraj",
+   "model": "kling4_0",
+   "prompt": "Ice spreads from the Snow Queen's hand through the whole shot, starting at once: first the fence post turns to clear ice from the top down, then the ice runs along the fence board by board into the distance, then climbs over the walls of the house, and the three warm windows go dark one after another. The fir tree turns white with frost. The queen stands still with her hand on the post, cold and satisfied, her pearls swaying slightly. Only one of her hands is visible. Camera: static."
+  }
+ }
+}

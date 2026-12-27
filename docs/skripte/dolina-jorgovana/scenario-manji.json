@@ -1,0 +1,1389 @@
+{
+  "output": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "path": "out/dolina-jorgovana-720x1280-manji.mp4"
+  },
+  "audio": {
+    "tracks": [
+      {
+        "id": "vo",
+        "src": "audio/narracija.wav",
+        "role": "voiceover",
+        "transcript": "audio/narracija.words.json"
+      },
+      {
+        "id": "muzika",
+        "src": "audio/muzika-tiha.wav",
+        "role": "music",
+        "gain_db": -16,
+        "fade_in": 0.6,
+        "fade_out": 1.5,
+        "duck": {
+          "under": "vo",
+          "amount_db": -10
+        }
+      }
+    ]
+  },
+  "style": {
+    "grain": 0.03
+  },
+  "scenes": [
+    {
+      "id": "uvod",
+      "end": 2.9,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P01-jorgovani-uvod.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.2,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J01-jelena-ispravljene-sake.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        },
+        {
+          "id": "natpis",
+          "text": {
+            "content": "Dolina jorgovana\nJelene Anžujske",
+            "font": "assets/fonts/Roboto.ttf",
+            "color": "#F7F3EA",
+            "label": {
+              "color": "#6B1E2E"
+            }
+          },
+          "z": -1,
+          "screen_height": 0.2,
+          "pos": [
+            0,
+            -1.36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kralj-sadi",
+      "end": 6.8,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P02-ibarska-dolina-prolece.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.5,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/U04-uros-objasnjava.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "ime",
+      "end": 12.8,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P03-put-dolazak-neveste.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                0.3,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J03-jelena-zamisljena.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "rodjena",
+      "end": 18.4,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P04-zapadnoevropski-dvor.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.15,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.15,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J02-jelena-blagi-osmeh.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "kraljica",
+      "end": 24.0,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P05-srpska-dvorska-dvorana.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                0.2,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                -0.2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/U01-uros-osnovni-portret.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "daleko",
+      "end": 27.2,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P06-planinski-put.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.4,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J05-jelena-zabrinuta.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "predanje",
+      "end": 32.2,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P07-ibar-mladi-jorgovani.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.4,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.4,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/U03-uros-zamisljen.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "miris",
+      "end": 36.8,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P08-vrt-secanje-na-dom.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.2,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J06-jelena-dobrodoslica.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "dolina",
+      "end": 40.0,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P09-dolina-u-cvatu.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                0.5,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                -0.2,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "sin-dragutin",
+      "end": 43.5,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P10-dvorana-sinovi-kraljevi.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.15,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.15,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/DR01-stefan-dragutin.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "sin-milutin",
+      "end": 46.5,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P05-srpska-dvorska-dvorana.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                0.2,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/MI01-stefan-milutin.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "nestala",
+      "end": 49.6,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P02-ibarska-dolina-prolece.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                0.3,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J04-jelena-odlucna.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "zeta",
+      "end": 52.6,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P11-zeta-primorski-dvor.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.4,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J07-jelena-zrela-vladarka.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "gradac",
+      "end": 56.0,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P12-manastir-gradac.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.2,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J08-jelena-ktitorka.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "svetica",
+      "end": 60.2,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P13-gradac-drugi-ugao.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                0.25,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                -0.1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J09-jelena-stara-smirena.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "zitije",
+      "end": 63.1,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P14-knjiga-zitije.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                0.0,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                -0.1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "procvetaju",
+      "end": 67.6,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P15-jorgovani-predvece.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.4,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.2,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "prica",
+      "end": 72.0,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P02-ibarska-dolina-prolece.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                0.2,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                -0.2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J02-jelena-blagi-osmeh.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "lepota",
+      "end": 75.6,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P08-vrt-secanje-na-dom.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.2,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J01-jelena-ispravljene-sake.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    },
+    {
+      "id": "zaprati",
+      "end": 80.1,
+      "camera": {
+        "dof": {
+          "aperture": 0
+        },
+        "keyframes": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              0,
+              -10
+            ]
+          },
+          {
+            "t": "scene.end",
+            "pos": [
+              0.04,
+              0.02,
+              -8.9
+            ]
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "pozadina",
+          "src": "img/P16-jorgovani-zavrsni-kadar.png",
+          "z": 30,
+          "fit": "cover",
+          "edge": false,
+          "keyframes": [
+            {
+              "t": 0,
+              "offset": [
+                -0.3,
+                0
+              ]
+            },
+            {
+              "t": "scene.end",
+              "offset": [
+                0.0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lik",
+          "src": "img/J06-jelena-dobrodoslica.png",
+          "z": 0,
+          "screen_height": 2.9,
+          "pos": [
+            0,
+            -0.42
+          ],
+          "edge": false,
+          "shadow": false
+        },
+        {
+          "id": "natpis",
+          "text": {
+            "content": "Ako želiš da vidiš još ovakvih videa,\nzaprati nas!",
+            "font": "assets/fonts/Roboto.ttf",
+            "color": "#F7F3EA",
+            "label": {
+              "color": "#6B1E2E"
+            }
+          },
+          "z": -1,
+          "screen_height": 0.2,
+          "pos": [
+            0,
+            -1.36
+          ]
+        }
+      ],
+      "transition_in": {
+        "type": "crossfade",
+        "duration": 1.2
+      }
+    }
+  ]
+}

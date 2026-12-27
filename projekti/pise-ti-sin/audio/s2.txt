@@ -1,0 +1,5 @@
+== n2.wav delova 9 reci 224 / 225
+  deo 33-51s  tekst: 'presavijen'  cuje: 'presavijan'
+  deo 51-67s  tekst: 'ima'  cuje: 'njima'
+  deo 51-67s  tekst: 'sina'  cuje: 'sin'
+  deo 102-119s  tekst: 'ja sam'  cuje: 'jasno'

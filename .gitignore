@@ -8,3 +8,41 @@ out/
 # demo inputs are generated: python examples/make_demo_assets.py
 examples/demo/img/
 examples/demo/audio/
+
+# API keys
+.env
+.env.*
+!.env.example
+
+# mediji: slike, zvuk i video ostaju na racunaru
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.webm
+!kolaz/**/*.png
+!tests/**/*.png
+!examples/**/*.png
+
+# lako se ponovo prave: film.py -> scenario*.json, logovi, medjurezultati
+*.log
+projekti/**/scenario*.json
+projekti/**/build*/
+projekti/**/assets/fonts/
+projekti/dolina-jorgovana/source*/
+
+# tudji skillovi (instaliraju se komandom iz docs/PODESAVANJE.md); nasi su u docs/skillovi/
+.agents/
+.claude/skills/higgsfield-*/
+
+# lokalna podesavanja editora
+.vscode/
+
+# podaci o poslovima AI servisa (adrese isticu)
+projekti/snezna-kraljica/klipovi/*.json

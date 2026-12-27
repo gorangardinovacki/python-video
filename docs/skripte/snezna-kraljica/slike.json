@@ -1,0 +1,238 @@
+{
+ "stil": {
+  "list": "Character reference sheet, photorealistic, for a live-action fairy-tale film shot on vintage 35mm stock (1960s-80s Slavic fairy-tale cinema): real practical costumes, soft film grain, gentle halation. Plain neutral mid-grey studio background, soft even lighting, the same design with identical face, costume and proportions in every view. No text, no labels, no watermark, no extra characters.",
+  "pozadina": "Vertical 9:16 film still, photorealistic, live-action Slavic winter fairy tale shot on vintage 35mm stock: real practical costumes and sets, soft film grain, gentle halation on highlights, deep night blacks, blue moonlight on snow. Cold blue and silver palette; the only warm colours are the ones named below. Keep every character exactly as in the reference sheets: same face, same costume, same headdress. Anatomically correct hands. No text, no watermark, no borders."
+ },
+ "slike": [
+  {
+   "id": "kraljica",
+   "vrsta": "list",
+   "quality": "high",
+   "prompt": "THE SNOW QUEEN, a tall regal woman of about 45, an original character. White powdered face, high thin dark arched brows, pale ice-blue eyes, deep wine-red lips, very long straight silver-white hair. Enormous fan-shaped Russian kokoshnik of silver filigree, hundreds of pearls, pale blue crystals and icicle-like silver spikes, strings of pearls hanging beside the face. Floor-length closed high-collared gown of ice-blue and silver brocade with traditional Russian embroidery, wide white fur collar and fur cuffs, long heavy train. Layout: on the left two full-body views, front and back; on the right three head close-ups: front neutral and haughty, three-quarter furious, front astonished with tearful soft eyes."
+  },
+  {
+   "id": "decak",
+   "vrsta": "list",
+   "quality": "high",
+   "prompt": "THE BOY, a village boy of about 8, an original character. Round rosy-cheeked face, brown eyes, light brown hair under a brown fur ushanka hat. Long thick red wool winter coat with traditional Russian embroidered trim, fur edging and a woven belt, knitted mittens, dark trousers, grey felt valenki boots. Brave, gentle look. Layout: on the left three full-body views: front, side, back; on the right two head close-ups: front calm and brave, three-quarter with a small warm smile."
+  },
+  {
+   "id": "meda",
+   "vrsta": "list",
+   "quality": "high",
+   "prompt": "TWO PROPS. Left half: an old-fashioned handmade plush teddy bear, honey-brown mohair, slightly worn, round ears, black button eyes, stitched nose, small red ribbon at the neck, about 35 cm tall, front view and side view. Right half: the same bear's gift box, a square box about 40 cm wide wrapped in deep red paper with a folk pattern of small gold snowflakes, tied with a gold ribbon and bow, one view closed."
+  },
+  {
+   "id": "k01",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica"
+   ],
+   "prompt": "The Snow Queen walks straight toward the camera down a snowy village street at night, full body, low angle, long train behind her. Ice crystals spread over the ground from under her feet; carved wooden Russian houses on both sides are half covered in ice. Drifting snow. Haughty, merciless face."
+  },
+  {
+   "id": "k03",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica"
+   ],
+   "prompt": "Frightened villagers in sheepskin coats, patterned floral shawls and felt boots run toward the camera through deep snow, some looking back over the shoulder. Far behind them at the end of the street stands the small silhouette of the Snow Queen with her huge kokoshnik in glowing blue mist. Muted cold costume colours."
+  },
+  {
+   "id": "k06",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica",
+    "decak",
+    "meda"
+   ],
+   "prompt": "Side view of a snowy village square at night. On the left the small boy in the red coat stands and holds up the closed red gift box with both hands toward the Snow Queen. On the right the tall Snow Queen looks down at him with cold contempt, her hands at her sides. Only the boy's coat and the gift are warm red. The teddy bear is not visible."
+  },
+  {
+   "id": "k08",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica",
+    "meda"
+   ],
+   "prompt": "Medium close-up of the Snow Queen, chest up, whole kokoshnik in frame. She holds the plush teddy bear in front of her with both hands, torn red paper around her hands. She stares at the bear, astonished, lips slightly parted, eyes beginning to fill with tears. Dark snowy forest behind."
+  },
+  {
+   "id": "k10",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica",
+    "meda"
+   ],
+   "prompt": "Inside a vast palace hall carved of ice with Russian ornamental arches and columns. The Snow Queen sits beside a small ornate cradle carved of clear ice and gently rests one hand on its edge. The plush teddy bear lies in the cradle under a white fur blanket. She looks at it tenderly with a faint smile. Warm golden candlelight glows inside the ice around the cradle, the rest of the hall is cold blue."
+  },
+  {
+   "id": "k01-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "k01",
+    "kraljica"
+   ],
+   "prompt": "Keep the first image exactly as it is: same composition, pose, face, costume, village, light. Change only two things: the queen's hair, visible beside her face and neck, is long straight silver-white hair, and all house windows are dark and frosted over, with no warm light."
+  },
+  {
+   "id": "k02",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica"
+   ],
+   "prompt": "The Snow Queen stands beside a carved wooden garden fence on a snowy village street at night, three-quarter view, seen from the knees up, whole kokoshnik in frame, haughty calm face. Her fingertips rest on the fence post, and beautiful ice crystals and frost flowers spread from her touch along the fence toward a wooden Russian house and a tall fir tree on the right. The near part of the fence is clear ice, the house and the tree are still bare wood and green branches. Long silver-white hair. No other people."
+  },
+  {
+   "id": "k03-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica"
+   ],
+   "prompt": "Four frightened villagers run toward the camera down a snowy village street at night, clearly separated from each other, full bodies visible: a bearded man in a sheepskin coat, a woman in a patterned floral shawl, an old man in a fur hat, a young woman in a headscarf. Cold muted colours. Far behind them at the end of the empty street stands the small figure of the Snow Queen with her huge kokoshnik in glowing blue mist. No other people. Dark windows."
+  },
+  {
+   "id": "k04",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [],
+   "prompt": "Animals flee toward the camera through deep snow in a moonlit fir forest: one brown horse in the middle, one stag on the right, one red fox low in the front left. Clearly separated bodies, correct anatomy, each with four legs, snow spraying from the hooves. Behind them a wall of ice and blue frost mist swallows the trees. Muted cold colours. No people."
+  },
+  {
+   "id": "k05",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "decak",
+    "kraljica"
+   ],
+   "prompt": "Seen from behind and slightly above the shoulder of the tall Snow Queen, who is a large dark-edged out-of-focus shape at the right side of the frame (back of the kokoshnik, silver-white hair, white fur collar). In the middle distance the small boy in the red coat stands alone, facing her and the camera, on a wide empty snowy village square at night, holding nothing visible, hands behind his back, calm and brave. He is the only warm colour in the frame. Frozen houses with dark windows behind him."
+  },
+  {
+   "id": "k07",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica",
+    "meda"
+   ],
+   "prompt": "Medium shot of the Snow Queen, waist up, whole kokoshnik in frame, on a snowy village square at night. She holds the red gift box with gold snowflakes against her body with one hand and with the other tears a big strip of the red wrapping paper off it, furious, brows drawn together, lips pressed. A few scraps of red paper fly in the air. The box is still closed and its contents cannot be seen. Long silver-white hair. Dark frozen houses behind."
+  },
+  {
+   "id": "k08-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "k08",
+    "meda"
+   ],
+   "prompt": "Keep the first image exactly as it is: same composition, same face, same tearful astonished expression, same hands, costume, background and light. Change only the teddy bear's back: the bear is seen from behind, so there is only a plain narrow red ribbon around its neck and no bow on its back."
+  },
+  {
+   "id": "k08-a",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "k08-b",
+    "kraljica"
+   ],
+   "prompt": "Keep the first image exactly as it is: same composition, framing, head position, hands, teddy bear, torn paper, costume, background and light. Change only the queen's facial expression: she is still furious and haughty, brows drawn together, cold hard eyes looking down at the bear, lips closed and pressed, no tears."
+  },
+  {
+   "id": "k09",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica",
+    "meda"
+   ],
+   "prompt": "Close-up of the Snow Queen, chest up, whole kokoshnik in frame, in a dark snowy night. She hugs the plush teddy bear tightly to her chest with both arms, her cheek resting on the top of its head, eyes closed, a small peaceful smile, one frozen tear like a tiny crystal on her cheek. The bear faces the camera, its red bow visible at the front of its neck. Long silver-white hair. A faint warm glow on her face from the bear's side."
+  },
+  {
+   "id": "k02-c",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica"
+   ],
+   "prompt": "The Snow Queen stands on the left of a snowy village street at night beside a carved wooden garden fence, three-quarter view facing right, seen from the knees up, whole kokoshnik in frame with free space above it, haughty calm face. HANDS, very important: exactly ONE hand is visible in the whole picture. Her right arm, the one nearer to the camera, reaches forward and its single hand rests on top of the first fence post. Her other arm is completely hidden behind her body and gown: no second hand, no second sleeve opening, nothing hanging below the sleeve. Only the top of the first post, under her fingers, has just turned to clear ice; the rest of the carved fence is still bare brown wood with a little snow. Behind the fence on the right a wooden Russian house with three warm glowing windows and a tall green fir tree. Long silver-white hair. No other people."
+  },
+  {
+   "id": "k02-d",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica"
+   ],
+   "prompt": "The Snow Queen stands on the left of a snowy village street at night beside a carved wooden garden fence, three-quarter view facing right, seen from the knees up, whole kokoshnik in frame with free space above it, haughty calm face. HANDS, very important: exactly ONE hand is visible in the whole picture. Her right arm, the one nearer to the camera, reaches forward and its single hand rests on top of the first fence post. Her other arm is completely hidden behind her body and gown: no second hand, no second sleeve opening, nothing hanging below the sleeve. Only the top of the first post, under her fingers, has just turned to clear ice; the rest of the carved fence is still bare brown wood with a little snow. Behind the fence on the right a wooden Russian house with three warm glowing windows and a tall green fir tree. Long silver-white hair. No other people. The house stands closer and larger, so the windows are clearly visible."
+  },
+  {
+   "id": "k02-kraj",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "k02-d"
+   ],
+   "prompt": "Keep the image exactly as it is: same framing, same queen, same pose, same single hand on the post, same costume, moon and positions of the fence, house and tree. Exactly one hand visible. Change only this: everything she commands is now frozen. The whole carved fence, every post and board, is clear glittering blue ice with frost flowers; the house walls and window frames are covered in thick ice and long icicles; the three windows are completely dark and frosted over, with no light and no flowers visible; the fir tree is white with frost. No warm colour left anywhere."
+  },
+  {
+   "id": "cover-a",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica",
+    "meda"
+   ],
+   "prompt": "Fairy-tale movie poster. Frontal, symmetrical, tight portrait of the Snow Queen, looking down with wide astonished eyes and slightly parted lips, one frozen tear like a tiny crystal on her cheek. Below her chin, the red gift box with gold snowflakes from the second reference, its lid lifted just a little; strong warm golden light pours out of the gap, lighting her icy face and the pearls from below, with golden sparks rising. The contents are hidden: no teddy bear visible. No hands visible, both are below the frame. Composition: the whole kokoshnik fits inside the frame with dark blue sky above it, her face is in the upper middle of the image, the box top is at 58 percent of the height, and the lower 35 percent is the plain front of the red box falling into deep shadow, calm and dark. Background: dark blue night, large soft snowflakes, frost flowers creeping in from the edges of the frame."
+  },
+  {
+   "id": "cover-b",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "kraljica",
+    "decak",
+    "meda"
+   ],
+   "prompt": "Epic fairy-tale movie poster with extreme difference in scale. The colossal Snow Queen, as tall as a mountain, rises out of a snowstorm above a frozen valley and bends her head down, her huge face and whole kokoshnik fill the upper half of the image, cold and stern, looking straight down at the boy. Her gown dissolves into snowy mountains and blizzard clouds; her hands are not visible. In the centre, at 62 percent of the height, the tiny boy in the red coat stands seen from behind on a snowy hilltop, holding up the closed red gift box, which glows with warm golden light, the only warm light in the image. The lower 28 percent is smooth, empty, dark blue snow. No teddy bear."
+  },
+  {
+   "id": "cover-b2",
+   "vrsta": "pozadina",
+   "size": "1152x2048",
+   "quality": "high",
+   "ref": [
+    "cover-b",
+    "kraljica"
+   ],
+   "prompt": "Same picture as the first image: same queen, face, expression, headdress, mountains, storm, boy seen from behind, glowing red gift box, same light and colours. Only the framing changes: the camera is further back. The whole kokoshnik is visible with dark stormy sky above it; the queen's eyes are at 24 percent of the image height and her chin at 36 percent. The boy is smaller, about 20 percent of the image height including the raised gift; his boots stand on the snowy hilltop at 63 percent of the height. Everything below 65 percent is smooth, empty, dark blue snow in shadow."
+  }
+ ]
+}

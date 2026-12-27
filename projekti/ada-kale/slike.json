@@ -1,0 +1,280 @@
+{
+ "stil": {
+  "pozadina": "Photorealistic cinematic film still, natural light, fine film grain, rich real texture, emotional and restrained, vertical 2:3 composition with calm space in the upper third for a title. Only the people described, if any, each with exactly two arms. No text, no letters, no watermark, no logos, no borders, no frame.",
+  "predmet": "One isolated photorealistic object, complete and not cropped, centered with a margin, soft even light, transparent background, clean cut-out edge, no shadow on the ground, no white outline, no text."
+ },
+ "slike": [
+  {
+   "id": "b01",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. The corner of a low whitewashed village house with weathered lime plaster, faded turquoise wooden shutters and a hipped roof of old reddish clay beaver-tail tiles, a Danube island of the 1960s in the Balkans, not Asian architecture. An elderly woman in a plain dark coat and a white headscarf, seen from behind, leans her forehead and lips against the corner of the wall, her face completely hidden by the wall and scarf, one hand resting on the plaster. Quiet farewell."
+  },
+  {
+   "id": "b01-b",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. Extreme close-up: one old woman's hand, a single hand, resting flat on the rough whitewashed corner of a house, flaking lime plaster, a little morning sun. Nothing else."
+  },
+  {
+   "id": "b02",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. View from inside an emptied whitewashed room through a wide open turquoise wooden door to a cobbled yard with roses and the wide river beyond. Dust in the beam of light, bare floorboards, pale rectangles on the wall where pictures once hung. No people."
+  },
+  {
+   "id": "b03",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. A narrow cobbled lane between rows of low whitewashed village house with weathered lime plaster, faded turquoise wooden shutters and a hipped roof of old reddish clay beaver-tail tiles, a Danube island of the 1960s in the Balkans, not Asian architecture. A single elderly woman seen from behind walks away with one old suitcase in her right hand, small in the frame, early morning mist."
+  },
+  {
+   "id": "b04",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. the Danube at the Iron Gates: a wide calm river between rounded, densely forested green hills, both banks clearly visible, no snow, no high peaks, not a sea. Dusk, completely flat empty water, no island, low mist, immense silence. The landscape is totally empty: no person, no boat, no building."
+  },
+  {
+   "id": "b04-b",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. Underwater view at the bottom of a murky green river: a broken stone threshold and scattered cobblestones and old roof tiles covered in silt, faint rays of light from the surface far above. No people."
+  },
+  {
+   "id": "b05",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. A diplomatic congress table of 1878 seen from directly above: green baize, a large old hand-drawn map of a mountainous region with a wide river, brass compass, inkwells, gas-lamp light. Four sleeves of dark tailcoats enter from the edges, one hand each, pointing at the map away from the river. No faces, no readable text."
+  },
+  {
+   "id": "b05-b",
+   "vrsta": "pozadina",
+   "prompt": "Dark, dramatic lamplight. Extreme macro of an antique hand-drawn map: a wide river painted in blue ink, in the middle of it one tiny island left blank and uncoloured while the lands around are coloured. No text, no letters."
+  },
+  {
+   "id": "b06",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. A small wooden table by an open window: a grey-blue Austro-Hungarian officer's kepi and a red felt fez with a black tassel lie side by side, a small coffee cup between them. Outside only a wide river and forested green hills, no city, no buildings, no mosques. Nobody in the picture."
+  },
+  {
+   "id": "b07",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. A lively but empty little oriental bazaar lane on a river island: low wooden shops with awnings, hanging copper pots, carpets, tobacco leaves, lanterns, cobblestones, plane tree shade, late afternoon. No people, no signs with text."
+  },
+  {
+   "id": "b08",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. Macro still life: cubes of rose and hazelnut Turkish delight dusted with powdered sugar on an engraved copper tray, sugar floating in a sunbeam."
+  },
+  {
+   "id": "b09",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. Pure still life, objects only, nobody in the picture: a glass jar of glowing rose petal jam, ripe split figs, scattered pink rose petals and a small Turkish coffee cup on an old garden table, blurred rose bush and whitewashed wall behind."
+  },
+  {
+   "id": "b10",
+   "vrsta": "pozadina",
+   "prompt": "Moonlit night, deep blue with one warm lantern. A small wooden rowing boat loaded with crates and sacks glides over the Danube at the Iron Gates: a wide calm river between rounded, densely forested green hills, both banks clearly visible, no snow, no high peaks, not a sea. One man in a flat cap and heavy wool jacket rows, seen from behind as a dark silhouette with two oars. 1920s smuggler atmosphere."
+  },
+  {
+   "id": "b11",
+   "vrsta": "pozadina",
+   "prompt": "Magical summer dusk, blue with hundreds of golden fireflies. Three small children seen from behind on a wooden river jetty reach toward the fireflies, wide river and mountains behind. Faces not visible."
+  },
+  {
+   "id": "b11-b",
+   "vrsta": "pozadina",
+   "prompt": "Dark dusk. Close-up of a child's two cupped hands, exactly two hands, holding one glowing firefly, golden light on the palms, other fireflies blurred behind."
+  },
+  {
+   "id": "b11-c",
+   "vrsta": "pozadina",
+   "prompt": "Night blue. The back-lit black silhouette of a small child's head in profile, no facial detail at all, one tiny golden glowing firefly on the forehead like a star, fireflies floating around, river behind."
+  },
+  {
+   "id": "b12",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. A faded torn plain red cloth and a worn red fez drift away on the surface of a wide grey river, seen from slightly above. No symbols, no text, no people."
+  },
+  {
+   "id": "b13",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. Interior of a modest old village mosque with whitewashed walls and tall windows, one enormous richly patterned red carpet covering the whole floor. About ten men in simple 1960s jackets and caps sit on the carpet, all seen from behind, facing one standing man far away who is only a small dark silhouette against the window. Tense stillness."
+  },
+  {
+   "id": "b13-b",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. Close-up of two old hands, exactly two, holding one folded sheet of paper with blurred unreadable lines, dark robe sleeves, window light. No face."
+  },
+  {
+   "id": "b14",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. Construction of a very long, low concrete gravity dam straight across a very wide river between rounded forested hills, 1960s, rows of concrete piers with open gates, many tower cranes, scaffolding, dust, seen from a distance from the river bank, overwhelming scale. No people in the foreground, no text."
+  },
+  {
+   "id": "b15",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. A wooden river jetty in autumn with a family's whole life piled on it: old suitcases tied with rope, bundles in cloth, rolled carpet, brass samovar, a wooden cradle, a sewing machine. Wide river and mist. No people."
+  },
+  {
+   "id": "b15-b",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. A wooden boat full of bundles and suitcases moves away from an island with whitewashed houses and a single slim minaret; five people sit in the boat, all seen from behind, looking back at the island. Autumn mist."
+  },
+  {
+   "id": "b16",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. An old island cemetery among tall cypresses at dawn: weathered Ottoman stone headstones with carved turbans, several already lifted out and leaning in a row beside empty grass, mist. Respectful, no bones, no open graves, no people."
+  },
+  {
+   "id": "b16-b",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. A flat wooden barge at dawn carries a row of old weathered Ottoman headstones wrapped in rope across a wide misty river. No people. Solemn."
+  },
+  {
+   "id": "b17",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. A large old pear tree in full white blossom in the yard of a low whitewashed village house with weathered lime plaster, faded turquoise wooden shutters and a hipped roof of old reddish clay beaver-tail tiles, a Danube island of the 1960s in the Balkans, not Asian architecture, abandoned, door ajar, grass grown high, wide river behind, spring morning. No people."
+  },
+  {
+   "id": "b17-b",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. A young woman in a simple 1960s dress and cardigan sits high on a branch of a pear tree in full white blossom, seen from behind, her head bowed into her arm, face hidden, petals falling around her."
+  },
+  {
+   "id": "b18",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. An abandoned whitewashed room: a dark sooty patch and torn-out bricks where a stove once stood, an open window, blossom petals blown on the wooden floor. No people."
+  },
+  {
+   "id": "b19",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. Seen from a distant bank of the Danube at the Iron Gates: a wide calm river between rounded, densely forested green hills, both banks clearly visible, no snow, no high peaks, not a sea. A huge column of pale dust and smoke rises from a long flat river island with low whitewashed houses, tall cypress trees tilting and falling, ripples on the water. No people."
+  },
+  {
+   "id": "b19-b",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. A slim white stone minaret breaking and leaning in a cloud of dust, seen from far away over the rooftops of a deserted village, grey sky. Sorrowful, no people."
+  },
+  {
+   "id": "b20",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. River water has entered a deserted cobbled lane between rows of ruined low whitewashed village house with weathered lime plaster, faded turquoise wooden shutters and a hipped roof of old reddish clay beaver-tail tiles, a Danube island of the 1960s in the Balkans, not Asian architecture, water reflects the sky, floating leaves, a turquoise door half open and half under water. No people."
+  },
+  {
+   "id": "b20-b",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. Low close-up: river water slowly flows over the worn stone threshold of an open old turquoise door, a single rose petal carried inside. No people."
+  },
+  {
+   "id": "b21",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. Hundreds of small birds' nests float on the Danube at the Iron Gates: a wide calm river between rounded, densely forested green hills, both banks clearly visible, no snow, no high peaks, not a sea. The nests drift with the current from the foreground far into the distance, only the bare top branches of drowned trees rise from the water, pale overcast light. Heartbreaking, poetic, no people."
+  },
+  {
+   "id": "b21-b",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. Close-up at water level: one small woven bird's nest with three pale blue eggs floats on dark calm river water, soft reflection, other nests blurred far behind."
+  },
+  {
+   "id": "b22",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. A large flock of small dark birds circles in a grey sky over the Danube at the Iron Gates: a wide calm river between rounded, densely forested green hills, both banks clearly visible, no snow, no high peaks, not a sea. The birds glide with spread wings, scattered and restless, above empty water with a few drowned tree tops. No people."
+  },
+  {
+   "id": "b23",
+   "vrsta": "pozadina",
+   "prompt": "Cold desaturated teal and grey light. Seen from behind, a woman in a long coat stands on a stony bank of the Danube at the Iron Gates: a wide calm river between rounded, densely forested green hills, both banks clearly visible, no snow, no high peaks, not a sea, with her husband and two small children. She points with one arm at the empty water in the middle of the river. Nothing is there. Soft evening light, faces not visible, exactly four people."
+  },
+  {
+   "id": "b24",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. Dusk in a Serbian village today: an old family house with a tiled roof, one window glowing warm, walnut tree, a slightly open garden gate, a path leading in. Inviting, nostalgic. No people."
+  },
+  {
+   "id": "b24-b",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. Close-up of an old wooden door frame with faded pencil lines marking a child's growing height, no numbers, no letters, warm evening sun across the worn paint."
+  },
+  {
+   "id": "b24-c",
+   "vrsta": "pozadina",
+   "prompt": "Warm golden light, honey and rose tones. Close-up of one adult hand, a single hand, pushing open an old simple wooden picket garden gate, warm evening light; behind it, blurred, a modest single-storey Serbian village house with whitewashed walls and a red clay tile roof, walnut tree."
+  },
+  {
+   "id": "n-a",
+   "vrsta": "pozadina",
+   "prompt": "Magical, melancholic dusk on the Danube at the Iron Gates, dark forested hills on both sides. The river surface is completely empty, no island at all. But in the mirror-calm water below, and only in the reflection, a small old island town appears upside down, glowing in warm golden light: low whitewashed houses with red tile roofs, cypress trees and one slim white minaret. Deep teal and burgundy darkness around, golden glow in the reflection in the lower half. No people. The middle band of the picture is calm and dark."
+  },
+  {
+   "id": "n-b",
+   "vrsta": "pozadina",
+   "prompt": "Seen from behind, one small elderly woman in a dark coat and white headscarf stands on a stony Danube bank at dusk with one old suitcase beside her. She looks at an empty calm river between dark forested hills. In the mirror-calm water, only as a golden glowing reflection and not above the water, an old island town with low tiled houses, cypresses and one slim minaret appears upside down. Deep teal and burgundy tones, warm golden glow. Face not visible."
+  },
+  {
+   "id": "p-gnezdo",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One small woven bird's nest with three pale blue eggs, seen from the side and slightly above."
+  },
+  {
+   "id": "p-ptica1",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One dark swallow in flight, wings fully spread, gliding to the right, side view."
+  },
+  {
+   "id": "p-ptica2",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One dark swallow in flight, wings fully spread, gliding to the right and banking gently, three-quarter view."
+  },
+  {
+   "id": "p-ptica3",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One dark starling in flight, wings fully spread, gliding to the right, side view."
+  },
+  {
+   "id": "p-fes",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One worn red felt fez with a black tassel."
+  },
+  {
+   "id": "p-kofer",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One old brown 1960s cardboard suitcase tied with rope."
+  },
+  {
+   "id": "p-ratluk",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "A small copper tray with cubes of pink Turkish delight dusted with sugar."
+  },
+  {
+   "id": "p-smokve",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "Three ripe purple figs, one split open, with a green fig leaf."
+  },
+  {
+   "id": "p-ruza",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One pink damask rose with two leaves, slightly wilted."
+  },
+  {
+   "id": "p-dzem",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One glass jar of glowing pink rose petal jam with a cloth lid, no label."
+  },
+  {
+   "id": "p-kruska",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One branch of pear tree in full white blossom, reaching to the left."
+  },
+  {
+   "id": "p-samovar",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One old brass samovar."
+  }
+ ]
+}

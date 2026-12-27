@@ -350,8 +350,12 @@ class SceneRuntime:
 
 
 def _survey(tl: Timeline) -> dict[str, Any]:
-    """Walk the whole timeline (about 12 samples per second) and collect per-layer extremes."""
-    step = max(1, int(round(tl.fps / 12)))
+    """Walk the whole timeline frame by frame and collect per-layer extremes.
+
+    Every frame counts: a layer on screen for one or two frames (a counter digit) would otherwise be
+    missed and rasterized far too small.
+    """
+    step = 1
     layers: dict[str, LayerStats] = {}
     scenes: dict[str, dict[str, Any]] = {}
     W, H = tl.width, tl.height

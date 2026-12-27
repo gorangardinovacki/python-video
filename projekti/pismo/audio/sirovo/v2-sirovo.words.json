@@ -1,0 +1,937 @@
+[
+ {
+  "word": "Pročite",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "word": "na",
+  "start": 0.3,
+  "end": 0.44
+ },
+ {
+  "word": "srpskom,",
+  "start": 0.44,
+  "end": 0.94
+ },
+ {
+  "word": "toplo",
+  "start": 1.16,
+  "end": 1.52
+ },
+ {
+  "word": "i",
+  "start": 1.52,
+  "end": 1.62
+ },
+ {
+  "word": "smireno,",
+  "start": 1.62,
+  "end": 2.24
+ },
+ {
+  "word": "kao",
+  "start": 2.38,
+  "end": 2.62
+ },
+ {
+  "word": "pripovedač",
+  "start": 2.62,
+  "end": 3.2
+ },
+ {
+  "word": "ljubavne",
+  "start": 3.2,
+  "end": 3.62
+ },
+ {
+  "word": "priče,",
+  "start": 3.62,
+  "end": 4.02
+ },
+ {
+  "word": "kratke",
+  "start": 4.4,
+  "end": 4.68
+ },
+ {
+  "word": "pauze",
+  "start": 4.68,
+  "end": 5.0
+ },
+ {
+  "word": "između",
+  "start": 5.0,
+  "end": 5.28
+ },
+ {
+  "word": "pasusa,",
+  "start": 5.28,
+  "end": 5.7
+ },
+ {
+  "word": "tiše",
+  "start": 6.16,
+  "end": 6.44
+ },
+ {
+  "word": "i",
+  "start": 6.44,
+  "end": 6.56
+ },
+ {
+  "word": "sporije",
+  "start": 6.56,
+  "end": 6.94
+ },
+ {
+  "word": "na",
+  "start": 6.94,
+  "end": 7.08
+ },
+ {
+  "word": "kraju.",
+  "start": 7.08,
+  "end": 7.38
+ },
+ {
+  "word": "Radila",
+  "start": 8.18,
+  "end": 8.7
+ },
+ {
+  "word": "je",
+  "start": 8.7,
+  "end": 8.8
+ },
+ {
+  "word": "upošti,",
+  "start": 8.8,
+  "end": 9.28
+ },
+ {
+  "word": "i",
+  "start": 9.9,
+  "end": 10.08
+ },
+ {
+  "word": "jednog",
+  "start": 10.08,
+  "end": 10.36
+ },
+ {
+  "word": "jutra",
+  "start": 10.36,
+  "end": 10.7
+ },
+ {
+  "word": "pronašla",
+  "start": 10.7,
+  "end": 11.3
+ },
+ {
+  "word": "je",
+  "start": 11.3,
+  "end": 11.4
+ },
+ {
+  "word": "pismo",
+  "start": 11.4,
+  "end": 11.68
+ },
+ {
+  "word": "za",
+  "start": 11.68,
+  "end": 11.84
+ },
+ {
+  "word": "sebe.",
+  "start": 11.84,
+  "end": 12.12
+ },
+ {
+  "word": "Kasnilo",
+  "start": 12.86,
+  "end": 13.26
+ },
+ {
+  "word": "je",
+  "start": 13.26,
+  "end": 13.36
+ },
+ {
+  "word": "5",
+  "start": 13.36,
+  "end": 13.66
+ },
+ {
+  "word": "kodina.",
+  "start": 13.66,
+  "end": 14.14
+ },
+ {
+  "word": "Beograd,",
+  "start": 15.14,
+  "end": 15.68
+ },
+ {
+  "word": "april",
+  "start": 16.0,
+  "end": 16.32
+ },
+ {
+  "word": "1946.",
+  "start": 16.32,
+  "end": 17.26
+ },
+ {
+  "word": "Iz",
+  "start": 18.74,
+  "end": 18.92
+ },
+ {
+  "word": "Ćaka",
+  "start": 18.92,
+  "end": 19.18
+ },
+ {
+  "word": "koji",
+  "start": 19.18,
+  "end": 19.44
+ },
+ {
+  "word": "je",
+  "start": 19.44,
+  "end": 19.54
+ },
+ {
+  "word": "preživao",
+  "start": 19.54,
+  "end": 19.96
+ },
+ {
+  "word": "rat,",
+  "start": 19.96,
+  "end": 20.18
+ },
+ {
+  "word": "vera",
+  "start": 20.66,
+  "end": 20.9
+ },
+ {
+  "word": "vadi",
+  "start": 20.9,
+  "end": 21.08
+ },
+ {
+  "word": "koverat",
+  "start": 21.08,
+  "end": 21.66
+ },
+ {
+  "word": "i",
+  "start": 21.66,
+  "end": 22.18
+ },
+ {
+  "word": "odmah",
+  "start": 22.18,
+  "end": 22.5
+ },
+ {
+  "word": "prepoznaj",
+  "start": 22.5,
+  "end": 23.0
+ },
+ {
+  "word": "rukopis.",
+  "start": 23.0,
+  "end": 23.44
+ },
+ {
+  "word": "Pavle.",
+  "start": 24.0,
+  "end": 24.5
+ },
+ {
+  "word": "Student",
+  "start": 25.34,
+  "end": 25.66
+ },
+ {
+  "word": "koju",
+  "start": 25.66,
+  "end": 26.06
+ },
+ {
+  "word": "je",
+  "start": 26.06,
+  "end": 26.24
+ },
+ {
+  "word": "pred",
+  "start": 26.24,
+  "end": 26.66
+ },
+ {
+  "word": "rat",
+  "start": 26.66,
+  "end": 26.9
+ },
+ {
+  "word": "svaki",
+  "start": 26.9,
+  "end": 27.36
+ },
+ {
+  "word": "subote",
+  "start": 27.36,
+  "end": 27.76
+ },
+ {
+  "word": "donosi",
+  "start": 27.76,
+  "end": 28.08
+ },
+ {
+  "word": "od",
+  "start": 28.08,
+  "end": 28.22
+ },
+ {
+  "word": "sveće,",
+  "start": 28.22,
+  "end": 28.64
+ },
+ {
+  "word": "A",
+  "start": 28.64,
+  "end": 29.32
+ },
+ {
+  "word": "onda",
+  "start": 29.32,
+  "end": 29.44
+ },
+ {
+  "word": "je",
+  "start": 29.44,
+  "end": 29.54
+ },
+ {
+  "word": "nastava,",
+  "start": 29.54,
+  "end": 29.88
+ },
+ {
+  "word": "bezreči.",
+  "start": 30.44,
+  "end": 31.06
+ },
+ {
+  "word": "Pjet",
+  "start": 31.86,
+  "end": 32.1
+ },
+ {
+  "word": "kodjena",
+  "start": 32.1,
+  "end": 32.48
+ },
+ {
+  "word": "je",
+  "start": 32.48,
+  "end": 32.62
+ },
+ {
+  "word": "verovala",
+  "start": 32.62,
+  "end": 33.08
+ },
+ {
+  "word": "da",
+  "start": 33.08,
+  "end": 33.14
+ },
+ {
+  "word": "ju",
+  "start": 33.14,
+  "end": 33.26
+ },
+ {
+  "word": "je",
+  "start": 33.26,
+  "end": 33.36
+ },
+ {
+  "word": "ostavio.",
+  "start": 33.36,
+  "end": 33.76
+ },
+ {
+  "word": "Drhtavim",
+  "start": 34.54,
+  "end": 35.14
+ },
+ {
+  "word": "rukam",
+  "start": 35.14,
+  "end": 35.46
+ },
+ {
+  "word": "otvara",
+  "start": 35.46,
+  "end": 35.78
+ },
+ {
+  "word": "kovirat.",
+  "start": 35.78,
+  "end": 36.24
+ },
+ {
+  "word": "Čekam",
+  "start": 36.96,
+  "end": 37.32
+ },
+ {
+  "word": "ti",
+  "start": 37.32,
+  "end": 37.42
+ },
+ {
+  "word": "u",
+  "start": 37.42,
+  "end": 37.56
+ },
+ {
+  "word": "nedelju",
+  "start": 37.56,
+  "end": 37.9
+ },
+ {
+  "word": "u",
+  "start": 37.9,
+  "end": 38.04
+ },
+ {
+  "word": "podne,",
+  "start": 38.04,
+  "end": 38.48
+ },
+ {
+  "word": "kod",
+  "start": 38.84,
+  "end": 39.04
+ },
+ {
+  "word": "konja.",
+  "start": 39.04,
+  "end": 39.46
+ },
+ {
+  "word": "Ako",
+  "start": 40.1,
+  "end": 40.28
+ },
+ {
+  "word": "dođer,",
+  "start": 40.28,
+  "end": 40.68
+ },
+ {
+  "word": "znaću",
+  "start": 41.1,
+  "end": 41.56
+ },
+ {
+  "word": "da",
+  "start": 41.56,
+  "end": 41.66
+ },
+ {
+  "word": "je",
+  "start": 41.66,
+  "end": 41.72
+ },
+ {
+  "word": "odgovor",
+  "start": 41.72,
+  "end": 42.1
+ },
+ {
+  "word": "da.",
+  "start": 42.1,
+  "end": 42.34
+ },
+ {
+  "word": "Gleda",
+  "start": 43.2,
+  "end": 43.6
+ },
+ {
+  "word": "Žig.",
+  "start": 43.6,
+  "end": 43.82
+ },
+ {
+  "word": "Pjetak",
+  "start": 44.4,
+  "end": 45.12
+ },
+ {
+  "word": "4",
+  "start": 45.12,
+  "end": 45.74
+ },
+ {
+  "word": "april",
+  "start": 45.74,
+  "end": 46.38
+ },
+ {
+  "word": "1941.",
+  "start": 46.38,
+  "end": 47.44
+ },
+ {
+  "word": "A",
+  "start": 48.9,
+  "end": 49.0
+ },
+ {
+  "word": "ta",
+  "start": 49.0,
+  "end": 49.14
+ },
+ {
+  "word": "nedelja",
+  "start": 49.14,
+  "end": 49.62
+ },
+ {
+  "word": "bila",
+  "start": 49.62,
+  "end": 50.62
+ },
+ {
+  "word": "je",
+  "start": 50.62,
+  "end": 50.78
+ },
+ {
+  "word": "6",
+  "start": 50.78,
+  "end": 51.08
+ },
+ {
+  "word": "april.",
+  "start": 51.08,
+  "end": 51.62
+ },
+ {
+  "word": "Tog",
+  "start": 51.62,
+  "end": 52.48
+ },
+ {
+  "word": "jutra",
+  "start": 52.48,
+  "end": 52.8
+ },
+ {
+  "word": "bombe",
+  "start": 52.8,
+  "end": 53.22
+ },
+ {
+  "word": "supale",
+  "start": 53.22,
+  "end": 53.58
+ },
+ {
+  "word": "na",
+  "start": 53.58,
+  "end": 53.7
+ },
+ {
+  "word": "Beograd,",
+  "start": 53.7,
+  "end": 54.08
+ },
+ {
+  "word": "pismo",
+  "start": 54.58,
+  "end": 55.04
+ },
+ {
+  "word": "je",
+  "start": 55.04,
+  "end": 55.14
+ },
+ {
+  "word": "ostalo",
+  "start": 55.14,
+  "end": 55.42
+ },
+ {
+  "word": "po",
+  "start": 55.42,
+  "end": 55.6
+ },
+ {
+  "word": "druševinama,",
+  "start": 55.6,
+  "end": 56.24
+ },
+ {
+  "word": "nikada",
+  "start": 56.94,
+  "end": 57.38
+ },
+ {
+  "word": "nije",
+  "start": 57.38,
+  "end": 57.6
+ },
+ {
+  "word": "stilo",
+  "start": 57.6,
+  "end": 57.9
+ },
+ {
+  "word": "do",
+  "start": 57.9,
+  "end": 58.04
+ },
+ {
+  "word": "nje.",
+  "start": 58.04,
+  "end": 58.2
+ },
+ {
+  "word": "Vera",
+  "start": 59.06,
+  "end": 59.28
+ },
+ {
+  "word": "znada",
+  "start": 59.28,
+  "end": 59.68
+ },
+ {
+  "word": "je",
+  "start": 59.68,
+  "end": 59.8
+ },
+ {
+  "word": "kasno,",
+  "start": 59.8,
+  "end": 60.16
+ },
+ {
+  "word": "ali",
+  "start": 60.78,
+  "end": 60.98
+ },
+ {
+  "word": "u",
+  "start": 60.98,
+  "end": 61.08
+ },
+ {
+  "word": "nedelju,",
+  "start": 61.08,
+  "end": 61.44
+ },
+ {
+  "word": "upodne,",
+  "start": 61.86,
+  "end": 62.38
+ },
+ {
+  "word": "ipak",
+  "start": 62.6,
+  "end": 63.0
+ },
+ {
+  "word": "odlazi",
+  "start": 63.0,
+  "end": 63.36
+ },
+ {
+  "word": "kod",
+  "start": 63.36,
+  "end": 63.54
+ },
+ {
+  "word": "konja,",
+  "start": 63.54,
+  "end": 63.86
+ },
+ {
+  "word": "nema",
+  "start": 64.56,
+  "end": 64.86
+ },
+ {
+  "word": "nikoga.",
+  "start": 64.86,
+  "end": 65.24
+ },
+ {
+  "word": "Samo",
+  "start": 65.92,
+  "end": 66.22
+ },
+ {
+  "word": "na",
+  "start": 66.22,
+  "end": 66.3
+ },
+ {
+  "word": "postoju",
+  "start": 66.3,
+  "end": 66.76
+ },
+ {
+  "word": "leži",
+  "start": 66.76,
+  "end": 67.1
+ },
+ {
+  "word": "sve",
+  "start": 67.1,
+  "end": 67.38
+ },
+ {
+  "word": "žbuketići",
+  "start": 67.38,
+  "end": 68.14
+ },
+ {
+  "word": "cveća,",
+  "start": 68.14,
+  "end": 68.48
+ },
+ {
+  "word": "a",
+  "start": 69.22,
+  "end": 69.44
+ },
+ {
+  "word": "onda",
+  "start": 69.44,
+  "end": 69.64
+ },
+ {
+  "word": "i",
+  "start": 69.64,
+  "end": 70.16
+ },
+ {
+  "word": "za",
+  "start": 70.16,
+  "end": 70.28
+ },
+ {
+  "word": "nje",
+  "start": 70.28,
+  "end": 70.5
+ },
+ {
+  "word": "tih",
+  "start": 70.5,
+  "end": 71.16
+ },
+ {
+  "word": "glas.",
+  "start": 71.16,
+  "end": 71.62
+ },
+ {
+  "word": "Čekao",
+  "start": 72.3,
+  "end": 72.74
+ },
+ {
+  "word": "sam",
+  "start": 72.74,
+  "end": 72.82
+ },
+ {
+  "word": "te",
+  "start": 72.82,
+  "end": 72.98
+ },
+ {
+  "word": "do",
+  "start": 72.98,
+  "end": 73.1
+ },
+ {
+  "word": "mraka,",
+  "start": 73.1,
+  "end": 73.48
+ },
+ {
+  "word": "posli",
+  "start": 74.0,
+  "end": 74.26
+ },
+ {
+  "word": "su",
+  "start": 74.26,
+  "end": 74.38
+ },
+ {
+  "word": "me",
+  "start": 74.38,
+  "end": 74.5
+ },
+ {
+  "word": "odveli",
+  "start": 74.5,
+  "end": 74.86
+ },
+ {
+  "word": "u",
+  "start": 74.86,
+  "end": 74.94
+ },
+ {
+  "word": "zarobljaništvo.",
+  "start": 74.94,
+  "end": 75.64
+ },
+ {
+  "word": "Mišljio",
+  "start": 75.64,
+  "end": 76.66
+ },
+ {
+  "word": "sam",
+  "start": 76.66,
+  "end": 76.76
+ },
+ {
+  "word": "da",
+  "start": 76.76,
+  "end": 76.9
+ },
+ {
+  "word": "je",
+  "start": 76.9,
+  "end": 77.0
+ },
+ {
+  "word": "odgovor",
+  "start": 77.0,
+  "end": 77.46
+ },
+ {
+  "word": "bio",
+  "start": 77.46,
+  "end": 77.76
+ },
+ {
+  "word": "ne.",
+  "start": 77.76,
+  "end": 78.1
+ },
+ {
+  "word": "Vera",
+  "start": 78.78,
+  "end": 79.14
+ },
+ {
+  "word": "podiže",
+  "start": 79.14,
+  "end": 79.56
+ },
+ {
+  "word": "koverati.",
+  "start": 79.56,
+  "end": 80.04
+ },
+ {
+  "word": "Stiglo",
+  "start": 80.78,
+  "end": 81.1
+ },
+ {
+  "word": "je",
+  "start": 81.1,
+  "end": 81.2
+ },
+ {
+  "word": "teh",
+  "start": 81.2,
+  "end": 81.48
+ },
+ {
+  "word": "sad,",
+  "start": 81.48,
+  "end": 81.7
+ },
+ {
+  "word": "kaže.",
+  "start": 82.0,
+  "end": 82.52
+ },
+ {
+  "word": "Odgovor",
+  "start": 83.04,
+  "end": 83.52
+ },
+ {
+  "word": "je",
+  "start": 83.52,
+  "end": 83.62
+ },
+ {
+  "word": "da.",
+  "start": 83.62,
+  "end": 83.8
+ },
+ {
+  "word": "Neka",
+  "start": 84.7,
+  "end": 85.02
+ },
+ {
+  "word": "pisma",
+  "start": 85.02,
+  "end": 85.34
+ },
+ {
+  "word": "nekasne.",
+  "start": 85.34,
+  "end": 85.98
+ },
+ {
+  "word": "Samo",
+  "start": 86.48,
+  "end": 86.76
+ },
+ {
+  "word": "čekaju",
+  "start": 86.76,
+  "end": 87.3
+ },
+ {
+  "word": "da",
+  "start": 87.3,
+  "end": 87.42
+ },
+ {
+  "word": "rad",
+  "start": 87.42,
+  "end": 87.6
+ },
+ {
+  "word": "prođe.",
+  "start": 87.6,
+  "end": 88.08
+ }
+]

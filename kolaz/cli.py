@@ -324,9 +324,22 @@ def cmd_audio_analyze(args) -> int:
 def cmd_validate(args) -> int:
     from .pipeline import validate
 
-    result = validate(args.scenario)
+    result = validate(args.scenario, production=args.production, font=args.font)
     _emit(result, args, _fmt_validate)
     return 0 if result["ok"] else 1
+
+
+def cmd_rules(args) -> int:
+    from .production import catalogue
+
+    rules = catalogue()
+    if args.json:
+        print(json.dumps(rules, indent=2, ensure_ascii=False))
+        return 0
+    for r in rules:
+        print(f"{r['priority']:6} {r['id']:30} {r['text']}")
+        print(f"{'':6} {'':30} checked by: {r['checked_by']}")
+    return 0
 
 
 def _time_arg(tl, args) -> float:
@@ -638,6 +651,11 @@ def build_parser() -> argparse.ArgumentParser:
 
     sp = add("validate", cmd_validate, "check a scenario without rendering; lists every problem with a fix hint")
     sp.add_argument("scenario")
+    sp.add_argument("--production", action="store_true",
+                    help="also check the production rules that a scenario can decide (see `kolaz rules`)")
+    sp.add_argument("--font", metavar="FAMILY",
+                    help="every text layer must use this font family, e.g. Roboto (implies --production)")
+    sp = add("rules", cmd_rules, "production rules for finished videos: MUST/SHOULD, and what checks each one")
 
     def time_args(sp):
         sp.add_argument("--at", help="time: seconds or an expression such as 'beat:8', 'marker:x', 'audio.end-1'")

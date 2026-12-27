@@ -1,0 +1,30 @@
+LAŽNI GLAS — SREDSTVA, FILMSKI IZGLED v1
+
+Sadržaj: četiri providna lika L01–L04, jedna porodična fotografija M01 i šest neprovidnih pozadina B01–B06. Originalni scenario projekta nije menjan.
+
+IZMENE U ODNOSU NA PRILOŽENI DOKUMENT
+- Kolaž je zamenjen realističnim filmskim izgledom, prema izričitom prethodnom zahtevu korisnika. Tačni korišćeni promptovi nalaze se u manifestu.
+- L01 i L02 prate lica Ane i Mire sa prve referentne table. L03 i L04 su zaseban mlađi par, prema spisku, sa pogledima okrenutim jedno ka drugom.
+- M01 prikazuje dve odrasle žene i jedno dete: mamu Miru, ćerku Anu i unuka. Fotografija je bez ukrasnog okvira i lepljive trake; njih dodaje montaža.
+- L01 ima prirodan blagi ugao lica i spušten pogled; to rešava istovremeni zahtev za pogledom u kameru i spuštenim očima.
+- L02 je bez telefona, prema konkretnom opisu traženog sredstva. Povratni poziv se prikazuje odvojenim telefonom i tekstom u scenariju.
+- B03 ima prirodne oblačne linije; sam zvučni talas ostaje zaseban ugrađeni sloj.
+- B04 je simbolična topla pozadina sa zalaskom iz spiska. Ako se koristi kao doslovan prostor telefonskog razgovora, treba je zameniti noćnim enterijerom radi vremenskog kontinuiteta.
+- B06 već sadrži sunce i brda, a B01/B03 prirodne nebeske elemente. Pri povezivanju ne duplirati iste ugrađene slojeve preko gotove pozadine.
+
+DIMENZIJE I PROVIDNOST
+- L01/L02: 1600×2000 PNG RGBA. L03/L04: 1400×1800 PNG RGBA.
+- M01: 1600×1900 JPG. B01–B06: 2160×3840 PNG RGB, 9:16.
+- Generator je vratio manje izvorne slike. Izvoz je proporcionalno uvećan metodom Lanczos na tražene dimenzije; izvorne i isporučene dimenzije navedene su za svaki fajl. Uvećanje ne dodaje stvarne detalje nativnog 4K snimka.
+- Providnost je originalna iz generatora, proverena preko alfa kanala; nije šahovnica. Dodate su samo providne margine i najmanje 12% prostora iznad subjekta. Alfa ivice i sitna kosa proveravaju se na svetloj i tamnoj podlozi.
+- Nije rađeno programsko uklanjanje pozadine, crtanje likova ni zamena svetla u obradi. Programska obrada služi samo za dimenzije, format, margine, preglede i pakovanje.
+
+KORIŠĆENJE
+- Tekst, broj, kontakt Mama i grafiku dodavati u montaži, kao posebne slojeve.
+- L01 odgovara noćnoj kuhinji B02. L03/L04 odgovaraju dnevnoj sobi B05 sa svetlom odozgo sleva; sto je prednji sloj pri kadriranju likova.
+- Bustovi imaju čist donji rez odeće; pri kompoziciji sakriti donju ivicu iza stola ili van kadra.
+- Sve osobe su izmišljene, slike su generisane. Na završnom videu zadržati odgovarajuću oznaku rekonstrukcije.
+
+ZAVRŠNA VIZUELNA PROVERA: završena. Svih 11 slika je pregledano. Četiri lika pregledana su na svetloj i tamnoj podlozi: lica i glave su celi, kosa ima prirodne alfa ivice, prostor iznad glave je najmanje 10%. Nisu uočeni veći anatomski problemi na prikazanim delovima; na L01 ruka prirodno drži telefon. Sitna AI odstupanja teksture kose/ivice mogu ostati vidljiva pri ekstremnom uvećanju. Sve pozadine su bez ljudi. Dimenzije i alfa kanali provereni su programski. Nema neuspelih nedostajućih sredstava u paketu.
+
+Napomena o alfa kanalu: generator u unutrašnjosti nekih likova daje alfa vrednosti blizu 254 umesto tačno 255. To je gotovo potpuno neprovidno (oko 99,6%); originalne alfa vrednosti su očuvane, sa potpuno providnim pikselima van subjekta.

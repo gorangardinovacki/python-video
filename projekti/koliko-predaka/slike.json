@@ -1,0 +1,62 @@
+{
+  "stil": {
+    "pozadina": "Vertical 9:16 illustration in a flat cut-paper collage style with high contrast, dark red paper with fine diagonal hatch lines, subtle paper grain, soft golden light. No people, no hands, no faces, no readable text, no letters, no numbers, no signs, no borders, no frame, no white edge. Calm, clean composition with empty dark space in the upper third.",
+    "naslovna": "Vertical 9:16 illustration in a flat cut-paper collage style, dark red paper with fine diagonal hatch lines, subtle paper grain, soft golden light. No people, no hands, no faces, no readable text, no letters, no numbers, no signs, no borders, no frame, no white edge. Clean composition: the middle and lower part of the frame stay calm, dark and empty.",
+    "naslovna-ljudi": "Vertical 9:16 illustration in a flat cut-paper collage style with high contrast, deep burgundy paper with fine diagonal hatch lines, subtle paper grain, soft golden light and mist. Fictional, anonymous people seen from behind as dark silhouettes, no faces visible. No readable text, no letters, no numbers, no signs, no borders, no frame, no white edge."
+    ,
+    "ljudi-odozgo": "Vertical 9:16 illustration in a flat cut-paper collage style, deep burgundy paper with fine diagonal hatch lines, subtle paper grain, soft golden light and mist at the edges. Fictional, anonymous people seen from high above as tiny dark silhouettes, no faces. No readable text, no letters, no numbers, no signs, no borders, no frame, no white edge.",
+    "dokument": "Vertical 9:16 illustration in a flat cut-paper collage style, aged cream paper textures, dark burgundy surroundings, warm golden side light, subtle grain. No people, no hands, no faces, no readable text, no letters, no numbers, no signs, no borders, no frame, no white edge."
+  },
+  "slike": [
+    {
+      "id": "ljudi-odozgo",
+      "vrsta": "ljudi-odozgo",
+      "prompt": "Aerial view looking straight down at a vast burgundy plain covered by thousands of tiny dark silhouettes of people, all walking, in streams and rows that cross and merge like a living map. Golden light lines and mist at the edges of the frame, the centre left calm. No faces."
+    },
+    {
+      "id": "register-prezime",
+      "vrsta": "dokument",
+      "prompt": "An old paper register book lying open on a dark wooden table, aged cream pages with faint ruled lines but no writing at all, a small deep red wax seal in one corner, a folded corner of paper, soft golden side light, shallow depth of field, dark burgundy surroundings. No people, no hands, no text."
+    },
+    {
+      "id": "naslovna-2",
+      "vrsta": "naslovna",
+      "prompt": "A single small glowing seed of golden light in the upper part of the frame, horizontally centred. Fine golden light threads spread upward and out toward the top corners only, and fade out before they reach the middle of the frame. The middle and lower two thirds of the frame are dark, calm, empty red hatched paper, ready for a title. No people, no text."
+    },
+    {
+      "id": "naslovna-3a",
+      "vrsta": "naslovna-ljudi",
+      "prompt": "A long flat burgundy ground plane, like a fictional stage or paper runway, stretches from the bottom of the frame to a vanishing point in the upper-middle of the frame. Seven dark silhouettes of people walk away from the viewer in a single line down the centre, evenly spaced, all facing the same direction, the nearest one about a third of the frame height. The row narrows as it recedes. At the vanishing point a bright warm golden lens flare with a starburst and a soft anamorphic streak glows into the haze."
+    },
+    {
+      "id": "naslovna-3b",
+      "vrsta": "naslovna-ljudi",
+      "prompt": "A dense procession of about twenty small dark silhouettes of people walking away from the viewer in several loose rows across a burgundy ground plane. The rows converge toward a single vanishing point at the middle of the frame and narrow to a thin line at the far end, where a strong golden lens flare with a starburst and a streak burns in the mist. Fictional anonymous figures, no faces, no hands visible."
+    },
+    {
+      "id": "naslovna-3c",
+      "vrsta": "naslovna-ljudi",
+      "prompt": "In the foreground, seen from behind, three dark silhouettes walk side by side on a burgundy ground plane: a tall adult, a younger adult and a child. Behind them a line of many smaller silhouettes walks into the distance, the line narrowing with perspective toward a vanishing point near the middle of the frame. At the end a warm golden lens flare with a soft starburst glows in the mist. No faces visible."
+    },
+    {
+      "id": "naslovna-3b2",
+      "vrsta": "naslovna-ljudi",
+      "prompt": "A very dense procession of about forty small dark silhouettes of people walking away from the viewer, filling the lower two thirds of the frame in many overlapping rows. The rows converge toward a single vanishing point in the middle of the frame, where a strong golden lens flare with a starburst and a vertical streak burns in the mist. Deep burgundy and oxblood ground instead of bright red. Fictional anonymous figures, no faces visible, each figure with exactly two arms and two legs, no hands visible."
+    },
+    {
+      "id": "k1-drvo",
+      "vrsta": "pozadina",
+      "prompt": "A single luminous tree of light floating in the centre of the frame. Its trunk at the bottom glows like a root, and its branches split again and again into finer glowing lines, each fork doubling the number of branches, shown as an elegant symmetrical infographic. Warm golden light (#FFD21F) against the dark red hatched paper. The tree is fully visible with free space around it."
+    },
+    {
+      "id": "k2-plamenovi",
+      "vrsta": "pozadina",
+      "prompt": "A row of old white candles receding in strong one-point perspective toward a vanishing point in the distance, against a deep dark red background with faint hatch lines. Only the nearest candle has a tall, warm flame. The flames of the candles further away are small and just lit, with a soft golden glow passing from one flame to the next. Intimate, calm, cinematic. The candles stand on a dark surface with no hands and no people."
+    },
+    {
+      "id": "naslovna-baza",
+      "vrsta": "pozadina",
+      "prompt": "A single small glowing seed of golden light floating in the centre of a dark red hatched paper background. Fine light lines radiate outward from it in a branching pattern, like the beginning of a family tree, and fade out at the edges. The middle half of the frame is calm and dark for a title. No people, no text."
+    }
+  ]
+}

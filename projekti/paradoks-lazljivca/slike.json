@@ -1,0 +1,175 @@
+{
+ "stil": {
+  "predmet": "Isolated photographic cut-out for an editorial paper collage. Strictly black and white, pure neutral grey tones without any colour, very high contrast, crisp deep blacks and bright whites, fine photographic detail, magazine press-photo look. Transparent background, clean exact cut-out edge along the contour, no white outline, no border, no cast shadow, no ground. No text, no letters, no digits, no logos, no watermark. Whole subject visible unless said that the bottom edge cuts it."
+ },
+ "slike": [
+  {
+   "id": "ruka-papir",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One human hand and forearm in a dark suit sleeve rising vertically from the bottom edge, holding up one large completely blank white paper card, landscape, facing the viewer."
+  },
+  {
+   "id": "usta",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "A close-up of one human mouth with slightly parted lips speaking, cut out as an oval collage piece, only lips and a little skin around."
+  },
+  {
+   "id": "lupa",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One human hand and forearm in a dark suit sleeve rising from the bottom edge, holding up one large old magnifying glass with clear empty glass."
+  },
+  {
+   "id": "vaga",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One antique brass balance scale with two empty pans hanging perfectly level, front view, on a tall column base."
+  },
+  {
+   "id": "zena-misli",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "A woman around thirty-five in a dark blazer, waist up, puzzled, looking up, one hand touching her chin, the other arm folded; exactly two arms. The lower body is cut by the bottom edge."
+  },
+  {
+   "id": "covek-ledja",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "A man in a dark suit seen from behind, waist up, scratching the back of his head with one hand, the other arm hanging down; exactly two arms. Cut by the bottom edge."
+  },
+  {
+   "id": "prst-levo",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "One human hand with a dark suit sleeve entering from the right edge, index finger pointing left."
+  },
+  {
+   "id": "uroboros",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One realistic snake forming a perfect circle and biting its own tail, seen from above, the middle of the ring is empty."
+  },
+  {
+   "id": "hrcak",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One small hamster running inside a metal exercise wheel on a stand, side view."
+  },
+  {
+   "id": "hram",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "The ruin of an ancient Greek temple: a row of six broken Doric columns with a part of the entablature, front view, cut flat at the bottom."
+  },
+  {
+   "id": "sto",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "An ancient Greek wooden writing table seen from the front with papyrus scrolls spread over it, one burning clay oil lamp, and an empty wooden stool pulled back in front of it. No people."
+  },
+  {
+   "id": "filit-stoji",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "A full-length extremely thin, frail ancient Greek man in a long himation, seen from behind, leaning into strong wind, his cloak blowing sideways to the right, two heavy lead balls tied with rope to his ankles, sandals, face not visible, exactly two arms and two legs."
+  },
+  {
+   "id": "faraon",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "The head and shoulders of an ancient Egyptian granite statue of a young Ptolemaic king with a striped nemes headdress, front view, slightly damaged stone, cut by the bottom edge."
+  },
+  {
+   "id": "svici",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "A large pile of rolled papyrus scrolls, some partly unrolled and blank, front view."
+  },
+  {
+   "id": "lampa",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One ancient Greek clay oil lamp with a small burning flame, side view."
+  },
+  {
+   "id": "sova",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One owl with wide-open round eyes sitting on a short branch, facing the viewer."
+  },
+  {
+   "id": "tanjir",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "One ancient clay plate with untouched bread, olives and a piece of cheese, seen slightly from above."
+  },
+  {
+   "id": "mesec",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "One full moon, a perfect disc with clear craters."
+  },
+  {
+   "id": "olovo",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "Two heavy dull lead balls joined with a short piece of coarse rope, front view."
+  },
+  {
+   "id": "stela",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One ancient Greek marble gravestone stele with a triangular pediment and a completely blank smooth front, front view, a little cracked, cut flat at the bottom."
+  },
+  {
+   "id": "tabla",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "One old school blackboard in a wooden frame, completely blank dark surface with faint chalk dust, front view, perfectly level."
+  },
+  {
+   "id": "kreda",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One human hand and forearm in a dark suit sleeve rising from the lower right, holding a piece of white chalk as if writing up to the left."
+  },
+  {
+   "id": "knjige",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "A tall leaning stack of about ten thick old mathematics books with blank spines, front view."
+  },
+  {
+   "id": "masina",
+   "vrsta": "predmet",
+   "size": "1024x1024",
+   "prompt": "A complicated old mechanical calculating machine with many gears and a crank, front view, no digits."
+  },
+  {
+   "id": "pinokio",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "A classic carved wooden marionette boy in the style of old Italian 19th-century book illustration, not a cartoon and not a film character: plain wooden head in exact side profile facing right with a short round stub of a nose, tall pointed paper hat, simple paper ruff collar, plain tunic, waist up, visible wooden joints, both arms hanging down. Cut by the bottom edge."
+  },
+  {
+   "id": "nos",
+   "vrsta": "predmet",
+   "size": "1536x1024",
+   "prompt": "One long straight thin smooth turned wooden rod, perfectly horizontal, with a rounded right end, spanning almost the whole width."
+  },
+  {
+   "id": "devojcica",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "An eleven-year-old schoolgirl seen from behind, waist up, two braids, plain sweater, school backpack, one arm raised high as if to answer a question, the other arm down; exactly two arms, face not visible. Cut by the bottom edge."
+  },
+  {
+   "id": "telefon",
+   "vrsta": "predmet",
+   "size": "1024x1536",
+   "prompt": "One human hand and forearm in a dark suit sleeve rising from the bottom edge, holding a modern smartphone upright with a completely blank white screen facing the viewer, one thumb on the edge."
+  }
+ ]
+}
